@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "question": "Trong học thuyết của C. Mác, hòn đá tảng trong hệ thống lý luận kinh tế là gì?",
+    "options": [
+      "Học thuyết giá trị lao động",
+      "Học thuyết giá trị thặng dư",
+      "Học thuyết tích lũy tư bản",
+      "Lý luận tuần hoàn và chu chuyển tư bản"
+    ],
+    "answer": "Học thuyết giá trị thặng dư",
+    "explanation": "Học thuyết giá trị thặng dư được coi là hòn đá tảng trong hệ thống lý luận kinh tế của C. Mác, vì nó vạch trần bản chất bóc lột của chủ nghĩa tư bản."
+  },
+  {
+    "id": 2,
+    "question": "Điểm khác biệt căn bản về mục đích giữa công thức lưu thông hàng hóa giản đơn (H-T-H) và công thức chung của tư bản (T-H-T') là gì?",
+    "options": [
+      "Công thức H-T-H nhằm mục đích tăng thêm tiền, còn T-H-T' nhằm thu được giá trị sử dụng.",
+      "Công thức H-T-H nhằm mục đích thu về giá trị sử dụng (tiêu dùng), còn T-H-T' nhằm mục đích tăng thêm giá trị (kiếm lời).",
+      "Cả hai công thức đều nhằm mục đích tiêu dùng như nhau.",
+      "Cả hai công thức đều không mang tính quy luật trong trao đổi."
+    ],
+    "answer": "Công thức H-T-H nhằm mục đích thu về giá trị sử dụng (tiêu dùng), còn T-H-T' nhằm mục đích tăng thêm giá trị (kiếm lời).",
+    "explanation": "Lưu thông hàng hóa giản đơn (H-T-H) bắt đầu bằng việc bán hàng để lấy tiền mua hàng khác tiêu dùng, mục tiêu là giá trị sử dụng. Còn lưu thông tư bản (T-H-T') bắt đầu bằng tiền để mua hàng và bán thu về nhiều tiền hơn, mục tiêu là làm tăng giá trị."
+  },
+  {
+    "id": 3,
+    "question": "Điều kiện cần và đủ để sức lao động trở thành hàng hóa dưới chủ nghĩa tư bản là gì?",
+    "options": [
+      "Người lao động được tự do thân thể và bị tước đoạt hết tư liệu sản xuất.",
+      "Người lao động có đất đai và tự nguyện hợp tác với chủ nhà máy.",
+      "Người lao động có kỹ năng nghề nghiệp và tự làm chủ máy móc.",
+      "Người lao động bị ép buộc cưỡng bức lao động không có quyền tự do thân thể."
+    ],
+    "answer": "Người lao động được tự do thân thể và bị tước đoạt hết tư liệu sản xuất.",
+    "explanation": "Mác chỉ ra 2 điều kiện: 1) Người lao động phải tự do về thân thể để có quyền bán sức lao động của mình; 2) Người lao động không có tư liệu sản xuất, buộc phải bán sức lao động để sống."
+  },
+  {
+    "id": 4,
+    "question": "Điều gì tạo nên sự đặc biệt của thuộc tính giá trị sử dụng của hàng hóa sức lao động?",
+    "options": [
+      "Giá trị sử dụng của nó bị hao mòn và mất đi hoàn toàn sau khi làm việc.",
+      "Nó không có khả năng chuyển dịch giá trị cũ vào sản phẩm mới.",
+      "Khi được sử dụng (lao động), nó tạo ra một giá trị mới lớn hơn giá trị bản thân nó.",
+      "Nó chỉ có giá trị khi trao đổi trên thị trường chứ không thể sử dụng trực tiếp."
+    ],
+    "answer": "Khi được sử dụng (lao động), nó tạo ra một giá trị mới lớn hơn giá trị bản thân nó.",
+    "explanation": "Khác với hàng hóa thông thường tiêu dùng đi là hết giá trị, hàng hóa sức lao động khi được tiêu dùng (làm việc) sẽ tạo ra một giá trị mới lớn hơn giá trị của chính sức lao động đó. Phần dôi ra chính là giá trị thặng dư."
+  },
+  {
+    "id": 5,
+    "question": "Trong công thức cơ cấu giá trị hàng hóa W = c + v + m, thành phần 'm' đại diện cho yếu tố nào?",
+    "options": [
+      "Tư bản bất biến",
+      "Tư bản khả biến",
+      "Giá trị thặng dư",
+      "Chi phí sản xuất tư bản"
+    ],
+    "answer": "Giá trị thặng dư",
+    "explanation": "Trong công thức W = c + v + m, 'c' là tư bản bất biến (constant capital), 'v' là tư bản khả biến (variable capital), và 'm' là giá trị thặng dư (surplus value)."
+  },
+  {
+    "id": 6,
+    "question": "Tại sao Mác khẳng định bộ phận tư bản khả biến (v) đóng vai trò quyết định trong việc tạo ra giá trị thặng dư?",
+    "options": [
+      "Vì giá trị của nó chuyển nguyên vẹn vào sản phẩm mà không đổi về lượng.",
+      "Vì nó là bộ phận dùng để mua tư liệu sản xuất như nhà xưởng và máy móc.",
+      "Vì nó biến thành sức lao động của công nhân làm thuê, thông qua lao động tạo ra giá trị mới lớn hơn giá trị sức lao động ban đầu.",
+      "Vì tiền lương của công nhân luôn cố định và không thay đổi theo thời gian."
+    ],
+    "answer": "Vì nó biến thành sức lao động của công nhân làm thuê, thông qua lao động tạo ra giá trị mới lớn hơn giá trị sức lao động ban đầu.",
+    "explanation": "Tư bản khả biến (v) là bộ phận tư bản biến thành sức lao động. Khi sản xuất, sức lao động tạo ra giá trị mới lớn hơn bản thân nó, làm cho lượng tư bản tăng lên (v + m). Tư bản bất biến (c) chỉ dịch chuyển giá trị cũ."
+  },
+  {
+    "id": 7,
+    "question": "Bản chất thực sự của tiền công (lương) dưới chủ nghĩa tư bản là gì?",
+    "options": [
+      "Giá trị của toàn bộ ngày lao động mà công nhân bỏ ra làm việc.",
+      "Giá cả của hàng hóa sức lao động.",
+      "Phần lợi nhuận mà nhà tư bản chia đều cho công nhân.",
+      "Phần thưởng khuyến khích công nhân làm việc tăng ca."
+    ],
+    "answer": "Giá cả của hàng hóa sức lao động.",
+    "explanation": "Theo Mác, tiền công không phải là giá cả của toàn bộ lao động công nhân đã thực hiện, mà chỉ là giá cả của hàng hóa sức lao động (tiền lương để duy trì và tái tạo sức lao động)."
+  },
+  {
+    "id": 8,
+    "question": "Tuần hoàn tư bản trải qua những giai đoạn nào theo thứ tự vận động?",
+    "options": [
+      "Sản xuất -> Lưu thông 1 -> Lưu thông 2",
+      "Lưu thông (mua) -> Sản xuất -> Lưu thông (bán)",
+      "Lưu thông (bán) -> Sản xuất -> Lưu thông (mua)",
+      "Sản xuất -> Tiêu dùng -> Lưu thông"
+    ],
+    "answer": "Lưu thông (mua) -> Sản xuất -> Lưu thông (bán)",
+    "explanation": "Tuần hoàn tư bản đi qua 3 giai đoạn: Giai đoạn 1 (Lưu thông: Tiền biến thành các yếu tố sản xuất T - H), Giai đoạn 2 (Sản xuất: SX tạo ra hàng hóa H'), Giai đoạn 3 (Lưu thông: Hàng hóa biến thành tiền nhiều hơn H' - T')."
+  },
+  {
+    "id": 9,
+    "question": "Phương pháp sản xuất giá trị thặng dư tuyệt đối được thực hiện bằng cách nào?",
+    "options": [
+      "Tăng năng suất lao động cá biệt bằng robot.",
+      "Giảm thời gian lao động tất yếu xuống mức tối thiểu.",
+      "Kéo dài ngày lao động vượt quá thời gian lao động tất yếu hoặc tăng cường độ lao động trong khi thời gian tất yếu không đổi.",
+      "Giảm tiền lương thực tế của công nhân và kéo dài thời gian nghỉ ngơi."
+    ],
+    "answer": "Kéo dài ngày lao động vượt quá thời gian lao động tất yếu hoặc tăng cường độ lao động trong khi thời gian tất yếu không đổi.",
+    "explanation": "Sản xuất giá trị thặng dư tuyệt đối là kéo dài ngày lao động hoặc tăng cường độ lao động để kéo dài thời gian lao động thặng dư, trong khi thời gian lao động tất yếu để tạo tiền lương được giữ nguyên."
+  },
+  {
+    "id": 10,
+    "question": "Phương pháp sản xuất giá trị thặng dư tương đối dựa trên cơ sở nào?",
+    "options": [
+      "Kéo dài ngày làm việc từ 8 giờ lên 12 giờ một ngày.",
+      "Tăng năng suất lao động xã hội, làm giảm giá trị sức lao động, từ đó rút ngắn thời gian tất yếu và kéo dài thời gian thặng dư tương ứng.",
+      "Hợp tác quốc tế để giảm thuế quan lưu thông hàng hóa.",
+      "Giảm cường độ lao động của công nhân để tăng tính sáng tạo."
+    ],
+    "answer": "Tăng năng suất lao động xã hội, làm giảm giá trị sức lao động, từ đó rút ngắn thời gian tất yếu và kéo dài thời gian thặng dư tương ứng.",
+    "explanation": "Sản xuất giá trị thặng dư tương đối rút ngắn thời gian lao động tất yếu nhờ tăng năng suất lao động xã hội (làm rẻ sinh hoạt phí của công nhân), qua đó tăng thời gian lao động thặng dư trong điều kiện độ dài ngày lao động không đổi."
+  },
+  {
+    "id": 11,
+    "question": "Nguồn gốc của giá trị thặng dư siêu ngạch từ đâu?",
+    "options": [
+      "Do áp dụng kỹ thuật mới, nâng cao năng suất lao động cá biệt, giúp giảm chi phí sản xuất thấp hơn mức trung bình xã hội nhưng bán theo giá xã hội.",
+      "Do bóc lột sức lao động của công nhân tàn khốc hơn các nhà máy khác.",
+      "Do mua rẻ nguyên vật liệu từ các nước thuộc địa.",
+      "Do độc quyền thị trường để đẩy giá bán lên gấp đôi bình thường."
+    ],
+    "answer": "Do áp dụng kỹ thuật mới, nâng cao năng suất lao động cá biệt, giúp giảm chi phí sản xuất thấp hơn mức trung bình xã hội nhưng bán theo giá xã hội.",
+    "explanation": "Giá trị thặng dư siêu ngạch thu được do doanh nghiệp áp dụng công nghệ mới sớm nhất, có năng suất cá biệt cao hơn xã hội nên giá thành cá biệt thấp hơn giá trị xã hội, thu phần chênh lệch lớn khi bán theo giá thị trường."
+  },
+  {
+    "id": 12,
+    "question": "Lợi nhuận (p), lợi tức (z) và địa tô (g) có điểm chung gì về nguồn gốc?",
+    "options": [
+      "Đều được sinh ra từ máy móc tự động hóa trong kỷ nguyên công nghiệp.",
+      "Đều là các bộ phận hay hình thức biến tướng từ giá trị thặng dư (m) do công nhân làm thuê tạo ra.",
+      "Đều do tài năng đầu tư tài chính xuất sắc của giới tư bản tích lũy.",
+      "Đều phụ thuộc hoàn toàn vào vị trí địa lý của cơ sở sản xuất nông nghiệp."
+    ],
+    "answer": "Đều là các bộ phận hay hình thức biến tướng từ giá trị thặng dư (m) do công nhân làm thuê tạo ra.",
+    "explanation": "Lợi nhuận, lợi tức và địa tô đều là các hình thức biểu hiện cụ thể của giá trị thặng dư trong nền kinh tế thị trường, có chung nguồn gốc duy nhất là lao động không công của công nhân."
+  }
+]

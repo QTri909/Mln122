@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Chủ đề: Giá trị thặng dư (Môn học: MLN122)",
+    "script": "Chào các em học sinh thân mến! Cô là Shizuku, giảng viên ảo môn Kinh tế chính trị Mác Lênin của các em tại FPT University. Hôm nay, chúng ta sẽ bắt đầu nghiên cứu một học thuyết kinh tế cực kỳ quan trọng và là hòn đá tảng trong hệ thống lý luận của Các Mác, đó là học thuyết Giá trị thặng dư, thuộc chương trình môn học MLN122. Trong bài học này, chúng ta sẽ làm rõ nguồn gốc, bản chất và các hình thức biểu hiện của giá trị thặng dư. Các em hãy chú ý theo dõi nhé!"
+  },
+  {
+    "id": 2,
+    "title": "Công thức chung của Tư bản",
+    "script": "Đầu tiên, chúng ta nghiên cứu Công thức chung của Tư bản. Theo Các Mác, tiền chỉ biến thành tư bản khi nó được sử dụng để mang lại nhiều tiền hơn. Mác so sánh hai công thức lưu thông. Lưu thông hàng hóa giản đơn là Hàng đến Tiền rồi đến Hàng, với mục đích là tiêu dùng giá trị sử dụng. Còn lưu thông tư bản có dạng Tiền đến Hàng rồi đến Tiền phẩy, trong đó Tiền phẩy bằng tiền ban đầu cộng một lượng dôi ra gọi là giá trị thặng dư delta T. Mục đích của lưu thông tư bản là làm tăng giá trị tiền tệ không giới hạn."
+  },
+  {
+    "id": 3,
+    "title": "Hàng hóa Sức lao động",
+    "script": "Tiếp theo là khái niệm Hàng hóa Sức lao động, một phát kiến vĩ đại của Các Mác. Sức lao động là toàn bộ thể lực và trí lực của con người được sử dụng để làm việc. Sức lao động chỉ trở thành hàng hóa khi có đủ hai điều kiện. Thứ nhất, người lao động phải tự do về thân thể để có quyền bán sức lao động của mình. Thứ hai, họ bị tước đoạt hết tư liệu sản xuất, không có ruộng đất, máy móc, vốn liếng, buộc phải đi làm thuê để kiếm sống."
+  },
+  {
+    "id": 4,
+    "title": "Giá trị & Giá trị sử dụng của Sức lao động",
+    "script": "Hàng hóa sức lao động có hai thuộc tính giống hàng hóa thông thường nhưng có tính chất đặc biệt. Giá trị sức lao động được quyết định bởi giá trị các tư liệu sinh hoạt cần thiết để duy trì cuộc sống của người công nhân và nuôi con của họ, như tiền ăn, nhà trọ, giáo dục và y tế. Còn giá trị sử dụng của nó là quá trình tiêu dùng sức lao động, tức là làm việc. Điểm đặc biệt nhất là khi làm việc, người công nhân tạo ra một lượng giá trị mới lớn hơn giá trị của chính sức lao động đó."
+  },
+  {
+    "id": 5,
+    "title": "Bản chất Giá trị Thặng dư (W = c + v + m)",
+    "script": "Bây giờ, chúng ta sẽ tìm hiểu công thức cơ bản về cơ cấu giá trị hàng hóa: W bằng c cộng v cộng m. Trong đó, W là tổng giá trị hàng hóa, c là tư bản bất biến dùng để mua máy móc, nhà xưởng, nguyên liệu. V là tư bản khả biến dùng để trả lương cho công nhân. Và m chính là giá trị thặng dư. Các em hãy xem ví dụ về ngày lao động 8 tiếng của một công nhân nhận lương 400 nghìn một ngày. Trong 4 tiếng đầu, họ đã tạo ra lượng sản phẩm trị giá 400 nghìn, đủ bù đắp tiền lương. 4 tiếng sau, họ tiếp tục làm ra sản phẩm trị giá 500 nghìn nữa. Phần 500 nghìn này chính là giá trị thặng dư m bị nhà tư bản chiếm đoạt."
+  },
+  {
+    "id": 6,
+    "title": "Tư bản Bất biến (c) và Tư bản Khả biến (v)",
+    "script": "Để làm rõ nguồn gốc giá trị thặng dư, Mác chia tư bản thành tư bản bất biến ký hiệu là c và tư bản khả biến ký hiệu là v. Tư bản bất biến c gồm máy móc, thiết bị, nguyên vật liệu. Giá trị của chúng chỉ được bảo tồn và chuyển dịch nguyên vẹn vào sản phẩm mà không tăng thêm. Ngược lại, tư bản khả biến v là tiền lương trả cho người lao động. Đây là bộ phận tư bản duy nhất tăng lên về lượng và là nguồn gốc thực sự sinh ra giá trị thặng dư m."
+  },
+  {
+    "id": 7,
+    "title": "Bản chất của Tiền công (Wages)",
+    "script": "Chúng ta cũng cần hiểu đúng về bản chất của tiền công dưới chủ nghĩa tư bản. Thực tế, tiền công không phải là giá trị hay giá cả của toàn bộ lao động mà người công nhân đã bỏ ra. Tiền công chỉ là giá cả của hàng hóa sức lao động mà thôi. Người công nhân lầm tưởng mình làm 8 tiếng và được trả tiền cho cả 8 tiếng, nhưng thực chất họ chỉ được trả cho thời gian lao động tất yếu để tái tạo sức lao động, phần còn lại là lao động thặng dư không công."
+  },
+  {
+    "id": 8,
+    "title": "Tuần hoàn & Chu chuyển của Tư bản",
+    "script": "Sự vận động của tư bản trải qua các giai đoạn tuần hoàn và chu chuyển liên tục. Tuần hoàn tư bản là sự vận động tuần tự qua ba giai đoạn: giai đoạn lưu thông thứ nhất để mua hàng, giai đoạn sản xuất để tạo ra hàng hóa có giá trị thặng dư, và giai đoạn lưu thông thứ hai để bán hàng thu về tiền phẩy. Chu chuyển tư bản là sự tuần hoàn lặp đi lặp lại có định kỳ. Tốc độ chu chuyển càng nhanh thì khối lượng giá trị thặng dư thu được trong năm càng lớn."
+  },
+  {
+    "id": 9,
+    "title": "Phương pháp sản xuất Giá trị Thặng dư Tuyệt đối",
+    "script": "Để thu được nhiều giá trị thặng dư m hơn, các nhà tư bản áp dụng các phương pháp khác nhau. Phương pháp thứ nhất là sản xuất giá trị thặng dư tuyệt đối. Phương pháp này được thực hiện bằng cách kéo dài ngày lao động vượt quá thời gian lao động tất yếu hoặc tăng cường độ lao động của công nhân, trong khi thời gian lao động tất yếu không đổi. Ví dụ, kéo dài ngày làm việc từ 8 giờ lên 10 giờ giúp nhà tư bản thu thêm 2 giờ lao động thặng dư."
+  },
+  {
+    "id": 10,
+    "title": "Phương pháp sản xuất Giá trị Thặng dư Tương đối",
+    "script": "Phương pháp thứ hai là sản xuất giá trị thặng dư tương đối. Phương pháp này không kéo dài tổng ngày lao động mà tăng năng suất lao động xã hội, từ đó làm giảm giá trị tư liệu sinh hoạt của công nhân. Điều này giúp rút ngắn thời gian lao động tất yếu phục vụ tiền lương xuống, và tự động kéo dài thời gian lao động thặng dư ra tương ứng. Ví dụ, nhờ cải tiến kỹ thuật, thời gian làm để bù tiền lương rút từ 4 giờ xuống còn 3 giờ, giúp thời gian thặng dư tăng lên 5 giờ."
+  },
+  {
+    "id": 11,
+    "title": "Giá trị Thặng dư Siêu ngạch",
+    "script": "Một hình thức đặc biệt là giá trị thặng dư siêu ngạch. Nó xuất hiện khi một doanh nghiệp cụ thể áp dụng công nghệ tiên tiến trước các doanh nghiệp khác, giúp nâng cao năng suất cá biệt của mình, giảm giá thành sản phẩm thấp hơn mức trung bình của xã hội, nhưng vẫn bán theo giá thị trường xã hội. Phần chênh lệch dôi ra đó chính là giá trị thặng dư siêu ngạch. Đây chính là động lực mạnh mẽ thúc đẩy các doanh nghiệp cải tiến kỹ thuật, đổi mới công nghệ sản xuất."
+  },
+  {
+    "id": 12,
+    "title": "Tích lũy & Các biểu hiện của Giá trị Thặng dư",
+    "script": "Cuối cùng, phần giá trị thặng dư m thu được không bị tiêu dùng hết mà một phần được chuyển hóa ngược lại thành tư bản mới để mở rộng sản xuất, gọi là tích lũy tư bản. Trong nền kinh tế thị trường, giá trị thặng dư m được biểu hiện dưới nhiều hình thức phong phú: đó là lợi nhuận p của nhà tư bản công nghiệp và thương nghiệp, là lợi tức z trả cho nhà tư bản cho vay, và là địa tô g trả cho địa chủ sở hữu ruộng đất. Tất cả chúng đều có chung một nguồn gốc duy nhất là giá trị thặng dư m do công nhân tạo ra."
+  }
+]
