@@ -18,6 +18,7 @@ export function useAudioEngine(
   const analyserNodeRef = useRef<AnalyserNode | null>(null);
   const currentAudioRef = useRef<HTMLAudioElement | null>(null);
   const sourceConnectedRef = useRef<WeakSet<HTMLAudioElement>>(new WeakSet());
+  const utteranceIdRef = useRef(0);
 
   const initAudioEngine = useCallback(() => {
     if (!audioContextRef.current) {
@@ -25,6 +26,17 @@ export function useAudioEngine(
       const ctx = new AudioCtx();
       const analyser = ctx.createAnalyser();
       analyser.fftSize = 256;
+
+      // SỬA Ở ĐÂY: Tạo MỘT Audio element duy nhất và tái sử dụng
+      const audioEl = new Audio();
+      // Không dùng crossOrigin = 'anonymous' với blob URLs vì nó sẽ chặn Analyser đọc data
+      currentAudioRef.current = audioEl;
+
+      // KẾT NỐI ROUTING GRAPH ĐÚNG 1 LẦN
+      const source = ctx.createMediaElementSource(audioEl);
+      source.connect(analyser);
+      analyser.connect(ctx.destination);
+
       audioContextRef.current = ctx;
       analyserNodeRef.current = analyser;
       setAudioAnalyser(analyser);
@@ -35,13 +47,15 @@ export function useAudioEngine(
   }, []);
 
   const stopAudio = useCallback(() => {
+    utteranceIdRef.current++;
     if (currentAudioRef.current) {
       currentAudioRef.current.pause();
       currentAudioRef.current.src = '';
-      currentAudioRef.current = null;
+      // SỬA Ở ĐÂY: KHÔNG gán currentAudioRef.current = null nữa
     }
     window.speechSynthesis.cancel();
     setIsPlaying(false);
+    setAudioAnalyser(analyserNodeRef.current);
   }, []);
 
   const pauseResume = useCallback(() => {
@@ -93,6 +107,11 @@ export function useAudioEngine(
       ) {
         setIsProcessingVoice(false);
         setIsPlaying(true);
+        // SpeechSynthesisUtterance không thể route qua AudioContext nên analyser
+        // sẽ luôn trả về silence. Đặt null để Live2DCanvas dùng mock lip-sync.
+        setAudioAnalyser(null);
+
+        const currentId = ++utteranceIdRef.current;
 
         const utterance = new SpeechSynthesisUtterance(text);
         utterance.lang = 'vi-VN';
@@ -103,14 +122,24 @@ export function useAudioEngine(
 
         return new Promise((resolve) => {
           utterance.onend = () => {
-            setIsPlaying(false);
-            onEnded?.();
+            if (currentId === utteranceIdRef.current) {
+              setIsPlaying(false);
+              // Khôi phục analyser thật khi nói xong
+              setAudioAnalyser(analyserNodeRef.current);
+              onEnded?.();
+            }
             resolve();
           };
           utterance.onerror = (e) => {
-            console.error('SpeechSynthesis error:', e);
-            setIsPlaying(false);
-            onEnded?.();
+            // Ignore error log if it is an expected cancellation
+            if (e.error !== 'interrupted' && e.error !== 'canceled') {
+              console.error('SpeechSynthesis error:', e);
+            }
+            if (currentId === utteranceIdRef.current) {
+              setIsPlaying(false);
+              setAudioAnalyser(analyserNodeRef.current);
+              onEnded?.();
+            }
             resolve();
           };
         });
@@ -119,21 +148,27 @@ export function useAudioEngine(
       setIsProcessingVoice(true);
       const audioBlob = await synthesizeSpeech(text, elevenLabsKey, voiceId, speechRate);
       const audioUrl = URL.createObjectURL(audioBlob);
-      const audio = new Audio(audioUrl);
-      audio.muted = isMuted;
-      currentAudioRef.current = audio;
+      const audio = currentAudioRef.current;
+      if (!audio) throw new Error('AudioEngine not initialized');
 
-      if (audioContextRef.current && analyserNodeRef.current) {
-        if (!sourceConnectedRef.current.has(audio)) {
-          const source = audioContextRef.current.createMediaElementSource(audio);
-          source.connect(analyserNodeRef.current);
-          analyserNodeRef.current.connect(audioContextRef.current.destination);
-          sourceConnectedRef.current.add(audio);
-        }
+      audio.src = audioUrl;
+      audio.muted = isMuted;
+
+      if (audioContextRef.current && audioContextRef.current.state === 'suspended') {
+        await audioContextRef.current.resume();
       }
 
       setIsPlaying(true);
-      await audio.play();
+      try {
+        await audio.play();
+        console.log("[Bước 3] AudioContext State:", audioContextRef.current?.state);
+      } catch (playErr) {
+        console.error('[Audio] audio.play() failed:', playErr);
+        setIsPlaying(false);
+        setIsProcessingVoice(false);
+        URL.revokeObjectURL(audioUrl);
+        throw playErr;
+      }
 
       return new Promise((resolve, reject) => {
         audio.onended = () => {
@@ -144,9 +179,18 @@ export function useAudioEngine(
           resolve();
         };
         audio.onerror = () => {
+          // Bỏ qua nếu lỗi do stopAudio() clear src (src sẽ rỗng)
+          if (!audio.src || audio.src === window.location.href) {
+            resolve();
+            return;
+          }
+          const code = audio.error?.code;
+          const msg = audio.error?.message ?? 'unknown';
+          console.error(`[Audio] onerror – MediaError code ${code}: ${msg}`, audio.error);
           setIsPlaying(false);
           setIsProcessingVoice(false);
-          reject(new Error('Không phát được âm thanh.'));
+          URL.revokeObjectURL(audioUrl);
+          reject(new Error(`Không phát được âm thanh (code ${code}: ${msg}).`));
         };
       });
     },

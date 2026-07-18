@@ -37,10 +37,21 @@
                     "File": "motion/03.motion3.json"
                 }
             ],
-            "Idle": [
+            "talk": [
                 {
-                    "File": "motion/04.motion3.json"
+                    "File": "motion/talk01.motion3.json"
                 },
+                {
+                    "File": "motion/talk02.motion3.json"
+                },
+                {
+                    "File": "motion/talk03.motion3.json"
+                },
+                {
+                    "File": "motion/talk04.motion3.json"
+                }
+            ],
+            "Idle": [
                 {
                     "File": "motion/idle_00.motion3.json"
                 },

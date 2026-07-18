@@ -24,15 +24,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="vi" className="h-full scroll-smooth antialiased">
+    <html lang="vi" className="scroll-smooth antialiased" suppressHydrationWarning>
       <head>
-        {/* Load Live2D Cubism Core BEFORE hydration/Pixi loading */}
+        {/* Load Live2D SDK dependencies */}
         <Script
-          src="https://cubism.live2d.com/sdk-web/bin/Core/live2dcubismcore.min.js"
+          src="/live2d.min.js"
+          strategy="beforeInteractive"
+        />
+        <Script
+          src="/live2dcubismcore.min.js"
           strategy="beforeInteractive"
         />
       </head>
-      <body className={`${geistSans.variable} ${geistMono.variable} min-h-full bg-slate-950 text-slate-100 flex flex-col font-sans`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} bg-background text-foreground flex flex-col font-sans`}>
         {children}
       </body>
     </html>
