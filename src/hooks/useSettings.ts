@@ -17,6 +17,7 @@ export interface AppSettings {
   ttsProvider: 'web-speech' | 'eleven-labs';
 }
 
+
 const DEFAULTS: AppSettings = {
   groqKey: '',
   geminiKey: '',

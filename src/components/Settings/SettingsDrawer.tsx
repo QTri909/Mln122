@@ -1,7 +1,6 @@
 'use client';
 
-import { useState } from 'react';
-import { Eye, EyeOff, X } from 'lucide-react';
+import { X } from 'lucide-react';
 import type { AppSettings } from '@/hooks/useSettings';
 
 interface SettingsDrawerProps {
@@ -12,41 +11,6 @@ interface SettingsDrawerProps {
   onChange: <K extends keyof AppSettings>(key: K, value: AppSettings[K]) => void;
 }
 
-function PasswordField({
-  label,
-  value,
-  onChange,
-  placeholder,
-}: {
-  label: string;
-  value: string;
-  onChange: (v: string) => void;
-  placeholder?: string;
-}) {
-  const [visible, setVisible] = useState(false);
-  return (
-    <div>
-      <label className="mb-1.5 block text-xs font-semibold text-foreground">{label}</label>
-      <div className="relative">
-        <input
-          type={visible ? 'text' : 'password'}
-          value={value}
-          placeholder={placeholder}
-          onChange={(e) => onChange(e.target.value)}
-          className="w-full rounded-xl border border-border bg-surface-muted px-3.5 py-2.5 pr-10 font-mono text-xs text-foreground outline-none transition focus:border-primary"
-        />
-        <button
-          type="button"
-          onClick={() => setVisible((v) => !v)}
-          className="absolute right-2.5 top-1/2 -translate-y-1/2 text-muted hover:text-foreground"
-          aria-label={visible ? 'Ẩn' : 'Hiện'}
-        >
-          {visible ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
-        </button>
-      </div>
-    </div>
-  );
-}
 
 export default function SettingsDrawer({
   open,
@@ -78,43 +42,6 @@ export default function SettingsDrawer({
         </header>
 
         <div className="flex-1 space-y-5 overflow-y-auto px-5 py-4">
-          <section className="space-y-3">
-            <h3 className="text-xs font-bold uppercase tracking-wide text-muted">API Keys</h3>
-            <PasswordField
-              label="Groq API Key"
-              value={draft.groqKey}
-              placeholder="gsk_..."
-              onChange={(v) => onChange('groqKey', v)}
-            />
-            <PasswordField
-              label="Gemini API Key"
-              value={draft.geminiKey}
-              placeholder="AIzaSy..."
-              onChange={(v) => onChange('geminiKey', v)}
-            />
-            <div>
-              <PasswordField
-                label="ElevenLabs API Key"
-                value={draft.elevenLabsKey}
-                placeholder="sk_..., sk_..."
-                onChange={(v) => onChange('elevenLabsKey', v)}
-              />
-              <p className="mt-1 text-[10px] text-muted-foreground/80">
-                Hỗ trợ nhập nhiều key cách nhau bằng dấu phẩy để tự động xoay vòng khi hết credit.
-              </p>
-            </div>
-            <div>
-              <label className="mb-1.5 block text-xs font-semibold text-foreground">
-                ElevenLabs Voice ID
-              </label>
-              <input
-                type="text"
-                value={draft.elevenLabsVoiceId}
-                onChange={(e) => onChange('elevenLabsVoiceId', e.target.value)}
-                className="w-full rounded-xl border border-border bg-surface-muted px-3.5 py-2.5 font-mono text-xs outline-none focus:border-primary"
-              />
-            </div>
-          </section>
 
           <section className="space-y-3 border-t border-border pt-4">
             <h3 className="text-xs font-bold uppercase tracking-wide text-muted">
