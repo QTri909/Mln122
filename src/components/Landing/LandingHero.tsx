@@ -57,7 +57,7 @@ export default function LandingHero({ onStart, onOpenSettings }: LandingHeroProp
           <a href="#home" className="text-foreground hover:text-primary">
             Trang chủ
           </a>
-          <a href="#features" className="hover:text-primary">
+          <a href="#team" className="hover:text-primary" onClick={(e) => { e.preventDefault(); document.getElementById('team')?.scrollIntoView({ behavior: 'smooth' }); }}>
             Giới thiệu
           </a>
           <a href="#features" className="hover:text-primary">
@@ -165,6 +165,45 @@ export default function LandingHero({ onStart, onOpenSettings }: LandingHeroProp
           ))}
         </div>
       </section>
+
+      {/* ── Footer: Thông tin nhóm ── */}
+      <footer
+        id="team"
+        className="relative z-10 border-t border-border/60 bg-surface/70 backdrop-blur-sm"
+      >
+        <div className="mx-auto max-w-6xl px-5 py-5 md:px-8">
+          <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+            {/* Tiêu đề nhóm */}
+            <div>
+              <p className="text-[10px] font-bold uppercase tracking-widest text-primary mb-0.5">
+                Nhóm thực hiện · MLN122
+              </p>
+              <p className="text-xs font-medium text-muted">Tool AI: Gemini</p>
+            </div>
+
+            {/* Danh sách thành viên */}
+            <div className="flex flex-wrap gap-x-6 gap-y-1.5">
+              {[
+                { name: 'Quách Minh Trí', id: 'SE180783' },
+                { name: 'Đặng Nguyễn Thảo Nhi', id: 'SE180689' },
+                { name: 'Đinh Minh Trí', id: 'SE196459' },
+                { name: 'Nguyễn Chí Tân', id: 'SE184029' },
+              ].map((m) => (
+                <div key={m.id} className="flex items-center gap-1.5">
+                  <span className="h-1.5 w-1.5 rounded-full bg-primary/70" />
+                  <span className="text-xs font-semibold text-foreground">{m.name}</span>
+                  <span className="text-[10px] text-muted font-mono">· {m.id}</span>
+                </div>
+              ))}
+            </div>
+
+            {/* Copyright */}
+            <p className="text-[10px] text-muted whitespace-nowrap">
+              © 2026 FPT University
+            </p>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
