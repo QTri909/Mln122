@@ -86,13 +86,7 @@ export default function BottomToolbar({
           ) : (
             <button
               type="button"
-              onMouseDown={onRaiseHandStart}
-              onMouseUp={onRaiseHandEnd}
-              onMouseLeave={() => {
-                if (isRecording) onRaiseHandEnd();
-              }}
-              onTouchStart={onRaiseHandStart}
-              onTouchEnd={onRaiseHandEnd}
+              onClick={isRecording ? onRaiseHandEnd : onRaiseHandStart}
               disabled={isProcessing}
               className={`flex h-8 items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold shadow-sm transition disabled:opacity-50 ${isRecording
                   ? 'animate-pulse bg-red-500 text-white'

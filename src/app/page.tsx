@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import {
   Play,
   Settings,
@@ -56,6 +56,11 @@ export default function ClassroomPage() {
   const [shizukuStatus, setShizukuStatus] = useState<InstructorStatus>('idle');
   const [shizukuMotion, setShizukuMotion] = useState<string | null>('Idle');
   const [isInterrupted, setIsInterrupted] = useState(false);
+  const isInterruptedRef = useRef(false);
+  const updateInterrupted = (val: boolean) => {
+    setIsInterrupted(val);
+    isInterruptedRef.current = val;
+  };
 
   // API Configuration & Audio Hooks
   const {
@@ -99,7 +104,7 @@ export default function ClassroomPage() {
     stopAudio();
     setShizukuStatus('idle');
     setShizukuMotion('Idle');
-    setIsInterrupted(false);
+    updateInterrupted(false);
 
     if (mode === 'lecture') {
       // Do NOT auto-play — wait for user to press Play
@@ -199,9 +204,12 @@ export default function ClassroomPage() {
   };
 
   const handleRaiseHandEnd = async () => {
+    updateInterrupted(true);
+
     const audioBlob = await stopRecording();
     if (!audioBlob) {
       setShizukuStatus('idle');
+      updateInterrupted(false);
       return;
     }
 
@@ -210,9 +218,16 @@ export default function ClassroomPage() {
 
     try {
       const transcription = await transcribe(audioBlob);
+      if (!isInterruptedRef.current) {
+        setIsProcessingVoice(false);
+        setShizukuStatus('idle');
+        return;
+      }
+
       if (!transcription.trim()) {
         setIsProcessingVoice(false);
         setShizukuStatus('idle');
+        updateInterrupted(false);
         setSubtitle('Cô chưa nghe rõ câu hỏi của em. Em có thể nói lại được không?');
         await speakText('Cô chưa nghe rõ câu hỏi của em. Em có thể nói lại được không?');
         return;
@@ -233,21 +248,31 @@ export default function ClassroomPage() {
         getLLMSettings()
       );
 
-      setIsInterrupted(true);
+      if (!isInterruptedRef.current) {
+        setIsProcessingVoice(false);
+        setShizukuStatus('idle');
+        return;
+      }
+
+      updateInterrupted(true);
       setShizukuStatus('explaining');
       setIsProcessingVoice(false);
 
       await speakText(answer);
     } catch (err: any) {
       console.error(err);
-      setSubtitle(err.message || 'Lỗi xử lý phát biểu.');
-      setIsProcessingVoice(false);
-      setShizukuStatus('idle');
+      if (isInterruptedRef.current) {
+        setSubtitle(err.message || 'Lỗi xử lý phát biểu.');
+        setIsProcessingVoice(false);
+        setShizukuStatus('idle');
+        updateInterrupted(false);
+      }
     }
   };
 
   const handleResumeLecture = () => {
-    setIsInterrupted(false);
+    updateInterrupted(false);
+    setIsProcessingVoice(false);
     void playLectureSlide(currentSlide);
   };
 
@@ -337,8 +362,8 @@ export default function ClassroomPage() {
         setIsProcessingVoice(false);
         setExamState('waiting_answer');
         setShizukuStatus('idle');
-        setSubtitle('Cô chưa nghe rõ câu trả lời của em. Em nhấn giữ micro để trả lời lại nhé.');
-        await speakText('Cô chưa nghe rõ câu trả lời của em. Em nhấn giữ micro để trả lời lại nhé.');
+        setSubtitle('Cô chưa nghe rõ câu trả lời của em. Em nhấn micro để trả lời lại nhé.');
+        await speakText('Cô chưa nghe rõ câu trả lời của em. Em nhấn micro để trả lời lại nhé.');
         return;
       }
 

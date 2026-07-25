@@ -142,5 +142,3468 @@
     ],
     "answer": "Đều là các bộ phận hay hình thức biến tướng từ giá trị thặng dư (m) do công nhân làm thuê tạo ra.",
     "explanation": "Lợi nhuận, lợi tức và địa tô đều là các hình thức biểu hiện cụ thể của giá trị thặng dư trong nền kinh tế thị trường, có chung nguồn gốc duy nhất là lao động không công của công nhân."
+  },
+  {
+    "id": 13,
+    "question": "Tiền chỉ trở thành tư bản khi nào?",
+    "options": [
+      "Khi được dùng để mua hàng hóa phục vụ nhu cầu cá nhân.",
+      "Khi được sử dụng với mục đích sinh ra nhiều tiền hơn.",
+      "Khi được cất giữ trong két sắt.",
+      "Khi được dùng để thanh toán tiền thuế."
+    ],
+    "answer": "Khi được sử dụng với mục đích sinh ra nhiều tiền hơn.",
+    "explanation": "Tiền chỉ biến thành tư bản khi nó được đưa vào lưu thông nhằm mục đích làm tăng giá trị, tức là sinh ra tiền phẩy (T' = T + ΔT) nhiều hơn tiền ban đầu[cite: 1]."
+  },
+  {
+    "id": 14,
+    "question": "Lưu thông hàng hóa giản đơn có công thức là:",
+    "options": [
+      "T - H - T'",
+      "H - T - H",
+      "T - T - H",
+      "H - H - T"
+    ],
+    "answer": "H - T - H",
+    "explanation": "Công thức lưu thông hàng hóa giản đơn là Bán hàng (H) lấy Tiền (T) để mua Hàng khác (H) nhằm mục đích tiêu dùng[cite: 1]."
+  },
+  {
+    "id": 15,
+    "question": "Trong công thức T - H - T', T' được gọi là:",
+    "options": [
+      "Giá trị sử dụng.",
+      "Giá trị thặng dư.",
+      "Tư bản ứng trước.",
+      "Tiền thuần túy."
+    ],
+    "answer": "Giá trị thặng dư.",
+    "explanation": "T' = T + ΔT, trong đó ΔT chính là giá trị thặng dư dôi ra so với số tiền tư bản ứng trước ban đầu[cite: 1]."
+  },
+  {
+    "id": 16,
+    "question": "Điểm khác biệt cơ bản giữa lưu thông hàng hóa giản đơn và lưu thông tư bản là:",
+    "options": [
+      "Mục đích của lưu thông.",
+      "Các loại hàng hóa trao đổi.",
+      "Phương tiện thanh toán.",
+      "Thời gian lưu thông."
+    ],
+    "answer": "Mục đích của lưu thông.",
+    "explanation": "Mục đích của H-T-H là giá trị sử dụng (tiêu dùng), trong khi T-H-T' là sự tăng lên của giá trị (sinh lời)[cite: 1]."
+  },
+  {
+    "id": 17,
+    "question": "Sức lao động là:",
+    "options": [
+      "Toàn bộ khả năng về thể lực và trí lực của con người.",
+      "Quá trình làm việc của công nhân.",
+      "Kết quả sản xuất ra hàng hóa.",
+      "Máy móc được sử dụng."
+    ],
+    "answer": "Toàn bộ khả năng về thể lực và trí lực của con người.",
+    "explanation": "Sức lao động hay năng lực lao động là toàn bộ những năng lực thể chất và tinh thần tồn tại trong cơ thể con người[cite: 1]."
+  },
+  {
+    "id": 18,
+    "question": "Điều kiện để sức lao động trở thành hàng hóa là:",
+    "options": [
+      "Người lao động phải có tư liệu sản xuất.",
+      "Người lao động tự do về thân thể và không có tư liệu sản xuất.",
+      "Người lao động bị ràng buộc bởi địa chủ.",
+      "Người lao động có vốn lớn."
+    ],
+    "answer": "Người lao động tự do về thân thể và không có tư liệu sản xuất.",
+    "explanation": "Sức lao động trở thành hàng hóa khi người lao động được tự do về thân thể và bị tước đoạt hết tư liệu sản xuất, buộc phải bán sức lao động để sống[cite: 1]."
+  },
+  {
+    "id": 19,
+    "question": "Giá trị của hàng hóa sức lao động được đo bằng:",
+    "options": [
+      "Tổng số sản phẩm làm ra.",
+      "Chi phí để duy trì và tái sản xuất sức lao động.",
+      "Số tiền mà nhà tư bản muốn trả.",
+      "Giá cả thị trường của hàng hóa cuối cùng."
+    ],
+    "answer": "Chi phí để duy trì và tái sản xuất sức lao động.",
+    "explanation": "Giá trị sức lao động được đo gián tiếp bằng giá trị các tư liệu sinh hoạt cần thiết để nuôi sống người lao động và gia đình họ[cite: 1]."
+  },
+  {
+    "id": 20,
+    "question": "Giá trị sử dụng của sức lao động là điểm đặc biệt vì khi sử dụng:",
+    "options": [
+      "Nó mất đi giá trị của chính nó.",
+      "Nó tạo ra giá trị mới lớn hơn tiền lương được trả.",
+      "Nó không thay đổi giá trị.",
+      "Nó làm giảm giá trị của máy móc."
+    ],
+    "answer": "Nó tạo ra giá trị mới lớn hơn tiền lương được trả.",
+    "explanation": "Giá trị sử dụng đặc biệt của hàng hóa sức lao động là nguồn gốc sinh ra một lượng giá trị mới lớn hơn giá trị bản thân nó (sinh ra giá trị thặng dư)[cite: 1]."
+  },
+  {
+    "id": 21,
+    "question": "Giá trị thặng dư là phần giá trị mới do:",
+    "options": [
+      "Máy móc tạo ra.",
+      "Nguyên liệu tạo ra.",
+      "Công nhân tạo ra vượt quá giá trị sức lao động.",
+      "Nhà tư bản bỏ vốn ra."
+    ],
+    "answer": "Công nhân tạo ra vượt quá giá trị sức lao động.",
+    "explanation": "Giá trị thặng dư (m) do lao động không công của công nhân tạo ra ngoài thời gian lao động tất yếu[cite: 1]."
+  },
+  {
+    "id": 22,
+    "question": "Tư bản bất biến (c) là bộ phận tư bản:",
+    "options": [
+      "Tăng lên trong quá trình sản xuất.",
+      "Không tạo ra giá trị mới mà chỉ chuyển giá trị vào sản phẩm.",
+      "Tạo ra giá trị thặng dư.",
+      "Là tiền lương trả cho công nhân."
+    ],
+    "answer": "Không tạo ra giá trị mới mà chỉ chuyển giá trị vào sản phẩm.",
+    "explanation": "Tư bản bất biến c (máy móc, nguyên liệu) chỉ bảo tồn và chuyển nguyên vẹn giá trị cũ vào sản phẩm mới chứ không tự biến đổi về lượng[cite: 1]."
+  },
+  {
+    "id": 23,
+    "question": "Tư bản khả biến (v) là bộ phận tư bản:",
+    "options": [
+      "Dùng để mua máy móc.",
+      "Tồn tại dưới hình thức tiền lương và tạo ra giá trị thặng dư.",
+      "Không thay đổi giá trị.",
+      "Dùng để mua nguyên liệu."
+    ],
+    "answer": "Tồn tại dưới hình thức tiền lương và tạo ra giá trị thặng dư.",
+    "explanation": "Tư bản khả biến v (tiền lương) biến thành sức lao động, thông qua quá trình lao động tạo ra giá trị mới v + m[cite: 1]."
+  },
+  {
+    "id": 24,
+    "question": "Theo C. Mác, tiền công là:",
+    "options": [
+      "Giá trị toàn bộ lao động của công nhân.",
+      "Giá cả của hàng hóa sức lao động.",
+      "Phần giá trị thặng dư được chia.",
+      "Một phần tư bản bất biến."
+    ],
+    "answer": "Giá cả của hàng hóa sức lao động.",
+    "explanation": "Tiền công chỉ là biểu hiện bằng tiền của giá trị sức lao động, không phải giá trị của toàn bộ lao động đã bỏ ra[cite: 1]."
+  },
+  {
+    "id": 25,
+    "question": "Tuần hoàn tư bản là quá trình:",
+    "options": [
+      "Tư bản vận động qua các hình thái khác nhau rồi trở về hình thái tiền tệ với giá trị lớn hơn.",
+      "Tiền tệ được cất giữ.",
+      "Hàng hóa được tiêu thụ nhanh chóng.",
+      "Công nhân sản xuất không ngừng nghỉ."
+    ],
+    "answer": "Tư bản vận động qua các hình thái khác nhau rồi trở về hình thái tiền tệ với giá trị lớn hơn.",
+    "explanation": "Tuần hoàn tư bản là sự vận động trải qua 3 giai đoạn, mang 3 hình thái (Tiền -> Sản xuất -> Hàng) rồi quay lại dạng tiền ban đầu kèm giá trị thặng dư[cite: 1]."
+  },
+  {
+    "id": 26,
+    "question": "Chu chuyển tư bản là:",
+    "options": [
+      "Sự vận động đơn lẻ của tư bản.",
+      "Sự tuần hoàn của tư bản lặp đi lặp lại có tính chu kỳ.",
+      "Việc tăng tiền lương.",
+      "Việc thay đổi máy móc."
+    ],
+    "answer": "Sự tuần hoàn của tư bản lặp đi lặp lại có tính chu kỳ.",
+    "explanation": "Chu chuyển tư bản phản ánh tốc độ vận động lặp đi lặp lại có định kỳ của tư bản theo thời gian[cite: 1]."
+  },
+  {
+    "id": 27,
+    "question": "Tư bản cố định bao gồm:",
+    "options": [
+      "Nguyên vật liệu.",
+      "Tiền lương.",
+      "Nhà xưởng, máy móc.",
+      "Điện, nhiên liệu."
+    ],
+    "answer": "Nhà xưởng, máy móc.",
+    "explanation": "Tư bản cố định là bộ phận tư bản tham gia toàn bộ vào sản xuất nhưng giá trị chuyển dần từng phần vào sản phẩm (máy móc, nhà xưởng)[cite: 1]."
+  },
+  {
+    "id": 28,
+    "question": "Tư bản lưu động bao gồm:",
+    "options": [
+      "Máy móc thiết bị.",
+      "Nhà xưởng.",
+      "Nguyên liệu, tiền lương.",
+      "Đất đai."
+    ],
+    "answer": "Nguyên liệu, tiền lương.",
+    "explanation": "Tư bản lưu động (nguyên vật liệu, tiền lương) chuyển toàn bộ giá trị vào sản phẩm sau một chu kỳ sản xuất[cite: 1]."
+  },
+  {
+    "id": 29,
+    "question": "Thời gian chu chuyển của tư bản gồm:",
+    "options": [
+      "Thời gian sản xuất và thời gian lưu thông.",
+      "Chỉ có thời gian sản xuất.",
+      "Chỉ có thời gian lưu thông.",
+      "Thời gian đóng thuế."
+    ],
+    "answer": "Thời gian sản xuất và thời gian lưu thông.",
+    "explanation": "Tổng thời gian chu chuyển của tư bản bằng thời gian tư bản nằm trong khâu sản xuất cộng với thời gian nằm trong khâu lưu thông[cite: 1]."
+  },
+  {
+    "id": 30,
+    "question": "Tỷ suất giá trị thặng dư (m') được tính theo công thức:",
+    "options": [
+      "m' = (m/c) x 100%",
+      "m' = (m/v) x 100%",
+      "m' = (v/m) x 100%",
+      "m' = (c/v) x 100%"
+    ],
+    "answer": "m' = (m/v) x 100%",
+    "explanation": "Tỷ suất giá trị thặng dư m' phản ánh trình độ bóc lột, được tính bằng tỷ lệ phần trăm giữa m và v: m' = (m/v) x 100%[cite: 1]."
+  },
+  {
+    "id": 31,
+    "question": "Khối lượng giá trị thặng dư (M) được tính bằng:",
+    "options": [
+      "M = m' + V",
+      "M = m' x V",
+      "M = m' / V",
+      "M = V / m'"
+    ],
+    "answer": "M = m' x V",
+    "explanation": "Khối lượng giá trị thặng dư M bằng tỷ suất m' nhân với tổng tư bản khả biến V được sử dụng[cite: 1]."
+  },
+  {
+    "id": 32,
+    "question": "Bản chất của giá trị thặng dư là:",
+    "options": [
+      "Lợi nhuận kinh doanh.",
+      "Mức độ bóc lột lao động làm thuê.",
+      "Sự tiết kiệm chi phí sản xuất.",
+      "Sự tăng giá hàng hóa."
+    ],
+    "answer": "Mức độ bóc lột lao động làm thuê.",
+    "explanation": "Bản chất của giá trị thặng dư thể hiện mối quan hệ kinh doanh bóc lột lao động làm thuê của chủ tư bản[cite: 1]."
+  },
+  {
+    "id": 33,
+    "question": "Bản chất của tư bản theo C. Mác là:",
+    "options": [
+      "Tiền và máy móc nói chung.",
+      "Quan hệ sản xuất xã hội giữa nhà tư bản và lao động làm thuê.",
+      "Sự tích lũy tài sản cá nhân.",
+      "Phương tiện lưu thông hàng hóa."
+    ],
+    "answer": "Quan hệ sản xuất xã hội giữa nhà tư bản và lao động làm thuê.",
+    "explanation": "Tư bản không phải là tiền hay vật thuần túy, mà thể hiện quan hệ sản xuất xã hội mang tính chất bóc lột[cite: 1]."
+  },
+  {
+    "id": 34,
+    "question": "Tại sao lao động làm thuê là nguồn gốc của giá trị thặng dư?",
+    "options": [
+      "Vì họ làm việc chăm chỉ.",
+      "Vì sức lao động là hàng hóa có khả năng tạo ra giá trị mới lớn hơn giá trị bản thân nó.",
+      "Vì họ không có tư liệu sản xuất.",
+      "Vì họ được nhà tư bản trả lương cao."
+    ],
+    "answer": "Vì sức lao động là hàng hóa có khả năng tạo ra giá trị mới lớn hơn giá trị bản thân nó.",
+    "explanation": "Quá trình tiêu dùng sức lao động chính là quá trình sản xuất ra hàng hóa và tạo ra giá trị mới m dôi ra[cite: 1]."
+  },
+  {
+    "id": 35,
+    "question": "Giá trị thặng dư thuộc về ai?",
+    "options": [
+      "Công nhân.",
+      "Nhà tư bản.",
+      "Người tiêu dùng.",
+      "Chính phủ."
+    ],
+    "answer": "Nhà tư bản.",
+    "explanation": "Do sở hữu tư liệu sản xuất, nhà tư bản nghiễm nhiên chiếm đoạt toàn bộ phần giá trị thặng dư do công nhân tạo ra[cite: 1]."
+  },
+  {
+    "id": 36,
+    "question": "Sự khác biệt giữa giá trị sức lao động và giá trị do sức lao động tạo ra là:",
+    "options": [
+      "Cơ sở của sự bóc lột.",
+      "Sự nhầm lẫn trong tính toán.",
+      "Không có gì khác biệt.",
+      "Do năng suất lao động thay đổi."
+    ],
+    "answer": "Cơ sở của sự bóc lột.",
+    "explanation": "Chênh lệch giữa giá trị tạo ra mới (v+m) và chi phí mua sức lao động (v) chính là nguồn gốc của giá trị thặng dư m[cite: 1]."
+  },
+  {
+    "id": 37,
+    "question": "Nhà tư bản chiếm đoạt giá trị thặng dư vì:",
+    "options": [
+      "Họ sở hữu tư liệu sản xuất.",
+      "Họ có khả năng quản lý.",
+      "Họ chịu rủi ro.",
+      "Họ có vốn."
+    ],
+    "answer": "Họ sở hữu tư liệu sản xuất.",
+    "explanation": "Sự chế định của quyền sở hữu tư liệu sản xuất cho phép nhà tư bản chiếm đoạt lao động không công của công nhân[cite: 1]."
+  },
+  {
+    "id": 38,
+    "question": "Sự bóc lột sức lao động thể hiện qua:",
+    "options": [
+      "Việc kéo dài thời gian làm việc vượt quá thời gian lao động tất yếu.",
+      "Việc giảm giá hàng hóa.",
+      "Việc tăng tiền lương.",
+      "Việc tăng thuế."
+    ],
+    "answer": "Việc kéo dài thời gian làm việc vượt quá thời gian lao động tất yếu.",
+    "explanation": "Thời gian làm việc ngoài thời gian lao động tất yếu chính là thời gian lao động thặng dư sinh ra m bị chiếm đoạt[cite: 1]."
+  },
+  {
+    "id": 39,
+    "question": "Phần thời gian lao động công nhân tạo ra giá trị ngang bằng với tiền lương được gọi là:",
+    "options": [
+      "Thời gian lao động thặng dư.",
+      "Thời gian lao động tất yếu.",
+      "Thời gian nghỉ ngơi.",
+      "Thời gian sản xuất."
+    ],
+    "answer": "Thời gian lao động tất yếu.",
+    "explanation": "Thời gian lao động tất yếu là khoảng thời gian công nhân tạo ra lượng giá trị đủ bù đắp lại giá trị sức lao động (v)[cite: 1]."
+  },
+  {
+    "id": 40,
+    "question": "Phần thời gian lao động công nhân tạo ra giá trị thặng dư gọi là:",
+    "options": [
+      "Thời gian lao động tất yếu.",
+      "Thời gian lao động thặng dư.",
+      "Thời gian chuẩn bị.",
+      "Thời gian dự phòng."
+    ],
+    "answer": "Thời gian lao động thặng dư.",
+    "explanation": "Thời gian lao động thặng dư là khoảng thời gian làm việc ngoài thời gian tất yếu để tạo ra giá trị thặng dư m[cite: 1]."
+  },
+  {
+    "id": 41,
+    "question": "Mục đích của sản xuất tư bản chủ nghĩa là:",
+    "options": [
+      "Thỏa mãn nhu cầu xã hội.",
+      "Giá trị thặng dư.",
+      "Công bằng xã hội.",
+      "Tăng sản lượng."
+    ],
+    "answer": "Giá trị thặng dư.",
+    "explanation": "Sản xuất giá trị thặng dư là quy luật kinh tế tuyệt đối của chủ nghĩa tư bản[cite: 1]."
+  },
+  {
+    "id": 42,
+    "question": "Giá trị của hàng hóa sức lao động không bao gồm:",
+    "options": [
+      "Chi phí ăn uống.",
+      "Chi phí nuôi con.",
+      "Chi phí mua đất đai.",
+      "Chi phí giáo dục."
+    ],
+    "answer": "Chi phí mua đất đai.",
+    "explanation": "Cấu thành giá trị sức lao động gồm chi phí tư liệu sinh hoạt bản thân, nuôi con và đào tạo; không gồm chi phí tài sản tư bản như đất đai[cite: 1]."
+  },
+  {
+    "id": 43,
+    "question": "Tư bản bất biến chuyển giá trị vào sản phẩm bằng cách:",
+    "options": [
+      "Khấu hao dần dần.",
+      "Chuyển hết một lần.",
+      "Không chuyển vào sản phẩm.",
+      "Tăng thêm giá trị."
+    ],
+    "answer": "Khấu hao dần dần.",
+    "explanation": "Máy móc, thiết bị (tư bản cố định thuộc tư bản bất biến) trích khấu hao dịch chuyển từng phần giá trị vào sản phẩm mới[cite: 1]."
+  },
+  {
+    "id": 44,
+    "question": "Tư bản khả biến thay đổi giá trị trong quá trình sản xuất bằng cách:",
+    "options": [
+      "Giảm đi.",
+      "Giữ nguyên.",
+      "Tăng lên thông qua quá trình lao động.",
+      "Không tham gia sản xuất."
+    ],
+    "answer": "Tăng lên thông qua quá trình lao động.",
+    "explanation": "Sức lao động chuyển hóa từ tư bản khả biến v tạo ra lượng giá trị lớn hơn v ban đầu (v + m)[cite: 1]."
+  },
+  {
+    "id": 45,
+    "question": "Khi công nhân làm việc, họ tạo ra giá trị mới bao gồm:",
+    "options": [
+      "v + m",
+      "c + v",
+      "c + m",
+      "c + v + m"
+    ],
+    "answer": "v + m",
+    "explanation": "Lao động sống của công nhân kết hợp chuyển giá trị cũ c đồng thời sáng tạo ra giá trị mới duy nhất là (v + m)[cite: 1]."
+  },
+  {
+    "id": 46,
+    "question": "Nếu không có giá trị thặng dư, tư bản sẽ:",
+    "options": [
+      "Vẫn phát triển bình thường.",
+      "Không còn là tư bản.",
+      "Trở thành hàng hóa.",
+      "Biến mất."
+    ],
+    "answer": "Không còn là tư bản.",
+    "explanation": "Tư bản theo bản chất là giá trị mang lại giá trị thặng dư, nếu mất đi tính năng này nó chỉ là tiền tệ bình thường[cite: 1]."
+  },
+  {
+    "id": 47,
+    "question": "Đặc điểm của tư bản cố định là:",
+    "options": [
+      "Chuyển dần giá trị vào sản phẩm.",
+      "Chuyển hết một lần giá trị vào sản phẩm.",
+      "Không chuyển giá trị vào sản phẩm.",
+      "Thay đổi giá trị hàng loạt."
+    ],
+    "answer": "Chuyển dần giá trị vào sản phẩm.",
+    "explanation": "Tư bản cố định chuyển giá trị từng phần vào sản phẩm theo mức độ hao mòn[cite: 1]."
+  },
+  {
+    "id": 48,
+    "question": "Đặc điểm của tư bản lưu động là:",
+    "options": [
+      "Chuyển dần giá trị vào sản phẩm.",
+      "Chuyển hết một lần giá trị vào sản phẩm.",
+      "Không có giá trị.",
+      "Tăng lên trong quá trình sản xuất."
+    ],
+    "answer": "Chuyển hết một lần giá trị vào sản phẩm.",
+    "explanation": "Tư bản lưu động (nguyên nhiên liệu, tiền lương) tiêu dùng hết hoàn toàn và chuyển hết giá trị trong một chu kỳ sản xuất[cite: 1]."
+  },
+  {
+    "id": 49,
+    "question": "Tiền lương thực tế là:",
+    "options": [
+      "Số tiền công nhận được.",
+      "Số hàng hóa, dịch vụ công nhân mua được bằng tiền lương danh nghĩa.",
+      "Tiền lương danh nghĩa.",
+      "Lợi nhuận của doanh nghiệp."
+    ],
+    "answer": "Số hàng hóa, dịch vụ công nhân mua được bằng tiền lương danh nghĩa.",
+    "explanation": "Tiền lương thực tế phản ánh khả năng mua sắm hàng hóa dịch vụ thực tế từ tiền lương danh nghĩa nhận được[cite: 1]."
+  },
+  {
+    "id": 50,
+    "question": "Mối quan hệ giữa tư bản bất biến và tư bản khả biến là:",
+    "options": [
+      "Cả hai đều tạo ra giá trị thặng dư.",
+      "Chỉ (v) tạo ra giá trị thặng dư, (c) không tạo ra.",
+      "Cả hai không tạo ra giá trị thặng dư.",
+      "Chỉ (c) tạo ra giá trị thặng dư."
+    ],
+    "answer": "Chỉ (v) tạo ra giá trị thặng dư, (c) không tạo ra.",
+    "explanation": "Tư bản bất biến c là điều kiện cần thiết, chỉ có tư bản khả biến v mua sức lao động mới tạo ra m[cite: 1]."
+  },
+  {
+    "id": 51,
+    "question": "Tư bản ứng trước là:",
+    "options": [
+      "Tổng số vốn c + v.",
+      "Chỉ gồm c.",
+      "Chỉ gồm v.",
+      "Tổng giá trị hàng hóa tạo ra."
+    ],
+    "answer": "Tổng số vốn c + v.",
+    "explanation": "Tư bản ứng trước K là tổng tiền nhà tư bản bỏ ra ban đầu mua tư liệu sản xuất c và tư bản khả biến v[cite: 1]."
+  },
+  {
+    "id": 52,
+    "question": "Bản chất bóc lột của tư bản thể hiện ở:",
+    "options": [
+      "Sự trả lương thấp.",
+      "Việc chiếm đoạt giá trị thặng dư do công nhân tạo ra.",
+      "Giá hàng hóa cao.",
+      "Lãi suất ngân hàng cao."
+    ],
+    "answer": "Việc chiếm đoạt giá trị thặng dư do công nhân tạo ra.",
+    "explanation": "Dù tiền lương trả cao hay thấp, bản chất bóc lột luôn nằm ở chỗ nhà tư bản chiếm đoạt m không trả công[cite: 1]."
+  },
+  {
+    "id": 53,
+    "question": "Phương pháp sản xuất giá trị thặng dư tuyệt đối là:",
+    "options": [
+      "Tăng năng suất lao động.",
+      "Kéo dài ngày lao động.",
+      "Cải tiến kỹ thuật.",
+      "Giảm tiền lương."
+    ],
+    "answer": "Kéo dài ngày lao động.",
+    "explanation": "Sản xuất m tuyệt đối thực hiện bằng cách kéo dài độ dài ngày lao động hoặc tăng cường độ lao động[cite: 1]."
+  },
+  {
+    "id": 54,
+    "question": "Phương pháp sản xuất giá trị thặng dư tương đối là:",
+    "options": [
+      "Kéo dài ngày lao động.",
+      "Giảm thời gian lao động tất yếu bằng cách tăng năng suất lao động.",
+      "Tăng cường độ lao động.",
+      "Giảm số lượng công nhân."
+    ],
+    "answer": "Giảm thời gian lao động tất yếu bằng cách tăng năng suất lao động.",
+    "explanation": "Sản xuất m tương đối rút ngắn thời gian tất yếu nhờ nâng cao năng suất lao động xã hội[cite: 1]."
+  },
+  {
+    "id": 55,
+    "question": "Giá trị thặng dư siêu ngạch xuất hiện do:",
+    "options": [
+      "Kéo dài ngày lao động.",
+      "Tăng năng suất lao động cá biệt cao hơn xã hội.",
+      "Giảm tiền lương.",
+      "Tăng giá bán."
+    ],
+    "answer": "Tăng năng suất lao động cá biệt cao hơn xã hội.",
+    "explanation": "Doanh nghiệp đi đầu cải tiến kỹ thuật làm cho giá thành cá biệt thấp hơn giá trị xã hội sinh ra m siêu ngạch[cite: 1]."
+  },
+  {
+    "id": 56,
+    "question": "Giá trị thặng dư siêu ngạch là:",
+    "options": [
+      "Hình thức biến tướng của giá trị thặng dư tương đối.",
+      "Loại giá trị thặng dư riêng biệt.",
+      "Giá trị thặng dư tuyệt đối.",
+      "Không phải là giá trị thặng dư."
+    ],
+    "answer": "Hình thức biến tướng của giá trị thặng dư tương đối.",
+    "explanation": "Mác gọi giá trị thặng dư siêu ngạch là hình thái biến tướng của giá trị thặng dư tương đối[cite: 1]."
+  },
+  {
+    "id": 57,
+    "question": "Tăng cường độ lao động có tính chất giống như:",
+    "options": [
+      "Tăng năng suất lao động.",
+      "Kéo dài thời gian lao động.",
+      "Giảm tiền lương.",
+      "Tích lũy tư bản."
+    ],
+    "answer": "Kéo dài thời gian lao động.",
+    "explanation": "Tăng cường độ lao động nghĩa là tiêu hao nhiều sức lực hơn trong cùng thời gian, về bản chất giống tuyệt đối là kéo dài ngày làm việc[cite: 1]."
+  },
+  {
+    "id": 58,
+    "question": "Mục tiêu của giá trị thặng dư tuyệt đối là:",
+    "options": [
+      "Tăng m bằng cách kéo dài thời gian.",
+      "Tăng m bằng cách giảm thời gian lao động tất yếu.",
+      "Tăng m bằng công nghệ.",
+      "Không tăng m."
+    ],
+    "answer": "Tăng m bằng cách kéo dài thời gian.",
+    "explanation": "Phương pháp tuyệt đối nhắm vào việc nới rộng tối đa thời gian lao động thặng dư thông qua thời gian[cite: 1]."
+  },
+  {
+    "id": 59,
+    "question": "Giá trị thặng dư tương đối phổ biến trong:",
+    "options": [
+      "Giai đoạn đầu của chủ nghĩa tư bản.",
+      "Giai đoạn máy móc phát triển cao.",
+      "Nông nghiệp thủ công.",
+      "Thủ công nghiệp."
+    ],
+    "answer": "Giai đoạn máy móc phát triển cao.",
+    "explanation": "Khi cơ khí đại công nghiệp xuất hiện, tăng năng suất bằng máy móc trở thành phương pháp chủ đạo tạo m tương đối[cite: 1]."
+  },
+  {
+    "id": 60,
+    "question": "Động lực thúc đẩy nhà tư bản cải tiến kỹ thuật là:",
+    "options": [
+      "Lòng nhân đạo.",
+      "Giá trị thặng dư siêu ngạch.",
+      "Yêu cầu của chính phủ.",
+      "Sự cạnh tranh công bằng."
+    ],
+    "answer": "Giá trị thặng dư siêu ngạch.",
+    "explanation": "Mối lợi từ giá trị thặng dư siêu ngạch thu riêng là động lực trực tiếp mạnh mẽ nhất thôi thúc cải tiến[cite: 1]."
+  },
+  {
+    "id": 61,
+    "question": "Khi năng suất lao động tăng lên, giá trị sức lao động sẽ:",
+    "options": [
+      "Tăng lên.",
+      "Giảm xuống.",
+      "Không thay đổi.",
+      "Tăng vọt."
+    ],
+    "answer": "Giảm xuống.",
+    "explanation": "Năng suất xã hội tăng làm giảm giá trị các tư liệu sinh hoạt, từ đó làm hạ giá trị sức lao động[cite: 1]."
+  },
+  {
+    "id": 62,
+    "question": "Để sản xuất giá trị thặng dư tuyệt đối, nhà tư bản thường:",
+    "options": [
+      "Cho công nhân nghỉ sớm.",
+      "Tăng giờ làm, tăng ca.",
+      "Đầu tư robot.",
+      "Giảm quy mô sản xuất."
+    ],
+    "answer": "Tăng giờ làm, tăng ca.",
+    "explanation": "Ép tăng ca, tăng giờ làm là biện pháp trực tiếp thu m tuyệt đối[cite: 1]."
+  },
+  {
+    "id": 63,
+    "question": "Thời gian lao động tất yếu không đổi, thời gian thặng dư tăng, đó là:",
+    "options": [
+      "Sản xuất giá trị thặng dư tuyệt đối.",
+      "Sản xuất giá trị thặng dư tương đối.",
+      "Sản xuất giá trị thặng dư siêu ngạch.",
+      "Tích lũy tư bản."
+    ],
+    "answer": "Sản xuất giá trị thặng dư tuyệt đối.",
+    "explanation": "Kéo dài tổng ngày làm việc khiến thời gian thặng dư tăng lên tuyệt đối khi thời gian tất yếu giữ nguyên[cite: 1]."
+  },
+  {
+    "id": 64,
+    "question": "Thời gian lao động tất yếu giảm, thời gian thặng dư tăng, đó là:",
+    "options": [
+      "Sản xuất giá trị thặng dư tuyệt đối.",
+      "Sản xuất giá trị thặng dư tương đối.",
+      "Tích lũy tư bản.",
+      "Tuần hoàn tư bản."
+    ],
+    "answer": "Sản xuất giá trị thặng dư tương đối.",
+    "explanation": "Độ dài ngày làm việc giữ nguyên, giảm thời gian tất yếu làm thời gian thặng dư tăng tương ứng[cite: 1]."
+  },
+  {
+    "id": 65,
+    "question": "Giá trị thặng dư siêu ngạch là:",
+    "options": [
+      "Tạm thời.",
+      "Vĩnh viễn.",
+      "Không bao giờ tồn tại.",
+      "Do nhà nước trả."
+    ],
+    "answer": "Tạm thời.",
+    "explanation": "Khi công nghệ mới được phổ biến toàn ngành, giá trị xã hội giảm xuống bằng giá trị cá biệt thì m siêu ngạch biến mất[cite: 1]."
+  },
+  {
+    "id": 66,
+    "question": "Trong cạnh tranh, ai thu được giá trị thặng dư siêu ngạch?",
+    "options": [
+      "Nhà tư bản đi trước, áp dụng công nghệ mới.",
+      "Nhà tư bản đi sau.",
+      "Tất cả nhà tư bản.",
+      "Không ai thu được."
+    ],
+    "answer": "Nhà tư bản đi trước, áp dụng công nghệ mới.",
+    "explanation": "Chỉ doanh nghiệp tiên phong có năng suất cá biệt cao hơn mặt bằng chung xã hội mới thu được[cite: 1]."
+  },
+  {
+    "id": 67,
+    "question": "Việc sử dụng robot thay thế con người nhằm mục đích:",
+    "options": [
+      "Làm từ thiện.",
+      "Tăng năng suất, tăng giá trị thặng dư tương đối.",
+      "Giảm sản lượng.",
+      "Tăng thời gian làm việc."
+    ],
+    "answer": "Tăng năng suất, tăng giá trị thặng dư tương đối.",
+    "explanation": "Tự động hóa giúp giảm giá trị tư liệu sinh hoạt, hạ thời gian tất yếu để tăng m tương đối[cite: 1]."
+  },
+  {
+    "id": 68,
+    "question": "Tăng năng suất lao động làm cho hàng hóa trở nên:",
+    "options": [
+      "Đắt hơn.",
+      "Rẻ hơn.",
+      "Không thay đổi giá.",
+      "Hiếm hơn."
+    ],
+    "answer": "Rẻ hơn.",
+    "explanation": "Năng suất tăng làm giảm thời gian lao động hao phí để sản xuất 1 đơn vị sản phẩm -> giá trị rẻ đi[cite: 1]."
+  },
+  {
+    "id": 69,
+    "question": "Trong sản xuất tư bản chủ nghĩa, phương pháp nào quan trọng nhất để tăng m?",
+    "options": [
+      "Tuyệt đối.",
+      "Tương đối.",
+      "Siêu ngạch.",
+      "Cả 3 như nhau."
+    ],
+    "answer": "Tương đối.",
+    "explanation": "Phương pháp tương đối dựa trên tiến bộ khoa học kỹ thuật là phương pháp căn bản trong giai đoạn phát triển hiện đại[cite: 1]."
+  },
+  {
+    "id": 70,
+    "question": "Cường độ lao động tăng làm cho lượng hàng hóa trong 1 giờ:",
+    "options": [
+      "Tăng.",
+      "Giảm.",
+      "Không đổi.",
+      "Tăng gấp đôi."
+    ],
+    "answer": "Tăng.",
+    "explanation": "Tăng cường độ đồng nghĩa khẩn trương hơn, mật độ lao động dày hơn làm đẻ ra nhiều sản phẩm hơn[cite: 1]."
+  },
+  {
+    "id": 71,
+    "question": "Giá trị thặng dư tương đối dựa trên cơ sở:",
+    "options": [
+      "Tăng năng suất lao động xã hội.",
+      "Tăng năng suất lao động cá biệt.",
+      "Kéo dài ngày làm việc.",
+      "Giảm cường độ lao động."
+    ],
+    "answer": "Tăng năng suất lao động xã hội.",
+    "explanation": "Phải tăng năng suất trong các ngành sản xuất tư liệu sinh hoạt trên quy mô toàn xã hội[cite: 1]."
+  },
+  {
+    "id": 72,
+    "question": "Việc kéo dài ngày làm việc đến mức tối đa có bị giới hạn không?",
+    "options": [
+      "Không.",
+      "Có, bởi thể lực công nhân và các yếu tố xã hội.",
+      "Có, bởi chính phủ.",
+      "Có, bởi nhà tư bản."
+    ],
+    "answer": "Có, bởi thể lực công nhân và các yếu tố xã hội.",
+    "explanation": "Giới hạn ngày làm việc bị chặn bởi giới hạn sinh lý con người (ăn, ngủ) và giới hạn xã hội/đấu tranh công nhân[cite: 1]."
+  },
+  {
+    "id": 73,
+    "question": "Tích lũy tư bản là:",
+    "options": [
+      "Việc nhà tư bản tiêu dùng hết lợi nhuận.",
+      "Việc biến một phần giá trị thặng dư thành tư bản phụ thêm.",
+      "Việc vay vốn ngân hàng.",
+      "Việc bán tài sản."
+    ],
+    "answer": "Việc biến một phần giá trị thặng dư thành tư bản phụ thêm.",
+    "explanation": "Tích lũy tư bản là chuyển hóa một phần m trở lại thành tư bản để mở rộng quy mô sản xuất[cite: 1]."
+  },
+  {
+    "id": 74,
+    "question": "Thực chất của tích lũy tư bản là:",
+    "options": [
+      "Nhà tư bản lấy giá trị thặng dư để tái sản xuất mở rộng.",
+      "Nhà tư bản lấy tiền túi ra đầu tư.",
+      "Nhà tư bản chuyển đổi sản phẩm.",
+      "Nhà tư bản giảm lương."
+    ],
+    "answer": "Nhà tư bản lấy giá trị thặng dư để tái sản xuất mở rộng.",
+    "explanation": "Thực chất nhà tư bản dùng chính nguồn tiền m bóc lột được từ công nhân để mua thêm c và v tiếp tục bóc lột[cite: 1]."
+  },
+  {
+    "id": 75,
+    "question": "Tái sản xuất giản đơn là:",
+    "options": [
+      "Tái sản xuất với quy mô cũ.",
+      "Tái sản xuất với quy mô lớn hơn.",
+      "Ngừng sản xuất.",
+      "Bán doanh nghiệp."
+    ],
+    "answer": "Tái sản xuất với quy mô cũ.",
+    "explanation": "Tái sản xuất giản đơn xảy ra khi toàn bộ m bị tiêu dùng hết cho cá nhân nhà tư bản, sản xuất lặp lại quy mô như cũ[cite: 1]."
+  },
+  {
+    "id": 76,
+    "question": "Tái sản xuất mở rộng là:",
+    "options": [
+      "Tái sản xuất với quy mô lớn hơn.",
+      "Tái sản xuất với quy mô cũ.",
+      "Giảm quy mô.",
+      "Tái sản xuất hàng năm."
+    ],
+    "answer": "Tái sản xuất với quy mô lớn hơn.",
+    "explanation": "Một phần m được trích ra nhập vào tư bản ứng trước để lặp lại sản xuất với quy mô chu kỳ sau lớn hơn[cite: 1]."
+  },
+  {
+    "id": 77,
+    "question": "Nguồn gốc của tích lũy tư bản là:",
+    "options": [
+      "Lợi nhuận của ngân hàng.",
+      "Giá trị thặng dư.",
+      "Vốn vay.",
+      "Quà tặng."
+    ],
+    "answer": "Giá trị thặng dư.",
+    "explanation": "Giá trị thặng dư m chính là nguồn gốc duy nhất để hình thành nên vốn tích lũy tư bản[cite: 1]."
+  },
+  {
+    "id": 78,
+    "question": "Cấu tạo hữu cơ của tư bản (c/v) là:",
+    "options": [
+      "Cấu tạo giá trị do cấu tạo kỹ thuật quyết định.",
+      "Cấu tạo kỹ thuật do cấu tạo giá trị quyết định.",
+      "Tỷ lệ giữa tư bản cố định và tư bản lưu động.",
+      "Tỷ lệ giữa tiền và hàng."
+    ],
+    "answer": "Cấu tạo giá trị do cấu tạo kỹ thuật quyết định.",
+    "explanation": "Cấu tạo hữu cơ c/v phản ánh sự biến đổi của cấu tạo kỹ thuật của tư bản[cite: 1]."
+  },
+  {
+    "id": 79,
+    "question": "Khi tích lũy tư bản tăng, cấu tạo hữu cơ của tư bản thường:",
+    "options": [
+      "Giảm.",
+      "Tăng.",
+      "Không đổi.",
+      "Giảm dần về 0."
+    ],
+    "answer": "Tăng.",
+    "explanation": "Tích lũy gắn liền với cải tiến máy móc khiến tốc độ tăng tư bản bất biến c nhanh hơn tư bản khả biến v -> c/v tăng[cite: 1]."
+  },
+  {
+    "id": 80,
+    "question": "Tích tụ tư bản là:",
+    "options": [
+      "Sự tăng quy mô tư bản cá biệt từ giá trị thặng dư.",
+      "Sự liên kết các tư bản có sẵn.",
+      "Sự phá sản của các doanh nghiệp.",
+      "Sự tăng giá tiền."
+    ],
+    "answer": "Sự tăng quy mô tư bản cá biệt từ giá trị thặng dư.",
+    "explanation": "Tích tụ tư bản làm tăng quy mô tư bản cá biệt bằng con đường trực tiếp tích lũy m[cite: 1]."
+  },
+  {
+    "id": 81,
+    "question": "Tập trung tư bản là:",
+    "options": [
+      "Sự tăng quy mô tư bản cá biệt từ giá trị thặng dư.",
+      "Sự liên kết nhiều tư bản cá biệt thành một tư bản lớn hơn.",
+      "Sự giảm quy mô.",
+      "Sự đầu tư của nhà nước."
+    ],
+    "answer": "Sự liên kết nhiều tư bản cá biệt thành một tư bản lớn hơn.",
+    "explanation": "Tập trung tư bản là sáp nhập các tư bản cá biệt nhỏ có sẵn trong xã hội thành tư bản cá biệt lớn[cite: 1]."
+  },
+  {
+    "id": 82,
+    "question": "Hệ quả của tích lũy tư bản là:",
+    "options": [
+      "Tăng bóc lột và làm trầm trọng thêm chênh lệch giàu nghèo.",
+      "Làm mọi người giàu lên.",
+      "Làm xã hội ổn định.",
+      "Giảm tỷ lệ thất nghiệp."
+    ],
+    "answer": "Tăng bóc lột và làm trầm trọng thêm chênh lệch giàu nghèo.",
+    "explanation": "Tích lũy làm tăng tích lũy tài sản ở một cực (nhà tư bản) và tăng bần cùng hóa ở cực ngược lại (người làm thuê)[cite: 1]."
+  },
+  {
+    "id": 83,
+    "question": "Quy mô vốn lớn giúp doanh nghiệp:",
+    "options": [
+      "Cạnh tranh tốt hơn.",
+      "Dễ phá sản hơn.",
+      "Không cần cạnh tranh.",
+      "Giảm sản xuất."
+    ],
+    "answer": "Cạnh tranh tốt hơn.",
+    "explanation": "Vốn lớn giúp trang bị máy móc hiện đại, giảm giá thành nâng cao lợi thế cạnh tranh[cite: 1]."
+  },
+  {
+    "id": 84,
+    "question": "Năng suất lao động tăng dẫn đến:",
+    "options": [
+      "Tích lũy tư bản tăng.",
+      "Tích lũy tư bản giảm.",
+      "Không ảnh hưởng đến tích lũy.",
+      "Làm giảm lợi nhuận."
+    ],
+    "answer": "Tích lũy tư bản tăng.",
+    "explanation": "Năng suất tăng sinh ra m nhiều hơn, đồng thời tư liệu sản xuất rẻ hơn giúp tăng quy mô tích lũy[cite: 1]."
+  },
+  {
+    "id": 85,
+    "question": "Mức độ khai thác lao động tăng dẫn đến:",
+    "options": [
+      "Tích lũy tư bản tăng.",
+      "Tích lũy tư bản giảm.",
+      "Không đổi.",
+      "Giảm lợi nhuận."
+    ],
+    "answer": "Tích lũy tư bản tăng.",
+    "explanation": "Mức độ bóc lột m' càng cao thì khối lượng m tạo ra càng lớn -> nguồn tích lũy tăng[cite: 1]."
+  },
+  {
+    "id": 86,
+    "question": "Tăng tích tụ và tập trung tư bản dẫn đến:",
+    "options": [
+      "Quy mô doanh nghiệp tăng lên.",
+      "Quy mô doanh nghiệp giảm.",
+      "Quy mô không đổi.",
+      "Sự phân tán tư bản."
+    ],
+    "answer": "Quy mô doanh nghiệp tăng lên.",
+    "explanation": "Cả hai quá trình đều dẫn tới hệ quả mở rộng quy mô vốn và quy mô xí nghiệp tư bản[cite: 1]."
+  },
+  {
+    "id": 87,
+    "question": "Trong tái sản xuất mở rộng, tư bản phụ thêm được lấy từ:",
+    "options": [
+      "Vốn vay.",
+      "Giá trị thặng dư.",
+      "Bán máy móc.",
+      "Tiết kiệm tiền lương."
+    ],
+    "answer": "Giá trị thặng dư.",
+    "explanation": "Phần giá trị thặng dư dôi ra không tiêu dùng hết chuyển thành vốn phụ thêm để mở rộng quy mô[cite: 1]."
+  },
+  {
+    "id": 88,
+    "question": "Tích lũy tư bản làm cho lực lượng sản xuất:",
+    "options": [
+      "Suy yếu.",
+      "Phát triển mạnh mẽ.",
+      "Giữ nguyên.",
+      "Dừng lại."
+    ],
+    "answer": "Phát triển mạnh mẽ.",
+    "explanation": "Tích lũy tư bản thúc đẩy áp dụng tiến bộ kỹ thuật, phát triển phân công lao động mở rộng lực lượng sản xuất[cite: 1]."
+  },
+  {
+    "id": 89,
+    "question": "Quy mô tích lũy phụ thuộc vào:",
+    "options": [
+      "Tỷ lệ giá trị thặng dư và quy mô tư bản ứng trước.",
+      "Chỉ số giá tiêu dùng.",
+      "Lãi suất tiền gửi.",
+      "Nhu cầu cá nhân."
+    ],
+    "answer": "Tỷ lệ giá trị thặng dư và quy mô tư bản ứng trước.",
+    "explanation": "Các nhân tố ảnh hưởng quy mô tích lũy gồm trình độ bóc lột m', đại tiểu tư bản ứng trước, năng suất[cite: 1]."
+  },
+  {
+    "id": 90,
+    "question": "Tích lũy tư bản là con đường:",
+    "options": [
+      "Làm giàu của nhà tư bản.",
+      "Giải phóng con người.",
+      "Làm giảm bóc lột.",
+      "Cân bằng kinh tế."
+    ],
+    "answer": "Làm giàu của nhà tư bản.",
+    "explanation": "Tích lũy biến m thành tư bản phụ thêm để tiếp tục thu m lớn hơn, là con đường làm giàu tư bản[cite: 1]."
+  },
+  {
+    "id": 91,
+    "question": "Khi tích lũy tư bản, cầu về sức lao động:",
+    "options": [
+      "Giảm.",
+      "Tăng.",
+      "Không đổi.",
+      "Tăng vọt rồi giảm."
+    ],
+    "answer": "Tăng.",
+    "explanation": "Trong điều kiện kỹ thuật không đổi, tích lũy mở rộng quy mô sẽ làm tăng nhu cầu tuyển dụng thêm nhân công[cite: 1]."
+  },
+  {
+    "id": 92,
+    "question": "Cấu tạo kỹ thuật của tư bản là:",
+    "options": [
+      "Tỷ lệ giữa tư bản c và v.",
+      "Tỷ lệ giữa khối lượng tư liệu sản xuất và lượng lao động.",
+      "Tỷ lệ giữa tiền và hàng.",
+      "Tỷ lệ giữa máy móc cũ và mới."
+    ],
+    "answer": "Tỷ lệ giữa khối lượng tư liệu sản xuất và lượng lao động.",
+    "explanation": "Cấu tạo kỹ thuật thể hiện tỷ lệ giữa số lượng tư liệu sản xuất và số lượng sức lao động sử dụng tư liệu đó[cite: 1]."
+  },
+  {
+    "id": 93,
+    "question": "Lợi nhuận (p) là:",
+    "options": [
+      "Giá trị thặng dư được tính trên toàn bộ tư bản ứng trước.",
+      "Giá trị thặng dư được tính trên tư bản khả biến.",
+      "Không phải giá trị thặng dư.",
+      "Phần giá trị thặng dư dùng để tiêu dùng."
+    ],
+    "answer": "Giá trị thặng dư được tính trên toàn bộ tư bản ứng trước.",
+    "explanation": "Khi m được so sánh với tổng chi phí tư bản ứng trước K (c+v), nó mang hình thức biến tướng là lợi nhuận p[cite: 1]."
+  },
+  {
+    "id": 94,
+    "question": "Chi phí sản xuất (K) là:",
+    "options": [
+      "c + v",
+      "c + v + m",
+      "c + m",
+      "v + m"
+    ],
+    "answer": "c + v",
+    "explanation": "Chi phí sản xuất tư bản chủ nghĩa K là phần giá trị bù đắp tư liệu sản xuất c và tiền lương v đã hao phí[cite: 1]."
+  },
+  {
+    "id": 95,
+    "question": "Công thức tính lợi nhuận là:",
+    "options": [
+      "p = W - K = m",
+      "p = c + v",
+      "p = c + v + m",
+      "p = m / K"
+    ],
+    "answer": "p = W - K = m",
+    "explanation": "Lợi nhuận p bằng giá trị hàng hóa W (c+v+m) trừ đi chi phí sản xuất K (c+v) -> p = m[cite: 1]."
+  },
+  {
+    "id": 96,
+    "question": "Tỷ suất lợi nhuận (p') tính bằng:",
+    "options": [
+      "p / (c + v) x 100%",
+      "m / v x 100%",
+      "m / c x 100%",
+      "p / m x 100%"
+    ],
+    "answer": "p / (c + v) x 100%",
+    "explanation": "Tỷ suất lợi nhuận p' là tỉ lệ phần trăm giữa lợi nhuận p (hoặc m) và tổng tư bản ứng trước K (c+v)[cite: 1]."
+  },
+  {
+    "id": 97,
+    "question": "Cấu tạo hữu cơ tư bản tăng làm cho tỷ suất lợi nhuận có xu hướng:",
+    "options": [
+      "Tăng.",
+      "Giảm.",
+      "Không đổi.",
+      "Không liên quan."
+    ],
+    "answer": "Giảm.",
+    "explanation": "Khi c/v tăng, bộ phận v đẻ ra m chiếm tỷ trọng ngày càng giảm so với tổng vốn K, làm p' có xu hướng giảm xuống[cite: 1]."
+  },
+  {
+    "id": 98,
+    "question": "Lợi nhuận bình quân là:",
+    "options": [
+      "Lợi nhuận ngang nhau trên các tư bản bằng nhau.",
+      "Lợi nhuận cao nhất.",
+      "Lợi nhuận thấp nhất.",
+      "Không có thật."
+    ],
+    "answer": "Lợi nhuận ngang nhau trên các tư bản bằng nhau.",
+    "explanation": "Hình thành do sự cạnh tranh tự do giữa các ngành dịch chuyển vốn, thu mức lợi nhuận bằng nhau trên những lượng vốn bằng nhau[cite: 1]."
+  },
+  {
+    "id": 99,
+    "question": "Lợi nhuận thương nghiệp là:",
+    "options": [
+      "Phần lợi nhuận nhà tư bản công nghiệp nhường cho thương nhân.",
+      "Do thương nhân tự tạo ra.",
+      "Do người tiêu dùng trả thêm.",
+      "Lợi nhuận do tăng giá."
+    ],
+    "answer": "Phần lợi nhuận nhà tư bản công nghiệp nhường cho thương nhân.",
+    "explanation": "Thương nhân giúp bán hàng, nhà tư bản công nghiệp bán sỉ dưới giá trị để nhường lại 1 phần m làm lợi nhuận thương nghiệp[cite: 1]."
+  },
+  {
+    "id": 100,
+    "question": "Lợi tức (z) là:",
+    "options": [
+      "Lợi nhuận người đi vay trả cho người cho vay.",
+      "Lợi nhuận của nhà sản xuất.",
+      "Lợi nhuận của người bán hàng.",
+      "Tiền trả lương."
+    ],
+    "answer": "Lợi nhuận người đi vay trả cho người cho vay.",
+    "explanation": "Lợi tức z là một phần lợi nhuận bình quân mà nhà tư bản đi vay phải trả cho nhà tư bản cho vay[cite: 1]."
+  },
+  {
+    "id": 101,
+    "question": "Địa tô tư bản chủ nghĩa là:",
+    "options": [
+      "Lợi nhuận siêu ngạch trả cho địa chủ.",
+      "Lợi nhuận của nhà tư bản nông nghiệp.",
+      "Tiền thuế đất.",
+      "Lợi tức ngân hàng."
+    ],
+    "answer": "Lợi nhuận siêu ngạch trả cho địa chủ.",
+    "explanation": "Địa tô tư bản là phần lợi nhuận siêu ngạch dôi ra ngoài lợi nhuận bình quân do công nhân nông nghiệp tạo ra mà nhà tư bản kinh doanh nông nghiệp phải nộp cho địa chủ[cite: 1]."
+  },
+  {
+    "id": 102,
+    "question": "Địa tô chênh lệch hình thành do:",
+    "options": [
+      "Đất màu mỡ, vị trí thuận lợi hơn.",
+      "Do giá trị hàng hóa nông sản tăng.",
+      "Do chính phủ quy định.",
+      "Do nhà tư bản nông nghiệp."
+    ],
+    "answer": "Địa tô chênh lệch hình thành do:",
+    "options": [
+      "Đất màu mỡ, vị trí thuận lợi hơn.",
+      "Do giá trị hàng hóa nông sản tăng.",
+      "Do chính phủ quy định.",
+      "Do nhà tư bản nông nghiệp."
+    ],
+    "answer": "Đất màu mỡ, vị trí thuận lợi hơn.",
+    "explanation": "Gắn liền với điều kiện tự nhiên đất đai màu mỡ hay gần nơi tiêu thụ thuận lợi hơn mức trung bình[cite: 1]."
+  },
+  {
+    "id": 103,
+    "question": "Tỷ suất lợi nhuận phụ thuộc vào:",
+    "options": [
+      "Tỷ suất giá trị thặng dư.",
+      "Chỉ giá trị hàng hóa.",
+      "Không phụ thuộc gì.",
+      "Số lượng nhân viên."
+    ],
+    "answer": "Tỷ suất giá trị thặng dư.",
+    "explanation": "Tỷ suất m' càng cao thì tỷ suất lợi nhuận p' càng lớn[cite: 1]."
+  },
+  {
+    "id": 104,
+    "question": "Chu chuyển tư bản nhanh làm cho tỷ suất lợi nhuận:",
+    "options": [
+      "Tăng.",
+      "Giảm.",
+      "Không đổi.",
+      "Không liên quan."
+    ],
+    "answer": "Tăng.",
+    "explanation": "Tốc độ chu chuyển tăng lên sinh ra nhiều giá trị thặng dư hơn trong năm, làm tăng p'[cite: 1]."
+  },
+  {
+    "id": 105,
+    "question": "Trong nền kinh tế thị trường, lợi nhuận là:",
+    "options": [
+      "Hình thức biểu hiện của giá trị thặng dư.",
+      "Giá trị thặng dư thực sự.",
+      "Chỉ là con số ảo.",
+      "Không liên quan đến bóc lột."
+    ],
+    "answer": "Hình thức biểu hiện của giá trị thặng dư.",
+    "explanation": "Lợi nhuận là hình thức biểu hiện bề ngoài bề mặt của giá trị thặng dư trên thị trường[cite: 1]."
+  },
+  {
+    "id": 106,
+    "question": "Cạnh tranh giữa các ngành dẫn đến:",
+    "options": [
+      "Lợi nhuận bình quân.",
+      "Lợi nhuận cao nhất.",
+      "Lợi nhuận giảm sút.",
+      "Lợi nhuận bằng 0."
+    ],
+    "answer": "Lợi nhuận bình quân.",
+    "explanation": "Sự tự do di chuyển vốn giữa các ngành sản xuất khác nhau hình thành nên tỷ suất lợi nhuận bình quân[cite: 1]."
+  },
+  {
+    "id": 107,
+    "question": "Nguồn gốc của lợi tức là:",
+    "options": [
+      "Một phần giá trị thặng dư.",
+      "Tiền lãi ngân hàng tự in ra.",
+      "Tiền do người đi vay tạo ra.",
+      "Tiền do nhà nước trợ cấp."
+    ],
+    "answer": "Một phần giá trị thặng dư.",
+    "explanation": "Nhà tư bản vay tiền đem đi sản xuất kinh doanh đẻ ra m, rồi chia 1 phần m đó làm lợi tức[cite: 1]."
+  },
+  {
+    "id": 108,
+    "question": "Địa tô chênh lệch I dựa trên:",
+    "options": [
+      "Độ màu mỡ tự nhiên và vị trí thuận lợi.",
+      "Đầu tư thâm canh vào đất.",
+      "Năng suất lao động tăng.",
+      "Giá đất tăng."
+    ],
+    "answer": "Độ màu mỡ tự nhiên và vị trí thuận lợi.",
+    "explanation": "Địa tô chênh lệch I thu được trên những ruộng đất có độ màu mỡ tự nhiên tốt hoặc vị trí địa lý gần nơi tiêu thụ[cite: 1]."
+  },
+  {
+    "id": 109,
+    "question": "Cấu tạo hữu cơ tư bản tăng làm cho p' có xu hướng giảm vì:",
+    "options": [
+      "Phần v (bộ phận tạo ra m) giảm tương đối so với c.",
+      "Giá trị thặng dư giảm.",
+      "Công nhân ít đi.",
+      "Máy móc hỏng nhiều."
+    ],
+    "answer": "Phần v (bộ phận tạo ra m) giảm tương đối so với c.",
+    "explanation": "Vì c tăng nhanh hơn v nên tỷ trọng phần vốn v đẻ ra m bị thu hẹp tương đối trong tổng vốn[cite: 1]."
+  },
+  {
+    "id": 110,
+    "question": "Lợi nhuận thương nghiệp do ai tạo ra?",
+    "options": [
+      "Nhà tư bản thương nghiệp.",
+      "Công nhân trong ngành sản xuất.",
+      "Nhà tư bản nông nghiệp.",
+      "Không ai tạo ra."
+    ],
+    "answer": "Công nhân trong ngành sản xuất.",
+    "explanation": "Do công nhân ngành sản xuất tạo ra trong khâu trực tiếp tạo ra hàng hóa, thương nghiệp chỉ tham gia phân phối[cite: 1]."
+  },
+  {
+    "id": 111,
+    "question": "Giá trị hàng hóa (W) công thức là:",
+    "options": [
+      "W = c + v + m",
+      "W = c + v",
+      "W = v + m",
+      "W = c + m"
+    ],
+    "answer": "W = c + v + m",
+    "explanation": "Cơ cấu tổng giá trị hàng hóa đầy đủ gồm tư bản bất biến c, tư bản khả biến v và giá trị thặng dư m[cite: 1]."
+  },
+  {
+    "id": 112,
+    "question": "Tỷ suất giá trị thặng dư (m') phản ánh:",
+    "options": [
+      "Trình độ bóc lột của nhà tư bản đối với công nhân.",
+      "Hiệu quả kinh doanh.",
+      "Tốc độ chu chuyển.",
+      "Khả năng tích lũy."
+    ],
+    "answer": "Trình độ bóc lột của nhà tư bản đối với công nhân.",
+    "explanation": "Chỉ số m' = (m/v)*100% phản ánh chính xác trình độ bóc lột lao động làm thuê[cite: 1]."
+  },
+  {
+    "id": 113,
+    "question": "Mâu thuẫn chung của công thức chung của tư bản (T - H - T') nằm ở đâu?",
+    "options": [
+      "Giá trị thặng dư vừa sinh ra trong lưu thông, vừa không sinh ra trong lưu thông.",
+      "Tiền tệ không có khả năng tự nhân lên trong lưu thông.",
+      "Hàng hóa khi lưu thông bị giảm giá trị.",
+      "Nhà tư bản luôn mua đắt bán rẻ."
+    ],
+    "answer": "Giá trị thặng dư vừa sinh ra trong lưu thông, vừa không sinh ra trong lưu thông.",
+    "explanation": "Mác chỉ ra rằng lưu thông không tạo ra giá trị thặng dư, nhưng ngoài lưu thông thì giá trị thặng dư cũng không thể sinh ra. Đây là mâu thuẫn của công thức chung T - H - T'."
+  },
+  {
+    "id": 114,
+    "question": "Để giải quyết mâu thuẫn của công thức chung của tư bản, nhà tư bản phải tìm ra loại hàng hóa nào trên thị trường?",
+    "options": [
+      "Hàng hóa vàng, bạc.",
+      "Hàng hóa tư liệu sản xuất.",
+      "Hàng hóa sức lao động.",
+      "Hàng hóa tư liệu tiêu dùng."
+    ],
+    "answer": "Hàng hóa sức lao động.",
+    "explanation": "Hàng hóa sức lao động là loại hàng hóa đặc biệt mà khi sử dụng (tiêu dùng) có khả năng tạo ra một lượng giá trị mới lớn hơn giá trị của bản thân nó."
+  },
+  {
+    "id": 115,
+    "question": "Thành phần nào cấu thành nên giá trị mới do lao động sống của công nhân tạo ra trong sản xuất?",
+    "options": [
+      "c + v",
+      "v + m",
+      "c + m",
+      "c + v + m"
+    ],
+    "answer": "v + m",
+    "explanation": "Giá trị mới được tạo ra trong quá trình sản xuất hoàn toàn do lao động sống thực hiện, bao gồm tư bản khả biến (v) và giá trị thặng dư (m)."
+  },
+  {
+    "id": 116,
+    "question": "Nếu gọi t là thời gian lao động tất yếu và t' là thời gian lao động thặng dư, tỷ suất giá trị thặng dư (m') còn được tính bằng công thức nào?",
+    "options": [
+      "m' = (t / t') x 100%",
+      "m' = (t' / t) x 100%",
+      "m' = [t' / (t + t')] x 100%",
+      "m' = [t / (t + t')] x 100%"
+    ],
+    "answer": "m' = (t' / t) x 100%",
+    "explanation": "Tỷ suất giá trị thặng dư biểu thị tỷ lệ thời gian lao động thặng dư t' so với thời gian lao động tất yếu t: m' = (t' / t) x 100%."
+  },
+  {
+    "id": 117,
+    "question": "Trong các yếu tố sau, yếu tố nào thuộc về Tư bản cố định?",
+    "options": [
+      "Sức lao động của công nhân.",
+      "Nguyên, nhiên, vật liệu.",
+      "Máy móc, thiết bị, nhà xưởng.",
+      "Tiền lương trả cho người lao động."
+    ],
+    "answer": "Máy móc, thiết bị, nhà xưởng.",
+    "explanation": "Tư bản cố định là bộ phận tư bản sản xuất tồn tại dưới dạng máy móc, thiết bị, nhà xưởng... tham gia toàn bộ vào sản xuất nhưng giá trị chuyển dần từng phần vào sản phẩm."
+  },
+  {
+    "id": 118,
+    "question": "Yếu tố nào dưới đây thuộc về Tư bản lưu động?",
+    "options": [
+      "Nhà xưởng sản xuất.",
+      "Máy móc tự động hóa.",
+      "Nguyên liệu và tiền lương.",
+      "Hệ thống kho bãi."
+    ],
+    "answer": "Nguyên liệu và tiền lương.",
+    "explanation": "Tư bản lưu động gồm nguyên, nhiên, vật liệu và tư bản khả biến (tiền lương), có đặc điểm là giá trị được chuyển hết một lần vào sản phẩm sau mỗi chu kỳ."
+  },
+  {
+    "id": 119,
+    "question": "Mục đích trực tiếp của việc nghiên cứu sự phân chia tư bản thành Tư bản cố định và Tư bản lưu động là gì?",
+    "options": [
+      "Tìm ra nguồn gốc sinh ra giá trị thặng dư.",
+      "Hiểu rõ phương thức chuyển giá trị của chúng vào sản phẩm và tốc độ chu chuyển tư bản.",
+      "Vạch trần bản chất bóc lột của nhà tư bản.",
+      "Xác định tỷ lệ thất nghiệp trong xã hội."
+    ],
+    "answer": "Hiểu rõ phương thức chuyển giá trị của chúng vào sản phẩm và tốc độ chu chuyển tư bản.",
+    "explanation": "Việc phân chia thành tư bản cố định và tư bản lưu động nhằm giải thích phương thức dịch chuyển giá trị vào sản phẩm và tính toán tốc độ chu chuyển vốn."
+  },
+  {
+    "id": 120,
+    "question": "Nguồn gốc bản chất của Lao động cụ thể trong sản xuất hàng hóa là gì?",
+    "options": [
+      "Tạo ra giá trị thặng dư.",
+      "Tạo ra giá trị của hàng hóa.",
+      "Bảo tồn và chuyển dịch giá trị cũ (c) vào sản phẩm mới.",
+      "Tạo ra tư bản khả biến."
+    ],
+    "answer": "Bảo tồn và chuyển dịch giá trị cũ (c) vào sản phẩm mới.",
+    "explanation": "Lao động cụ thể của công nhân có vai trò chuyển giá trị của tư liệu sản xuất (c) vào sản phẩm mới."
+  },
+  {
+    "id": 121,
+    "question": "Vai trò của Lao động trừu tượng của công nhân trong quá trình sản xuất hàng hóa là gì?",
+    "options": [
+      "Chuyển giá trị của máy móc vào sản phẩm.",
+      "Tạo ra giá trị mới (v + m).",
+      "Tiết kiệm chi phí nguyên vật liệu.",
+      "Bảo tồn nguyên vẹn tư bản bất biến."
+    ],
+    "answer": "Tạo ra giá trị mới (v + m).",
+    "explanation": "Lao động trừu tượng của người công nhân làm tăng thêm giá trị, tạo ra giá trị mới bao gồm v và m."
+  },
+  {
+    "id": 122,
+    "question": "Trường hợp nào sau đây làm tăng khối lượng giá trị thặng dư (M) mà nhà tư bản thu được?",
+    "options": [
+      "Tăng tỷ suất giá trị thặng dư (m').",
+      "Tăng tổng tư bản khả biến (V).",
+      "Tăng cả tỷ suất m' và quy mô vốn V.",
+      "Cả A, B và C đều đúng."
+    ],
+    "answer": "Cả A, B và C đều đúng.",
+    "explanation": "Vì M = m' x V nên khối lượng M tăng khi tỷ suất m' tăng, quy mô V tăng hoặc cả hai cùng tăng."
+  },
+  {
+    "id": 123,
+    "question": "Biện pháp nào dưới đây KHÔNG phải là phương pháp gia tăng bóc lột giá trị thặng dư tuyệt đối?",
+    "options": [
+      "Kéo dài thời gian làm việc trong ngày từ 8 giờ lên 10 giờ.",
+      "Tăng cường độ lao động của công nhân trong giờ làm việc.",
+      "Ứng dụng dây chuyền công nghệ tự động hóa để rút ngắn thời gian lao động tất yếu.",
+      "Bắt công nhân làm thêm giờ vào ngày nghỉ."
+    ],
+    "answer": "Ứng dụng dây chuyền công nghệ tự động hóa để rút ngắn thời gian lao động tất yếu.",
+    "explanation": "Ứng dụng công nghệ để rút ngắn thời gian lao động tất yếu là phương pháp sản xuất giá trị thặng dư tương đối."
+  },
+  {
+    "id": 124,
+    "question": "Năng suất lao động xã hội tăng lên trong các ngành sản xuất tư liệu sinh hoạt sẽ dẫn đến kết quả gì?",
+    "options": [
+      "Giá trị sức lao động tăng lên.",
+      "Giá trị sức lao động giảm xuống.",
+      "Thời gian lao động tất yếu tăng lên.",
+      "Tỷ suất giá trị thặng dư giảm xuống."
+    ],
+    "answer": "Giá trị sức lao động giảm xuống.",
+    "explanation": "Năng suất tăng làm giá trị tư liệu sinh hoạt giảm, dẫn tới giá trị sức lao động giảm, rút ngắn thời gian tất yếu và tăng thời gian thặng dư."
+  },
+  {
+    "id": 125,
+    "question": "Khái niệm 'Bần cùng hóa giai cấp công nhân' trong học thuyết tích lũy tư bản của Mác bao gồm những khía cạnh nào?",
+    "options": [
+      "Bần cùng hóa tương đối.",
+      "Bần cùng hóa tuyệt đối.",
+      "Cả bần cùng hóa tương đối và tuyệt đối.",
+      "Không có hiện tượng bần cùng hóa."
+    ],
+    "answer": "Cả bần cùng hóa tương đối và tuyệt đối.",
+    "explanation": "Tích lũy tư bản dẫn đến hai hình thức bần cùng hóa: tương đối (tỷ trọng thu nhập so với tư bản giảm) và tuyệt đối (mức sống sa sút)."
+  },
+  {
+    "id": 126,
+    "question": "Yếu tố nào sau đây quyết định quy mô của tư bản bất biến (c) cần thiết trong sản xuất?",
+    "options": [
+      "Trình độ phát triển của kỹ thuật và công nghệ.",
+      "Nhu cầu tiêu dùng của nhà tư bản.",
+      "Số lượng công nhân nghỉ việc.",
+      "Tỷ lệ lạm phát trên thị trường."
+    ],
+    "answer": "Trình độ phát triển của kỹ thuật và công nghệ.",
+    "explanation": "Trình độ kỹ thuật công nghệ quyết định lượng tư liệu sản xuất mà một công nhân có thể sử dụng (cấu tạo kỹ thuật)."
+  },
+  {
+    "id": 127,
+    "question": "Sự chênh lệch giữa Chi phí sản xuất tư bản chủ nghĩa (K = c + v) và Giá trị hàng hóa (W = c + v + m) chính là:",
+    "options": [
+      "Tư bản khả biến (v).",
+      "Giá trị thặng dư (m).",
+      "Tư bản bất biến (c).",
+      "Lợi tức (z)."
+    ],
+    "answer": "Giá trị thặng dư (m).",
+    "explanation": "Chênh lệch W - K = (c + v + m) - (c + v) = m (giá trị thặng dư)."
+  },
+  {
+    "id": 128,
+    "question": "Tại sao nhà tư bản lại quan tâm đến Tỷ suất lợi nhuận (p') hơn là Tỷ suất giá trị thặng dư (m')?",
+    "options": [
+      "Vì p' phản ánh mức tỷ suất tiền lời thu được trên tổng số vốn K đã ứng ra.",
+      "Vì p' cho biết chính xác trình độ bóc lột công nhân.",
+      "Vì m' không thể tính toán được bằng tiền.",
+      "Vì p' luôn nhỏ hơn 0."
+    ],
+    "answer": "Vì p' phản ánh mức tỷ suất tiền lời thu được trên tổng số vốn K đã ứng ra.",
+    "explanation": "Nhà tư bản bỏ ra tổng vốn K (c+v) nên họ quan tâm đến mức doanh lợi thu được trên toàn bộ số vốn đó (p')."
+  },
+  {
+    "id": 129,
+    "question": "Khi so sánh về mặt lượng giữa Lợi nhuận (p) và Giá trị thặng dư (m) của toàn bộ xã hội tư bản, mối quan hệ nào sau đây là đúng?",
+    "options": [
+      "Tổng p lớn hơn tổng m.",
+      "Tổng p nhỏ hơn tổng m.",
+      "Tổng p bằng tổng m.",
+      "Không thể so sánh."
+    ],
+    "answer": "Tổng p bằng tổng m.",
+    "explanation": "Xét trên phạm vi toàn xã hội, tổng lợi nhuận thu được luôn bằng tổng giá trị thặng dư do giai cấp công nhân tạo ra."
+  },
+  {
+    "id": 130,
+    "question": "Sự tự do di chuyển vốn từ ngành này sang ngành khác nhằm tìm kiếm nơi có tỷ suất lợi nhuận cao hơn sẽ dẫn đến hệ quả gì?",
+    "options": [
+      "Hình thành Giá trị thặng dư siêu ngạch.",
+      "Hình thành Tỷ suất lợi nhuận bình quân và Lợi nhuận bình quân.",
+      "Làm phá sản toàn bộ nền kinh tế.",
+      "Xóa bỏ hoàn toàn sự cạnh tranh."
+    ],
+    "answer": "Hình thành Tỷ suất lợi nhuận bình quân và Lợi nhuận bình quân.",
+    "explanation": "Cạnh tranh giữa các ngành dẫn tới di chuyển vốn, san bằng các tỷ suất lợi nhuận khác nhau thành tỷ suất lợi nhuận bình quân."
+  },
+  {
+    "id": 131,
+    "question": "Giá cả sản xuất của hàng hóa trong nền kinh tế tư bản chủ nghĩa được tính bằng công thức nào?",
+    "options": [
+      "Giá cả sản xuất = Chi phí sản xuất (K) + Lợi nhuận bình quân (p_trung_binh).",
+      "Giá cả sản xuất = c + v + m.",
+      "Giá cả sản xuất = c + m.",
+      "Giá cả sản xuất = Chi phí sản xuất (K) + Giá trị thặng dư siêu ngạch."
+    ],
+    "answer": "Giá cả sản xuất = Chi phí sản xuất (K) + Lợi nhuận bình quân (p_trung_binh).",
+    "explanation": "Khi lợi nhuận bình quân hình thành, giá trị hàng hóa chuyển hóa thành giá cả sản xuất = K + p_trung_binh."
+  },
+  {
+    "id": 132,
+    "question": "Thương nhân tư bản thu được Lợi nhuận thương nghiệp bằng cách nào?",
+    "options": [
+      "Bán hàng hóa cao hơn giá trị xã hội cho người tiêu dùng.",
+      "Mua hàng hóa của nhà tư bản công nghiệp với giá thấp hơn giá trị và bán ra theo đúng giá trị.",
+      "Ép giá nông dân thu mua nông sản.",
+      "Tự sản xuất hàng hóa riêng để bán."
+    ],
+    "answer": "Mua hàng hóa của nhà tư bản công nghiệp với giá thấp hơn giá trị và bán ra theo đúng giá trị.",
+    "explanation": "Nhà tư bản công nghiệp nhường một phần giá trị thặng dư cho nhà tư bản thương nghiệp bằng cách bán sỉ hàng hóa thấp hơn giá trị."
+  },
+  {
+    "id": 133,
+    "question": "Nguồn gốc thực sự của Lợi tức (z) trả cho ngân hàng hay nhà tư bản cho vay là từ đâu?",
+    "options": [
+      "Do sự biến hóa tự nhiên của tiền tệ theo thời gian.",
+      "Là một phần của Giá trị thặng dư do công nhân tạo ra trong sản xuất.",
+      "Do người vay tự bỏ tiền túi ra trả.",
+      "Do ngân hàng tự in thêm tiền mặt."
+    ],
+    "answer": "Là một phần của Giá trị thặng dư do công nhân tạo ra trong sản xuất.",
+    "explanation": "Nhà tư bản đi vay dùng tiền vay vào sản xuất kinh doanh đẻ ra m, rồi trích một phần m đó trả cho người cho vay dưới dạng lợi tức z."
+  },
+  {
+    "id": 134,
+    "question": "Địa tô tuyệt đối dưới chủ nghĩa tư bản sinh ra từ đâu?",
+    "options": [
+      "Do sự thâm canh tăng vốn vào đất đai.",
+      "Do độ màu mỡ tự nhiên của đất đai.",
+      "Do chế độ tư hữu về đất đai ngăn cản sự tự do di chuyển vốn vào nông nghiệp.",
+      "Do đất đai ở gần thị trường tiêu thụ."
+    ],
+    "answer": "Do chế độ tư hữu về đất đai ngăn cản sự tự do di chuyển vốn vào nông nghiệp.",
+    "explanation": "Tư hữu đất đai cản trở bình quân hóa lợi nhuận trong nông nghiệp, giữ lại phần lợi nhuận siêu ngạch thành địa tô tuyệt đối nộp cho địa chủ."
+  },
+  {
+    "id": 135,
+    "question": "Địa tô chênh lệch II hình thành trên cơ sở nào?",
+    "options": [
+      "Độ màu mỡ tự nhiên của đất đai.",
+      "Vị trí địa lý thuận lợi của mảnh đất.",
+      "Kết quả của việc đầu tư thâm canh, cải tiến kỹ thuật trên cùng một diện tích đất.",
+      "Do chính phủ quy định giá thuê đất."
+    ],
+    "answer": "Kết quả của việc đầu tư thâm canh, cải tiến kỹ thuật trên cùng một diện tích đất.",
+    "explanation": "Địa tô chênh lệch II do đầu tư thâm canh, tăng thêm vốn và áp dụng kỹ thuật mới trên cùng một thửa đất mang lại."
+  },
+  {
+    "id": 136,
+    "question": "Nguyên nhân căn bản làm cho Tỷ suất lợi nhuận (p') có xu hướng giảm trong quá trình phát triển của chủ nghĩa tư bản là gì?",
+    "options": [
+      "Do cấu tạo hữu cơ của tư bản (c/v) ngày càng tăng.",
+      "Do công nhân làm việc ngày càng ít đi.",
+      "Do nhà tư bản trả tiền lương quá cao.",
+      "Do hàng hóa không bán được."
+    ],
+    "answer": "Do cấu tạo hữu cơ của tư bản (c/v) ngày càng tăng.",
+    "explanation": "Tích lũy tư bản làm c/v tăng, tức tư bản khả biến v (nguồn gốc sinh ra m) chiếm tỷ trọng nhỏ dần trong tổng vốn K, khiến p' giảm."
+  },
+  {
+    "id": 137,
+    "question": "Khai niệm 'Hao mòn vô hình' của tư bản cố định là gì?",
+    "options": [
+      "Sự mất giá trị sử dụng do máy móc bị gỉ sét, hư hỏng tự nhiên.",
+      "Sự mất giá trị của máy móc cũ do sự xuất hiện của máy móc mới tiên tiến hơn hoặc do năng suất sản xuất máy móc tăng lên.",
+      "Sự mất mát vật tư do thiên tai gây ra.",
+      "Sự giảm bớt tư bản khả biến."
+    ],
+    "answer": "Sự mất giá trị của máy móc cũ do sự xuất hiện của máy móc mới tiên tiến hơn hoặc do năng suất sản xuất máy móc tăng lên.",
+    "explanation": "Hao mòn vô hình là sự mất giá của máy móc thiết bị đang dùng do tiến bộ công nghệ sinh ra thiết bị mới rẻ hơn hoặc hiệu quả hơn."
+  },
+  {
+    "id": 138,
+    "question": "Khi tốc độ chu chuyển của tư bản tăng lên, điều gì sẽ xảy ra với lượng Giá trị thặng dư hàng năm (M_nam)?",
+    "options": [
+      "M_nam giảm xuống.",
+      "M_nam tăng lên.",
+      "M_nam không đổi.",
+      "M_nam bằng 0."
+    ],
+    "answer": "M_nam tăng lên.",
+    "explanation": "Tốc độ chu chuyển nhanh nghĩa là vốn v quay vòng nhiều lần trong năm, giúp tạo ra khối lượng m hàng năm lớn hơn."
+  },
+  {
+    "id": 139,
+    "question": "Yếu tố nào cấu thành nên Chi phí thực tế của sản xuất hàng hóa đối với xã hội?",
+    "options": [
+      "c + v",
+      "c + v + m",
+      "v + m",
+      "K + p"
+    ],
+    "answer": "c + v + m",
+    "explanation": "Chi phí thực tế để sản xuất hàng hóa về mặt xã hội chính là toàn bộ lao động quá khứ c và lao động sống v + m tích lũy tạo thành giá trị W."
+  },
+  {
+    "id": 140,
+    "question": "Điểm khác biệt cốt lõi giữa Chi phí sản xuất TBCN (K) và Chi phí thực tế (W) là gì?",
+    "options": [
+      "Chi phí K chỉ tính hao phí tư bản của chủ (c+v), còn W tính toàn bộ hao phí lao động xã hội (c+v+m).",
+      "Chi phí K lớn hơn chi phí W.",
+      "Chi phí K không chứa tư bản khả biến.",
+      "Cả hai chi phí đều giống nhau hoàn toàn."
+    ],
+    "answer": "Chi phí K chỉ tính hao phí tư bản của chủ (c+v), còn W tính toàn bộ hao phí lao động xã hội (c+v+m).",
+    "explanation": "Chi phí TBCN K = c + v chỉ phản ánh hao phí tư bản bỏ ra, bỏ qua phần lao động không công m của người lao động."
+  },
+  {
+    "id": 141,
+    "question": "Khái niệm 'Giá trị thặng dư độc quyền' xuất hiện trong giai đoạn nào của chủ nghĩa tư bản?",
+    "options": [
+      "Chủ nghĩa tư bản tự do cạnh tranh.",
+      "Chủ nghĩa tư bản độc quyền.",
+      "Thời kỳ tích lũy nguyên thủy.",
+      "Chủ nghĩa tư bản thế kỷ 16."
+    ],
+    "answer": "Chủ nghĩa tư bản độc quyền.",
+    "explanation": "Giá trị thặng dư độc quyền thu được nhờ nắm giữ vị trí độc quyền trên thị trường và áp đặt giá cả độc quyền."
+  },
+  {
+    "id": 142,
+    "question": "Giá cả độc quyền cao giúp các tập đoàn độc quyền thu được yếu tố nào?",
+    "options": [
+      "Lợi nhuận bình quân.",
+      "Lợi nhuận độc quyền cao.",
+      "Địa tô chênh lệch I.",
+      "Tư bản khả biến lớn."
+    ],
+    "answer": "Lợi nhuận độc quyền cao.",
+    "explanation": "Bằng cách bán hàng với giá cả độc quyền cao, các tổ chức độc quyền thu về lợi nhuận độc quyền vượt xa lợi nhuận bình quân."
+  },
+  {
+    "id": 143,
+    "question": "Công thức chung của tư bản (T - H - T') phản ánh điều gì trong nền kinh tế?",
+    "options": [
+      "Mọi hành vi mua bán trong xã hội.",
+      "Mục đích duy nhất của sự vận động tư bản là sự tăng lên của giá trị (sinh lời).",
+      "Sự trao đổi hàng hóa công bằng.",
+      "Sự biến mất của tiền tệ."
+    ],
+    "answer": "Mục đích duy nhất của sự vận động tư bản là sự tăng lên của giá trị (sinh lời).",
+    "explanation": "Công thức T - H - T' thể hiện bản chất vận động tư bản là hướng tới giá trị tăng thêm T' = T + ΔT."
+  },
+  {
+    "id": 144,
+    "question": "Cơ cấu giá trị của một hàng hóa xuất khẩu bao gồm c = 600, v = 200, m = 200. Tỷ suất giá trị thặng dư (m') của mặt hàng này là bao nhiêu?",
+    "options": [
+      "50%",
+      "100%",
+      "33.3%",
+      "200%"
+    ],
+    "answer": "100%",
+    "explanation": "Áp dụng công thức m' = (m/v) x 100% = (200 / 200) x 100% = 100%."
+  },
+  {
+    "id": 145,
+    "question": "Với dữ liệu c = 600, v = 200, m = 200, Tỷ suất lợi nhuận (p') của doanh nghiệp sản xuất hàng hóa trên bằng bao nhiêu?",
+    "options": [
+      "25%",
+      "33.3%",
+      "100%",
+      "20%"
+    ],
+    "answer": "25%",
+    "explanation": "Áp dụng công thức p' = [m / (c + v)] x 100% = [200 / (600 + 200)] x 100% = (200 / 800) x 100% = 25%."
+  },
+  {
+    "id": 146,
+    "question": "Giả sử một ngày làm việc là 8 giờ, thời gian lao động tất yếu là 4 giờ. Nếu nhà tư bản kéo dài ngày làm việc lên 10 giờ thì tỷ suất giá trị thặng dư m' thay đổi như thế nào?",
+    "options": [
+      "Tăng từ 100% lên 150%.",
+      "Giảm từ 100% xuống 50%.",
+      "Giữ nguyên 100%.",
+      "Tăng từ 100% lên 200%."
+    ],
+    "answer": "Tăng từ 100% lên 150%.",
+    "explanation": "Ban đầu: t = 4h, t' = 4h -> m' = 100%. Sau khi tăng lên 10h: t = 4h, t' = 6h -> m' = (6/4) x 100% = 150%."
+  },
+  {
+    "id": 147,
+    "question": "Nếu thời gian ngày làm việc giữ nguyên 8 giờ, nhờ tăng năng suất lao động làm thời gian lao động tất yếu giảm từ 4 giờ xuống 3 giờ. Tỷ suất giá trị thặng dư m' đạt bao nhiêu?",
+    "options": [
+      "166.67%",
+      "133.33%",
+      "100%",
+      "200%"
+    ],
+    "answer": "166.67%",
+    "explanation": "Thời gian thặng dư mới t' = 8 - 3 = 5h. Tỷ suất m' = (5 / 3) x 100% ≈ 166.67%."
+  },
+  {
+    "id": 148,
+    "question": "Bộ phận tư bản nào sau đây trực tiếp quyết định quy mô của Tiền công danh nghĩa?",
+    "options": [
+      "Tư bản bất biến c.",
+      "Tư bản khả biến v.",
+      "Tư bản cố định.",
+      "Địa tô chênh lệch."
+    ],
+    "answer": "Tư bản khả biến v.",
+    "explanation": "Tư bản khả biến v chính là khoản vốn ứng ra dưới dạng tiền lương/tiền công cho người lao động."
+  },
+  {
+    "id": 149,
+    "question": "Tiền công thực tế của người công nhân sẽ giảm xuống khi nào?",
+    "options": [
+      "Tiền công danh nghĩa không đổi nhưng giá cả hàng hóa tiêu dùng tăng vọt (lạm phát).",
+      "Tiền công danh nghĩa tăng nhanh hơn tốc độ tăng giá tiêu dùng.",
+      "Giá trị tư liệu sinh hoạt giảm xuống.",
+      "Nhà tư bản cho công nhân nghỉ phép có lương."
+    ],
+    "answer": "Tiền công danh nghĩa không đổi nhưng giá cả hàng hóa tiêu dùng tăng vọt (lạm phát).",
+    "explanation": "Tiền công thực tế đo bằng số lượng hàng hóa mua được, nên lạm phát tăng làm lượng hàng mua được giảm xuống."
+  },
+  {
+    "id": 150,
+    "question": "Hình thức tiền công theo thời gian là gì?",
+    "options": [
+      "Trả lương dựa trên số lượng sản phẩm làm ra.",
+      "Trả lương căn cứ vào thời gian làm việc của công nhân (giờ, ngày, tuần, tháng).",
+      "Trả lương dựa trên doanh thu bán hàng.",
+      "Trả lương theo chất lượng sản phẩm."
+    ],
+    "answer": "Trả lương căn cứ vào thời gian làm việc của công nhân (giờ, ngày, tuần, tháng).",
+    "explanation": "Tiền công theo thời gian tính trả tiền lương dựa vào độ dài thời gian lao động thực tế."
+  },
+  {
+    "id": 151,
+    "question": "Hình thức tiền công theo sản phẩm là gì?",
+    "options": [
+      "Trả lương dựa vào độ dài ngày làm việc.",
+      "Trả lương căn cứ vào số lượng đơn vị sản phẩm hoặc khối lượng công việc đã hoàn thành đạt chuẩn.",
+      "Trả lương cố định hàng tháng.",
+      "Trả lương bằng cổ phiếu công ty."
+    ],
+    "answer": "Trả lương căn cứ vào số lượng đơn vị sản phẩm hoặc khối lượng công việc đã hoàn thành đạt chuẩn.",
+    "explanation": "Tiền công theo sản phẩm tính tiền dựa trên số lượng sản phẩm hoàn thành."
+  },
+  {
+    "id": 152,
+    "question": "Nhà tư bản áp dụng hình thức trả tiền công theo sản phẩm nhằm mục đích chủ yếu gì?",
+    "options": [
+      "Dễ dàng kích thích công nhân tăng cường độ lao động để tự nâng cao năng suất.",
+      "Hỗ trợ người lao động nghèo.",
+      "Giảm bớt thời gian vận hành máy móc.",
+      "Xóa bỏ hoàn toàn giá trị thặng dư."
+    ],
+    "answer": "Dễ dàng kích thích công nhân tăng cường độ lao động để tự nâng cao năng suất.",
+    "explanation": "Trả lương sản phẩm buộc công nhân phải làm việc khẩn trương tăng cường độ để có thu nhập cao hơn."
+  },
+  {
+    "id": 153,
+    "question": "Giai đoạn đầu tiên của Tuần hoàn tư bản (T - H) thực hiện chức năng gì?",
+    "options": [
+      "Biến tư bản tiền tệ thành tư bản sản xuất (mua tư liệu sản xuất và sức lao động).",
+      "Trực tiếp tạo ra giá trị thặng dư.",
+      "Thực hiện giá trị của hàng hóa.",
+      "Tích lũy vốn phụ thêm."
+    ],
+    "answer": "Biến tư bản tiền tệ thành tư bản sản xuất (mua tư liệu sản xuất và sức lao động).",
+    "explanation": "Giai đoạn T - H chuẩn bị các yếu tố đầu vào cho sản xuất bằng cách dùng tiền mua tư liệu sản xuất và sức lao động."
+  },
+  {
+    "id": 154,
+    "question": "Giai đoạn thứ hai của Tuần hoàn tư bản (...SX...) thực hiện chức năng gì?",
+    "options": [
+      "Mua sắm nguyên vật liệu.",
+      "Thực hiện chức năng tư bản sản xuất: sản xuất ra hàng hóa mang giá trị thặng dư (H').",
+      "Bán hàng hóa thu tiền.",
+      "Cho vay vốn sinh lời."
+    ],
+    "answer": "Thực hiện chức năng tư bản sản xuất: sản xuất ra hàng hóa mang giá trị thặng dư (H').",
+    "explanation": "Giai đoạn sản xuất kết hợp lao động sống với tư liệu sản xuất tạo ra hàng hóa mới H' mang m."
+  },
+  {
+    "id": 155,
+    "question": "Giai đoạn thứ ba của Tuần hoàn tư bản (H' - T') thực hiện chức năng gì?",
+    "options": [
+      "Thực hiện chức năng tư bản hàng hóa: chuyển hóa hàng hóa thành tiền để thu về m.",
+      "Tuyển dụng công nhân mới.",
+      "Khấu hao máy móc nhà xưởng.",
+      "Thâm canh tăng năng suất."
+    ],
+    "answer": "Thực hiện chức năng tư bản hàng hóa: chuyển hóa hàng hóa thành tiền để thu về m.",
+    "explanation": "Giai đoạn H' - T' bán hàng hóa ra thị trường để biến giá trị hàng hóa và m thành tiền T'."
+  },
+  {
+    "id": 156,
+    "question": "Để quá trình tuần hoàn tư bản diễn ra bình thường, nhà tư bản cần phải đảm bảo điều kiện gì?",
+    "options": [
+      "Các giai đoạn tuần hoàn phải diễn ra liên tục theo không gian và thời gian.",
+      "Chỉ tập trung vào giai đoạn bán hàng.",
+      "Ngừng sản xuất để chờ giá hàng lên cao.",
+      "Không cần duy trì tư bản tiền tệ."
+    ],
+    "answer": "Các giai đoạn tuần hoàn phải diễn ra liên tục theo không gian và thời gian.",
+    "explanation": "Tư bản phải đồng thời tồn tại ở cả 3 hình thái và liên tục chuyển hóa qua các giai đoạn."
+  },
+  {
+    "id": 157,
+    "question": "Tốc độ chu chuyển của tư bản được đo bằng thước đo nào?",
+    "options": [
+      "Số vòng chu chuyển của tư bản thực hiện được trong một năm (n).",
+      "Tổng giá trị hàng hóa tiêu thụ.",
+      "Số lượng công nhân làm việc.",
+      "Thời gian nghỉ trưa của công nhân."
+    ],
+    "answer": "Số vòng chu chuyển của tư bản thực hiện được trong một năm (n).",
+    "explanation": "Tốc độ chu chuyển đo bằng n = CH / ch (với CH là thời gian 1 năm, ch là thời gian 1 vòng chu chuyển)."
+  },
+  {
+    "id": 158,
+    "question": "Rút ngắn Thời gian lưu thông của tư bản có tác dụng gì đối với doanh nghiệp?",
+    "options": [
+      "Giảm chi phí bảo quản, tăng tốc độ chu chuyển vốn và tăng lợi nhuận.",
+      "Làm giảm giá trị thặng dư.",
+      "Làm hỏng máy móc thiết bị.",
+      "Tăng thuế xuất nhập khẩu."
+    ],
+    "answer": "Giảm chi phí bảo quản, tăng tốc độ chu chuyển vốn và tăng lợi nhuận.",
+    "explanation": "Thời gian lưu thông (mua/bán) càng ngắn thì vòng quay vốn càng nhanh, giảm chi phí tồn kho."
+  },
+  {
+    "id": 159,
+    "question": "Khái niệm 'Cấu tạo kỹ thuật' của tư bản phản ánh điều gì?",
+    "options": [
+      "Tỷ lệ giữa khối lượng tư liệu sản xuất và số lượng sức lao động cần thiết để sử dụng tư liệu đó.",
+      "Tỷ lệ tiền tệ giữa tư bản bất biến và khả biến.",
+      "Tỷ lệ giữa máy móc nhập khẩu và máy móc nội địa.",
+      "Tỷ lệ giữa lãi suất và lợi nhuận."
+    ],
+    "answer": "Tỷ lệ giữa khối lượng tư liệu sản xuất và số lượng sức lao động cần thiết để sử dụng tư liệu đó.",
+    "explanation": "Cấu tạo kỹ thuật thể hiện mặt trang bị vật chất kỹ thuật của sản xuất."
+  },
+  {
+    "id": 160,
+    "question": "Khái niệm 'Cấu tạo giá trị' của tư bản phản ánh điều gì?",
+    "options": [
+      "Tỷ lệ theo giá trị giữa tư bản bất biến (c) và tư bản khả biến (v).",
+      "Tỷ lệ số lượng máy móc so với công nhân.",
+      "Tỷ lệ giữa tiền mặt và hàng tồn kho.",
+      "Mức độ hao mòn tài sản."
+    ],
+    "answer": "Tỷ lệ theo giá trị giữa tư bản bất biến (c) và tư bản khả biến (v).",
+    "explanation": "Cấu tạo giá trị phản ánh mặt giá trị c/v của tư bản ứng trước."
+  },
+  {
+    "id": 161,
+    "question": "Mối quan hệ giữa Cấu tạo hữu cơ (c/v) và Cấu tạo kỹ thuật là gì?",
+    "options": [
+      "Cấu tạo hữu cơ là cấu tạo giá trị do cấu tạo kỹ thuật quyết định và phản ánh sự biến đổi của cấu tạo kỹ thuật.",
+      "Cấu tạo hữu cơ hoàn toàn độc lập với cấu tạo kỹ thuật.",
+      "Cấu tạo kỹ thuật do cấu tạo hữu cơ quyết định.",
+      "Cả hai là một khái niệm duy nhất."
+    ],
+    "answer": "Cấu tạo hữu cơ là cấu tạo giá trị do cấu tạo kỹ thuật quyết định và phản ánh sự biến đổi của cấu tạo kỹ thuật.",
+    "explanation": "Cấu tạo hữu cơ biểu thị mặt giá trị c/v dựa trên sự quy định của mặt kỹ thuật trang thiết bị."
+  },
+  {
+    "id": 162,
+    "question": "Nguyên nhân chủ yếu sinh ra 'Nạn thất nghiệp' (Đội quân dự bị) trong chủ nghĩa tư bản là gì?",
+    "options": [
+      "Do cấu tạo hữu cơ c/v ngày càng tăng làm cho cầu về sức lao động giảm tương đối so với tốc độ tăng vốn.",
+      "Do người lao động lười biếng không chịu đi làm.",
+      "Do dân số phát triển quá nhanh.",
+      "Do chính phủ cấm mở rộng xí nghiệp."
+    ],
+    "answer": "Do cấu tạo hữu cơ c/v ngày càng tăng làm cho cầu về sức lao động giảm tương đối so với tốc độ tăng vốn.",
+    "explanation": "c/v tăng làm máy móc thay thế con người, làm cầu sức lao động tăng chậm hơn tốc độ tích lũy vốn."
+  },
+  {
+    "id": 163,
+    "question": "Điểm giống nhau cơ bản giữa Tích tụ tư bản và Tập trung tư bản là gì?",
+    "options": [
+      "Đều làm tăng quy mô của tư bản cá biệt.",
+      "Đều làm tăng ngay lập tức tổng tư bản xã hội.",
+      "Đều dựa trực tiếp vào việc tích lũy giá trị thặng dư.",
+      "Đều không chịu sự tác động của cạnh tranh."
+    ],
+    "answer": "Đều làm tăng quy mô của tư bản cá biệt.",
+    "explanation": "Cả hai quá trình đều có chung kết quả là mở rộng quy mô vốn tư bản cá biệt."
+  },
+  {
+    "id": 164,
+    "question": "Điểm khác biệt cơ bản giữa Tích tụ tư bản và Tập trung tư bản về tác động tới Tổng tư bản xã hội là gì?",
+    "options": [
+      "Tích tụ làm tăng tổng tư bản xã hội, còn Tập trung không làm tăng tổng tư bản xã hội.",
+      "Tập trung làm tăng tổng tư bản xã hội, còn Tích tụ thì không.",
+      "Cả hai đều làm giảm tổng tư bản xã hội.",
+      "Cả hai đều không làm thay đổi tổng tư bản xã hội."
+    ],
+    "answer": "Tích tụ làm tăng tổng tư bản xã hội, còn Tập trung không làm tăng tổng tư bản xã hội.",
+    "explanation": "Tích tụ làm tăng vốn từ m mới đẻ ra -> tăng vốn xã hội. Tập trung chỉ phân phối lại vốn sẵn có giữa các chủ xí nghiệp."
+  },
+  {
+    "id": 165,
+    "question": "Yếu tố nào đóng vai trò là 'Đòn đòn bẩy' mạnh mẽ nhất thúc đẩy quá trình Tập trung tư bản?",
+    "options": [
+      "Cạnh tranh và Hệ thống tín dụng (Ngân hàng).",
+      "Lòng nhân ái của nhà tư bản.",
+      "Sự can thiệp chính sách của nhà nước phong kiến.",
+      "Tỷ lệ sinh sản trong xã hội."
+    ],
+    "answer": "Cạnh tranh và Hệ thống tín dụng (Ngân hàng).",
+    "explanation": "Cạnh tranh thôn tính xí nghiệp nhỏ và tín dụng tập trung vốn là 2 đòn bẩy chính của tập trung tư bản."
+  },
+  {
+    "id": 166,
+    "question": "Tỷ suất lợi nhuận (p') phản ánh điều gì trong kinh doanh tư bản?",
+    "options": [
+      "Mức độ hiệu quả đầu tư sinh lời của toàn bộ vốn tư bản ứng trước (K).",
+      "Trình độ bóc lột chính xác của nhà tư bản đối với công nhân.",
+      "Tốc độ hao mòn máy móc.",
+      "Số lượng công nhân nghỉ việc."
+    ],
+    "answer": "Mức độ hiệu quả đầu tư sinh lời của toàn bộ vốn tư bản ứng trước (K).",
+    "explanation": "p' = (m / K) x 100% cho biết 100 đồng vốn đầu tư ứng ra thu về được bao nhiêu đồng lợi nhuận."
+  },
+  {
+    "id": 167,
+    "question": "Khi Tỷ suất giá trị thặng dư (m') tăng từ 100% lên 200% (các yếu tố khác không đổi), Tỷ suất lợi nhuận (p') sẽ biến động như thế nào?",
+    "options": [
+      "p' sẽ tăng lên.",
+      "p' sẽ giảm đi.",
+      "p' không đổi.",
+      "p' bằng 0."
+    ],
+    "answer": "p' sẽ tăng lên.",
+    "explanation": "Do p' tỷ lệ thuận với m' nên m' tăng làm p' tăng theo."
+  },
+  {
+    "id": 168,
+    "question": "Các nhân tố nào dưới đây tác động làm gia TĂNG Tỷ suất lợi nhuận (p')?",
+    "options": [
+      "Tăng tỷ suất m', tiết kiệm chi phí tư bản bất biến c, tăng tốc độ chu chuyển vốn.",
+      "Giảm tỷ suất m' và tăng tiền lương công nhân.",
+      "Kéo dài thời gian lưu thông.",
+      "Tăng hao mòn vô hình."
+    ],
+    "answer": "Tăng tỷ suất m', tiết kiệm chi phí tư bản bất biến c, tăng tốc độ chu chuyển vốn.",
+    "explanation": "Tăng m', giảm c (tiết kiệm K), và tăng n (tốc độ vòng quay) đều làm p' tăng lên."
+  },
+  {
+    "id": 169,
+    "question": "Sự hình thành Tỷ suất lợi nhuận bình quân sẽ chia toàn bộ Giá trị thặng dư trong xã hội như thế nào?",
+    "options": [
+      "Chia đều theo quy mô vốn đầu tư của từng ngành (vốn bằng nhau thu lợi nhuận bằng nhau).",
+      "Chi cho ngành nào có nhiều công nhân nhất.",
+      "Chia cho ngành nông nghiệp nhiều nhất.",
+      "Giữ nguyên không phân phối lại."
+    ],
+    "answer": "Chia đều theo quy mô vốn đầu tư của từng ngành (vốn bằng nhau thu lợi nhuận bằng nhau).",
+    "explanation": "Tỷ suất lợi nhuận bình quân phân phối lại m sao cho các lượng vốn K bằng nhau thu được p_trung_binh bằng nhau."
+  },
+  {
+    "id": 170,
+    "question": "Trong ngành có Cấu tạo hữu cơ tư bản (c/v) THẤP hơn mức trung bình xã hội, Giá cả sản xuất sẽ như thế nào so với Giá trị hàng hóa?",
+    "options": [
+      "Giá cả sản xuất Thấp hơn Giá trị hàng hóa.",
+      "Giá cả sản xuất Cao hơn Giá trị hàng hóa.",
+      "Giá cả sản xuất Bằng Giá trị hàng hóa.",
+      "Không thể xác định."
+    ],
+    "answer": "Giá cả sản xuất Thấp hơn Giá trị hàng hóa.",
+    "explanation": "Ngành c/v thấp tạo ra nhiều m thực tế, khi chuyển sang bán theo giá cả sản xuất (K + p_trung_binh) thì giá cả sản xuất nhỏ hơn giá trị m tạo ra."
+  },
+  {
+    "id": 171,
+    "question": "Trong ngành có Cấu tạo hữu cơ tư bản (c/v) CAO hơn mức trung bình xã hội, Giá cả sản xuất sẽ như thế nào so với Giá trị hàng hóa?",
+    "options": [
+      "Giá cả sản xuất Cao hơn Giá trị hàng hóa.",
+      "Giá cả sản xuất Thấp hơn Giá trị hàng hóa.",
+      "Giá cả sản xuất Bằng Giá trị hàng hóa.",
+      "Bằng 0."
+    ],
+    "answer": "Giá cả sản xuất Cao hơn Giá trị hàng hóa.",
+    "explanation": "Ngành c/v cao tạo ít m hơn, nhưng nhờ p_trung_binh bổ sung nên bán theo giá cả sản xuất cao hơn giá trị thực tế tạo ra."
+  },
+  {
+    "id": 172,
+    "question": "Hiện tượng di chuyển vốn giữa các ngành sản xuất chỉ chấm dứt khi nào?",
+    "options": [
+      "Khi tỷ suất lợi nhuận ở các ngành đã được san bằng thành Tỷ suất lợi nhuận bình quân.",
+      "Khi tất cả các công ty bị phá sản.",
+      "Khi nhà nước cấm di chuyển vốn.",
+      "Khi không còn công nhân làm việc."
+    ],
+    "answer": "Khi tỷ suất lợi nhuận ở các ngành đã được san bằng thành Tỷ suất lợi nhuận bình quân.",
+    "explanation": "Cạnh tranh liên ngành đạt trạng thái cân bằng tạm thời khi p' ở các ngành ngang bằng nhau."
+  },
+  {
+    "id": 173,
+    "question": "Tư bản giả (như cổ phiếu, trái phiếu) sinh ra lợi tức dựa trên cơ sở nào?",
+    "options": [
+      "Quyền sở hữu chứng khoán cho phép ăn chia một phần Giá trị thặng dư do sản xuất thực tạo ra.",
+      "Do chính tờ giấy chứng khoán tự sinh ra tiền.",
+      "Do sự can thiệp của chính phủ.",
+      "Do máy ATM in tiền."
+    ],
+    "answer": "Quyền sở hữu chứng khoán cho phép ăn chia một phần Giá trị thặng dư do sản xuất thực tạo ra.",
+    "explanation": "Thị trường chứng khoán (tư bản giả) phân phối lại phần m được tạo ra từ khu vực sản xuất thực."
+  },
+  {
+    "id": 174,
+    "question": "Tỷ suất lợi tức (z') được tính bằng tỷ lệ phần trăm giữa yếu tố nào?",
+    "options": [
+      "Tổng số lợi tức (z) thu được và Tổng số tư bản cho vay (S_vay).",
+      "Lợi tức z và Lợi nhuận bình quân.",
+      "Lợi tức z và Chi phí sản xuất K.",
+      "Lợi tức z và Tỷ suất bóc lột m'."
+    ],
+    "answer": "Tổng số lợi tức (z) thu được và Tổng số tư bản cho vay (S_vay).",
+    "explanation": "z' = (z / S_vay) x 100% phản ánh hiệu suất thu lợi tức trên vốn cho vay."
+  },
+  {
+    "id": 175,
+    "question": "Giới hạn vận động bình thường của Tỷ suất lợi tức (z') nằm trong khoảng nào?",
+    "options": [
+      "0 < z' < Tỷ suất lợi nhuận bình quân (p'_trung_binh).",
+      "z' > p'_trung_binh.",
+      "z' = m'.",
+      "z' < 0."
+    ],
+    "answer": "0 < z' < Tỷ suất lợi nhuận bình quân (p'_trung_binh).",
+    "explanation": "z' phải lớn hơn 0 thì mới cho vay và phải nhỏ hơn p'_trung_binh thì nhà tư bản đi vay mới có lời kinh doanh."
+  },
+  {
+    "id": 176,
+    "question": "Địa tô tư bản chủ nghĩa phản ánh mối quan hệ sản xuất giữa những giai cấp nào trong xã hội?",
+    "options": [
+      "Nhà tư bản kinh doanh nông nghiệp, Địa chủ sở hữu đất và Công nhân nông nghiệp làm thuê.",
+      "Chỉ giữa Địa chủ và Nông dân tự do.",
+      "Giữa Nhà nước và Doanh nghiệp.",
+      "Giữa Thương nhân và Người tiêu dùng."
+    ],
+    "answer": "Nhà tư bản kinh doanh nông nghiệp, Địa chủ sở hữu đất và Công nhân nông nghiệp làm thuê.",
+    "explanation": "Địa tô TBCN phản ánh quan hệ 3 bên: Địa chủ thu tiền thuê đất, Nhà tư bản nông nghiệp quản lý, Công nhân tạo ra m."
+  },
+  {
+    "id": 177,
+    "question": "Điểm giống nhau giữa Địa tô chênh lệch I và Địa tô chênh lệch II là gì?",
+    "options": [
+      "Đều có bản chất là Lợi nhuận siêu ngạch do lao động của công nhân nông nghiệp tạo ra.",
+      "Đều dựa vào việc thâm canh tăng vốn.",
+      "Đều do vị trí đất đai quyết định.",
+      "Đều nộp cho ngân hàng."
+    ],
+    "answer": "Đều có bản chất là Lợi nhuận siêu ngạch do lao động của công nhân nông nghiệp tạo ra.",
+    "explanation": "Cả hai loại địa tô chênh lệch đều xuất phát từ nguồn gốc chung là phần lợi nhuận siêu ngạch dôi ra ngoài p_trung_binh."
+  },
+  {
+    "id": 178,
+    "question": "Giá cả đất đai trong nền kinh tế thị trường được xác định dựa trên công thức đại số nào?",
+    "options": [
+      "Giá cả đất đai = (Địa tô hàng năm / Tỷ suất lợi tức ngân hàng) x 100%.",
+      "Giá cả đất đai = Chi phí sản xuất x 2.",
+      "Giá cả đất đai = Tổng tiền lương công nhân.",
+      "Giá cả đất đai = Giá trị thặng dư tuyệt đối."
+    ],
+    "answer": "Giá cả đất đai = (Địa tô hàng năm / Tỷ suất lợi tức ngân hàng) x 100%.",
+    "explanation": "Giá cả đất đai là địa tô tư bản hóa, tính bằng số tiền gửi ngân hàng sinh ra khoản lợi tức bằng đúng mức địa tô đó."
+  },
+  {
+    "id": 179,
+    "question": "Điều kiện để một hàng hóa bán đúng Giá cả sản xuất mà nhà tư bản vẫn thu được Lợi nhuận bình quân là gì?",
+    "options": [
+      "Hình thành sự cạnh tranh tự do liên ngành san bằng tỷ suất lợi nhuận.",
+      "Nhà nước áp đặt giá cả.",
+      "Không có sự tham gia của công nhân.",
+      "Hàng hóa không có giá trị sử dụng."
+    ],
+    "answer": "Hình thành sự cạnh tranh tự do liên ngành san bằng tỷ suất lợi nhuận.",
+    "explanation": "Cạnh tranh liên ngành dẫn đến bán hàng theo Giá cả sản xuất = K + p_trung_binh giúp thu p_trung_binh."
+  },
+  {
+    "id": 180,
+    "question": "Tích lũy nguyên thủy của tư bản thực chất là quá trình gì trong lịch sử?",
+    "options": [
+      "Dùng bạo lực tách người sản xuất nhỏ khỏi tư liệu sản xuất và tập trung tiền bạc vào tay một số ít người.",
+      "Tiết kiệm chi tiêu cá nhân để mở rộng kinh doanh.",
+      "Nhận viện trợ từ nước ngoài.",
+      "Phát triển giáo dục cộng đồng."
+    ],
+    "answer": "Dùng bạo lực tách người sản xuất nhỏ khỏi tư liệu sản xuất và tập trung tiền bạc vào tay một số ít người.",
+    "explanation": "Tích lũy nguyên thủy diễn ra trước CNTB bằng bạo lực tước đoạt tư liệu sản xuất để tạo ra giai cấp làm thuê và tập trung vốn."
+  },
+  {
+    "id": 181,
+    "question": "Chức năng chính của Ngân hàng thương mại trong nền kinh tế TBCN là gì?",
+    "options": [
+      "Làm trung gian tiền tệ, huy động vốn nhàn rỗi và cho vay tư bản để thu lợi tức.",
+      "In tiền mặt phân phát cho người nghèo.",
+      "Trực tiếp quản lý các xí nghiệp sản xuất.",
+      "Quy định mức thuế thu nhập."
+    ],
+    "answer": "Làm trung gian tiền tệ, huy động vốn nhàn rỗi và cho vay tư bản để thu lợi tức.",
+    "explanation": "Ngân hàng kinh doanh tiền tệ, tập trung tiền nhàn rỗi cho vay thu lợi tức z và hưởng lợi nhuận ngân hàng."
+  },
+  {
+    "id": 182,
+    "question": "Lợi nhuận ngân hàng được xác định bằng khoản chênh lệch nào?",
+    "options": [
+      "Chênh lệch giữa Lợi tức cho vay thu về và Lợi tức nhận gửi trả cho người gửi tiền (sau khi trừ chi phí ngân hàng).",
+      "Tổng số tiền gửi của khách hàng.",
+      "Số tiền in ra hằng năm.",
+      "Tổng tài sản cố định của ngân hàng."
+    ],
+    "answer": "Chênh lệch giữa Lợi tức cho vay thu về và Lợi tức nhận gửi trả cho người gửi tiền (sau khi trừ chi phí ngân hàng).",
+    "explanation": "Lợi nhuận ngân hàng = Lợi tức cho vay - Lợi tức nhận gửi - Chi phí nghiệp vụ ngân hàng."
+  },
+  {
+    "id": 183,
+    "question": "Vì sao Mác khẳng định 'Bản chất của Tiền công che đậy sự bóc lột TBCN'?",
+    "options": [
+      "Vì nó làm cho người ta lầm tưởng tiền công là giá cả của toàn bộ lao động chứ không phải giá cả của hàng hóa sức lao động.",
+      "Vì tiền công luôn được trả bằng tiền mặt.",
+      "Vì tiền công cao hơn mức sống tối thiểu.",
+      "Vì công nhân được tự do tiêu tiền công."
+    ],
+    "answer": "Vì nó làm cho người ta lầm tưởng tiền công là giá cả của toàn bộ lao động chứ không phải giá cả của hàng hóa sức lao động.",
+    "explanation": "Tiền công trả sau ngày làm việc tạo ra ngộ nhận công nhân được trả tiền cho toàn bộ 8 giờ làm chứ không thấy phần lao động không công m."
+  },
+  {
+    "id": 184,
+    "question": "Khi quy mô Tư bản bất biến (c) tăng lên do hiện đại hóa máy móc, thị phần lao động sống v tương đối thay đổi như thế nào?",
+    "options": [
+      "Tỷ trọng v giảm xuống trong tổng chi phí K.",
+      "Tỷ trọng v tăng lên gấp đôi.",
+      "Tỷ trọng v không thay đổi.",
+      "v biến thành m."
+    ],
+    "answer": "Tỷ trọng v giảm xuống trong tổng chi phí K.",
+    "explanation": "Cấu tạo c/v tăng nghĩa là c tăng nhanh hơn v, làm tỷ trọng v thu hẹp trong tổng vốn K."
+  },
+  {
+    "id": 185,
+    "question": "Đặc điểm nào dưới đây mô tả chính xác bản chất của Giá trị thặng dư độc quyền?",
+    "options": [
+      "Là giá trị thặng dư thu được do áp đặt giá cả độc quyền cao khi bán và giá cả độc quyền thấp khi mua.",
+      "Do công nhân tự nguyện đóng góp cho tập đoàn độc quyền.",
+      "Do chính phủ trợ cấp hoàn toàn.",
+      "Chỉ xuất hiện trong nông nghiệp."
+    ],
+    "answer": "Là giá trị thặng dư thu được do áp đặt giá cả độc quyền cao khi bán và giá cả độc quyền thấp khi mua.",
+    "explanation": "Các tổ chức độc quyền chi phối thị trường ép giá mua và nâng giá bán để thu giá trị thặng dư độc quyền."
+  },
+  {
+    "id": 186,
+    "question": "Thâm canh trong nông nghiệp TBCN là phương thức như thế nào?",
+    "options": [
+      "Đầu tư thêm vốn, máy móc, phân bón và kỹ thuật tiên tiến trên cùng một diện tích đất để tăng sản lượng.",
+      "Mở rộng thêm diện tích đất canh tác mới.",
+      "Bỏ hoang đất đai để chờ giá tăng.",
+      "Giảm bớt số lượng nhân công."
+    ],
+    "answer": "Đầu tư thêm vốn, máy móc, phân bón và kỹ thuật tiên tiến trên cùng một diện tích đất để tăng sản lượng.",
+    "explanation": "Thâm canh là tăng chi phí đầu tư khoa học kỹ thuật trên từng đơn vị diện tích nhằm nâng cao năng suất."
+  },
+  {
+    "id": 187,
+    "question": "Nguyên nhân hình thành Địa tô độc quyền là gì?",
+    "options": [
+      "Do sự tồn tại của các loại đất có điều kiện đặc biệt (như đất trồng nho ngon, khoáng sản hiếm) sản xuất ra sản phẩm độc quyền bán với giá độc quyền.",
+      "Do địa chủ tự nâng giá thuê đất.",
+      "Do đất đai bị bão lụt.",
+      "Do tư bản nông nghiệp bị phá sản."
+    ],
+    "answer": "Do sự tồn tại của các loại đất có điều kiện đặc biệt (như đất trồng nho ngon, khoáng sản hiếm) sản xuất ra sản phẩm độc quyền bán với giá độc quyền.",
+    "explanation": "Đất đặc biệt tạo nông sản quý bán theo giá độc quyền thu lợi nhuận siêu ngạch độc quyền tạo thành địa tô độc quyền."
+  },
+  {
+    "id": 188,
+    "question": "Giá trị thặng dư thu được do kéo dài ngày lao động vượt quá thời gian lao động tất yếu gọi là gì?",
+    "options": [
+      "Giá trị thặng dư tuyệt đối.",
+      "Giá trị thặng dư tương đối.",
+      "Giá trị thặng dư siêu ngạch.",
+      "Lợi nhuận thương nghiệp."
+    ],
+    "answer": "Giá trị thặng dư tuyệt đối.",
+    "explanation": "Phương pháp kéo dài độ dài ngày làm việc trực tiếp tạo ra giá trị thặng dư tuyệt đối."
+  },
+  {
+    "id": 189,
+    "question": "Rút ngắn thời gian lao động tất yếu dựa trên tăng năng suất lao động xã hội tạo ra loại giá trị thặng dư nào?",
+    "options": [
+      "Giá trị thặng dư tương đối.",
+      "Giá trị thặng dư tuyệt đối.",
+      "Địa tô tuyệt đối.",
+      "Tư bản khả biến."
+    ],
+    "answer": "Giá trị thặng dư tương đối.",
+    "explanation": "Giảm thời gian tất yếu bằng tăng năng suất xã hội sinh ra giá trị thặng dư tương đối."
+  },
+  {
+    "id": 190,
+    "question": "Phần chênh lệch giữa giá trị xã hội của hàng hóa và giá trị cá biệt của doanh nghiệp cải tiến kỹ thuật gọi là gì?",
+    "options": [
+      "Giá trị thặng dư siêu ngạch.",
+      "Giá trị thặng dư tuyệt đối.",
+      "Tư bản lưu động.",
+      "Lợi tức ngân hàng."
+    ],
+    "answer": "Giá trị thặng dư siêu ngạch.",
+    "explanation": "Doanh nghiệp có giá thành cá biệt thấp hơn giá trị thị trường thu được phần chênh lệch gọi là m siêu ngạch."
+  },
+  {
+    "id": 191,
+    "question": "Yếu tố nào đóng vai trò là nguồn gốc thực sự sinh ra toàn bộ Giá trị thặng dư?",
+    "options": [
+      "Lao động sống của người công nhân làm thuê.",
+      "Máy móc thiết bị hiện đại.",
+      "Tài năng quản lý của nhà tư bản.",
+      "Đất đai tự nhiên."
+    ],
+    "answer": "Lao động sống của người công nhân làm thuê.",
+    "explanation": "Chỉ có lao động sống hao phí trong quá trình sản xuất mới có khả năng tạo ra giá trị mới lớn hơn v."
+  },
+  {
+    "id": 192,
+    "question": "Trong công thức W = c + v + m, nếu nhà tư bản đổi mới công nghệ làm c tăng lên thì điều gì xảy ra với Cấu tạo hữu cơ c/v?",
+    "options": [
+      "c/v tăng lên.",
+      "c/v giảm xuống.",
+      "c/v bằng 0.",
+      "c/v không thay đổi."
+    ],
+    "answer": "c/v tăng lên.",
+    "explanation": "Máy móc hiện đại hơn đồng nghĩa c tăng nhanh hơn v làm chỉ số c/v tăng lên."
+  },
+  {
+    "id": 193,
+    "question": "Tốc độ chu chuyển tư bản được tính theo công thức n = CH / ch. Nếu thời gian 1 vòng chu chuyển (ch) giảm từ 6 tháng xuống 3 tháng thì số vòng chu chuyển (n) trong năm thay đổi như thế nào?",
+    "options": [
+      "Tăng từ 2 vòng lên 4 vòng.",
+      "Giảm từ 4 vòng xuống 2 vòng.",
+      "Giữ nguyên 2 vòng.",
+      "Tăng lên 12 vòng."
+    ],
+    "answer": "Tăng từ 2 vòng lên 4 vòng.",
+    "explanation": "CH = 12 tháng. Ban đầu n = 12/6 = 2 vòng. Khi ch = 3 tháng thì n = 12/3 = 4 vòng."
+  },
+  {
+    "id": 194,
+    "question": "Tái sản xuất mở rộng TBCN được thực hiện chủ yếu thông qua phương thức nào?",
+    "options": [
+      "Tích lũy tư bản (chuyển m thành tư bản phụ thêm).",
+      "Vay nợ nước ngoài.",
+      "Giảm bớt lương công nhân.",
+      "Tiêu dùng hết giá trị thặng dư."
+    ],
+    "answer": "Tích lũy tư bản (chuyển m thành tư bản phụ thêm).",
+    "explanation": "Tích lũy tư bản trích m làm vốn bổ sung là con đường cơ bản thực hiện tái sản xuất mở rộng."
+  },
+  {
+    "id": 195,
+    "question": "Sự phân chia Giá trị thặng dư giữa Tư bản công nghiệp và Tư bản thương nghiệp dựa trên quy luật nào?",
+    "options": [
+      "Quy luật Tỷ suất lợi nhuận bình quân.",
+      "Quy luật Cung cầu.",
+      "Quy luật Lưu thông tiền tệ.",
+      "Quy luật Giá trị độc quyền."
+    ],
+    "answer": "Quy luật Tỷ suất lợi nhuận bình quân.",
+    "explanation": "Tư bản công nghiệp nhường m cho tư bản thương nghiệp theo tỷ suất lợi nhuận bình quân giữa 2 ngành."
+  },
+  {
+    "id": 196,
+    "question": "Hình thức biểu hiện nào dưới đây KHÔNG xuất phát từ nguồn gốc Giá trị thặng dư?",
+    "options": [
+      "Lợi nhuận bình quân.",
+      "Lợi tức ngân hàng.",
+      "Địa tô tư bản.",
+      "Giá trị nguyên vật liệu tiêu hao."
+    ],
+    "answer": "Giá trị nguyên vật liệu tiêu hao.",
+    "explanation": "Giá trị nguyên vật liệu tiêu hao thuộc tư bản bất biến c (chuyển dịch giá trị cũ), không phải là hình thức biểu hiện của m."
+  },
+  {
+    "id": 197,
+    "question": "Trong giai đoạn Chủ nghĩa tư bản tự do cạnh tranh, Quy luật Giá trị thặng dư biểu hiện thành quy luật nào?",
+    "options": [
+      "Quy luật Tỷ suất lợi nhuận bình quân.",
+      "Quy luật Giá cả độc quyền.",
+      "Quy luật Tích lũy nguyên thủy.",
+      "Quy luật Địa tô độc quyền."
+    ],
+    "answer": "Quy luật Tỷ suất lợi nhuận bình quân.",
+    "explanation": "Cạnh tranh tự do giữa các ngành biến quy luật giá trị thặng dư thành quy luật tỷ suất lợi nhuận bình quân."
+  },
+  {
+    "id": 198,
+    "question": "Trong giai đoạn Chủ nghĩa tư bản độc quyền, Quy luật Giá trị thặng dư biểu hiện thành quy luật nào?",
+    "options": [
+      "Quy luật Lợi nhuận độc quyền cao.",
+      "Quy luật Lợi nhuận bình quân.",
+      "Quy luật Lưu thông hàng hóa giản đơn.",
+      "Quy luật Giá cả sản xuất."
+    ],
+    "answer": "Quy luật Lợi nhuận độc quyền cao.",
+    "explanation": "Do sự thống trị độc quyền, quy luật giá trị thặng dư biểu hiện thành quy luật lợi nhuận độc quyền cao."
+  },
+  {
+    "id": 199,
+    "question": "Bản chất của Tích tụ tư bản là gì?",
+    "options": [
+      "Mở rộng quy mô tư bản cá biệt thông qua việc trực tiếp biến một phần giá trị thặng dư thành tư bản phụ thêm.",
+      "Sáp nhập nhiều công ty nhỏ thành một tập đoàn lớn.",
+      "Phát hành cổ phiếu ra công chúng.",
+      "Mua bán nợ trên thị trường tài chính."
+    ],
+    "answer": "Mở rộng quy mô tư bản cá biệt thông qua việc trực tiếp biến một phần giá trị thặng dư thành tư bản phụ thêm.",
+    "explanation": "Tích tụ tư bản xuất phát trực tiếp từ kết quả tích lũy m của chính xí nghiệp đó."
+  },
+  {
+    "id": 200,
+    "question": "Bản chất của Tập trung tư bản là gì?",
+    "options": [
+      "Sự hợp nhất nhiều tư bản cá biệt sẵn có trong xã hội thành một tư bản cá biệt lớn hơn.",
+      "Trích giá trị thặng dư hàng năm để mua thêm máy móc.",
+      "Tăng thêm số lượng công nhân làm thuê.",
+      "Mở rộng diện tích nhà xưởng sản xuất."
+    ],
+    "answer": "Sự hợp nhất nhiều tư bản cá biệt sẵn có trong xã hội thành một tư bản cá biệt lớn hơn.",
+    "explanation": "Tập trung tư bản là sự liên kết hay sáp nhập các tư bản cá biệt nhỏ đang tồn tại lại với nhau."
+  },
+  {
+    "id": 201,
+    "question": "Thời gian sản xuất của tư bản KHÔNG bao gồm khoảng thời gian nào dưới đây?",
+    "options": [
+      "Thời gian lao động.",
+      "Thời gian gián đoạn lao động (gián đoạn tự nhiên).",
+      "Thời gian dự trữ sản xuất.",
+      "Thời gian vận chuyển hàng hóa từ kho đến nơi tiêu thụ."
+    ],
+    "answer": "Thời gian vận chuyển hàng hóa từ kho đến nơi tiêu thụ.",
+    "explanation": "Thời gian vận chuyển hàng hóa thuộc về Thời gian lưu thông, không nằm trong Thời gian sản xuất."
+  },
+  {
+    "id": 202,
+    "question": "Yếu tố nào sau đây trực tiếp làm RÚT NGẮN Thời gian sản xuất của doanh nghiệp?",
+    "options": [
+      "Áp dụng tiến bộ khoa học kỹ thuật để rút ngắn thời gian gián đoạn tự nhiên (như dùng chất xúc tác, công nghệ sấy nhanh).",
+      "Kéo dài thời gian lưu kho của sản phẩm.",
+      "Tăng khoảng cách địa lý đến thị trường tiêu thụ.",
+      "Thủ tục thanh toán ngân hàng kéo dài."
+    ],
+    "answer": "Áp dụng tiến bộ khoa học kỹ thuật để rút ngắn thời gian gián đoạn tự nhiên (như dùng chất xúc tác, công nghệ sấy nhanh).",
+    "explanation": "Ứng dụng công nghệ giúp tác động hóa học/sinh học diễn ra nhanh hơn, làm giảm thời gian gián đoạn tự nhiên trong khâu sản xuất."
+  },
+  {
+    "id": 203,
+    "question": "Thời gian lưu thông của tư bản bao gồm những khoảng thời gian nào?",
+    "options": [
+      "Thời gian mua các yếu tố sản xuất (T - H) và thời gian bán hàng hóa (H' - T').",
+      "Thời gian công nhân đứng máy sản xuất.",
+      "Thời gian nguyên vật liệu nằm trong kho dự trữ.",
+      "Thời gian bảo dưỡng máy móc định kỳ."
+    ],
+    "answer": "Thời gian mua các yếu tố sản xuất (T - H) và thời gian bán hàng hóa (H' - T').",
+    "explanation": "Thời gian lưu thông là tổng thời gian tư bản nằm trong khâu lưu thông để thực hiện hai hành vi mua và bán."
+  },
+  {
+    "id": 204,
+    "question": "Lợi nhuận công nghiệp (p_cong_nghiep) là gì?",
+    "options": [
+      "Phần giá trị thặng dư còn lại do nhà tư bản công nghiệp thu được sau khi đã trừ đi phần nhường cho tư bản thương nghiệp, lợi tức và địa tô.",
+      "Toàn bộ tổng giá trị hàng hóa.",
+      "Tiền lương trả cho kỹ sư nhà máy.",
+      "Chi phí khấu hao tài sản cố định."
+    ],
+    "answer": "Phần giá trị thặng dư còn lại do nhà tư bản công nghiệp thu được sau khi đã trừ đi phần nhường cho tư bản thương nghiệp, lợi tức và địa tô.",
+    "explanation": "Nhà tư bản công nghiệp tạo ra m nhưng phải phân phối một phần dưới dạng p thương nghiệp, lợi tức z, địa tô g; phần còn lại là p công nghiệp."
+  },
+  {
+    "id": 205,
+    "question": "Vì sao thương nhân tư bản không trực tiếp tạo ra giá trị thặng dư nhưng vẫn được hưởng Lợi nhuận thương nghiệp?",
+    "options": [
+      "Vì thương nhân đảm nhận khâu lưu thông, giúp nhà tư bản công nghiệp tiết kiệm chi phí và thời gian bán hàng.",
+      "Vì thương nhân ép giá người mua.",
+      "Vì chính phủ tài trợ hoàn toàn.",
+      "Vì thương nhân tự in ra tiền."
+    ],
+    "answer": "Vì thương nhân đảm nhận khâu lưu thông, giúp nhà tư bản công nghiệp tiết kiệm chi phí và thời gian bán hàng.",
+    "explanation": "Phân công lao động làm thương nghiệp đảm nhận việc bán hàng, giúp tư bản công nghiệp quay vòng vốn nhanh hơn nên được chia một phần m."
+  },
+  {
+    "id": 206,
+    "question": "Nhà tư bản thương nghiệp ứng vốn ra để làm gì?",
+    "options": [
+      "Mua hàng từ nhà sản xuất công nghiệp và trang bị cơ sở vật chất, trả lương cho nhân viên bán hàng.",
+      "Trực tiếp mua máy móc sản xuất.",
+      "Đầu tư mua đất đai nông nghiệp.",
+      "Trả tiền bảo hiểm y tế cho công nhân nhà máy."
+    ],
+    "answer": "Mua hàng từ nhà sản xuất công nghiệp và trang bị cơ sở vật chất, trả lương cho nhân viên bán hàng.",
+    "explanation": "Tư bản thương nghiệp ứng vốn vào khâu lưu thông để ứng trước tiền hàng và duy trì mạng lưới phân phối."
+  },
+  {
+    "id": 207,
+    "question": "Nguồn gốc của Lợi nhuận ngân hàng là gì?",
+    "options": [
+      "Một phần Giá trị thặng dư do công nhân tạo ra trong khu vực sản xuất vật chất.",
+      "Do ngân hàng thu phí chuyển tiền của khách hàng.",
+      "Do ngân hàng đầu tư chứng khoán ảo.",
+      "Do sự biến động tăng giá của đồng tiền."
+    ],
+    "answer": "Một phần Giá trị thặng dư do công nhân tạo ra trong khu vực sản xuất vật chất.",
+    "explanation": "Lợi nhuận ngân hàng thu được từ chênh lệch lãi suất cho vay và nhận gửi, bản chất đều rút từ giá trị thặng dư của khu vực sản xuất."
+  },
+  {
+    "id": 208,
+    "question": "Công ty cổ phần là hình thức doanh nghiệp xuất hiện do kết quả của quá trình nào?",
+    "options": [
+      "Sự phát triển mạnh mẽ của Tập trung tư bản và Hệ thống tín dụng.",
+      "Sự giải thể của các nhà máy vừa và nhỏ.",
+      "Sự can thiệp cưỡng chế của nhà nước phong kiến.",
+      "Sự suy giảm nhu cầu tiêu dùng."
+    ],
+    "answer": "Sự phát triển mạnh mẽ của Tập trung tư bản và Hệ thống tín dụng.",
+    "explanation": "Công ty cổ phần là hình thức tập trung tư bản quy mô lớn thông qua phát hành cổ phiếu huy động vốn xã hội."
+  },
+  {
+    "id": 209,
+    "question": "Cổ tức (Dividend) là gì?",
+    "options": [
+      "Phần thu nhập nhận được từ cổ phiếu dựa trên kết quả lợi nhuận của công ty cổ phần.",
+      "Số tiền lương cố định hàng tháng.",
+      "Khoản tiền thưởng nghỉ hưu.",
+      "Chi phí quảng cáo của doanh nghiệp."
+    ],
+    "answer": "Phần thu nhập nhận được từ cổ phiếu dựa trên kết quả lợi nhuận của công ty cổ phần.",
+    "explanation": "Cổ tức là phần lợi nhuận sau thuế của công ty cổ phần được chia cho các cổ đông theo số lượng cổ phiếu nắm giữ."
+  },
+  {
+    "id": 210,
+    "question": "Thị trường chứng khoán là nơi diễn ra các hoạt động gì?",
+    "options": [
+      "Mua bán các loại giấy tờ có giá (như cổ phiếu, trái phiếu) hay tư bản giả.",
+      "Trao đổi trực tiếp nguyên vật liệu sản xuất.",
+      "Bán lẻ hàng tiêu dùng.",
+      "Đấu giá nông sản."
+    ],
+    "answer": "Mua bán các loại giấy tờ có giá (như cổ phiếu, trái phiếu) hay tư bản giả.",
+    "explanation": "Thị trường chứng khoán là thị trường tài chính chuyên giao dịch các chứng khoán (tư bản giả)."
+  },
+  {
+    "id": 211,
+    "question": "Địa tô tuyệt đối xuất hiện trên loại đất đai nào?",
+    "options": [
+      "Trên tất cả các loại đất nông nghiệp canh tác, kể cả đất xấu nhất.",
+      "Chỉ trên đất siêu màu mỡ.",
+      "Chỉ trên đất gần thủ đô.",
+      "Chỉ trên đất trồng hoa cây cảnh."
+    ],
+    "answer": "Trên tất cả các loại đất nông nghiệp canh tác, kể cả đất xấu nhất.",
+    "explanation": "Vì độc quyền tư hữu đất đai, địa chủ đòi hỏi thu địa tô trên mọi mảnh đất cho thuê, kể cả thửa đất xấu nhất."
+  },
+  {
+    "id": 212,
+    "question": "Ai là người trực tiếp trả Địa tô cho địa chủ?",
+    "options": [
+      "Nhà tư bản kinh doanh nông nghiệp đi thuê đất.",
+      "Người công nhân nông nghiệp.",
+      "Người tiêu dùng sản phẩm.",
+      "Ngân hàng thương mại."
+    ],
+    "answer": "Nhà tư bản kinh doanh nông nghiệp đi thuê đất.",
+    "explanation": "Nhà tư bản nông nghiệp đứng ra hợp đồng thuê đất và nộp khoản tiền địa tô cho địa chủ."
+  },
+  {
+    "id": 213,
+    "question": "Thủ đoạn 'Tăng cường độ lao động' khác với 'Tăng năng suất lao động' ở điểm nào?",
+    "options": [
+      "Tăng cường độ làm hao phí nhiều sức lực hơn trong cùng thời gian, còn tăng năng suất làm giảm giá trị đơn vị hàng hóa nhờ công nghệ.",
+      "Tăng cường độ làm giảm chi phí nguyên liệu.",
+      "Tăng năng suất làm công nhân mệt mỏi hơn.",
+      "Cả hai giống hệt nhau hoàn toàn."
+    ],
+    "answer": "Tăng cường độ làm hao phí nhiều sức lực hơn trong cùng thời gian, còn tăng năng suất làm giảm giá trị đơn vị hàng hóa nhờ công nghệ.",
+    "explanation": "Tăng cường độ làm tăng mật độ lao động (tiêu hao sức lực hơn), còn tăng năng suất dựa trên cải tiến kỹ thuật làm tăng số sản phẩm."
+  },
+  {
+    "id": 214,
+    "question": "Lao động thặng dư là gì?",
+    "options": [
+      "Phần lao động sống của công nhân tiêu hao ngoài thời gian lao động tất yếu, tạo ra giá trị thặng dư.",
+      "Lao động bị bỏ hoang không sử dụng.",
+      "Lao động làm ra sản phẩm hỏng.",
+      "Lao động của nhà tư bản."
+    ],
+    "answer": "Phần lao động sống của công nhân tiêu hao ngoài thời gian lao động tất yếu, tạo ra giá trị thặng dư.",
+    "explanation": "Lao động thặng dư là phần lao động không được trả công, sinh ra lượng giá trị thặng dư m cho nhà tư bản."
+  },
+  {
+    "id": 215,
+    "question": "Khái niệm 'Ngày lao động' trong xã hội TBCN bị giới hạn bởi hai yếu tố nào?",
+    "options": [
+      "Giới hạn thể chất (sinh lý) của công nhân và giới hạn xã hội (đấu tranh của giai cấp công nhân).",
+      "Thời tiết và mùa vụ.",
+      "Lãi suất ngân hàng và tiền thuế.",
+      "Số lượng máy móc trong kho."
+    ],
+    "answer": "Giới hạn thể chất (sinh lý) của công nhân và giới hạn xã hội (đấu tranh của giai cấp công nhân).",
+    "explanation": "Ngày làm việc không thể kéo dài 24h vì công nhân cần ăn ngủ (sinh lý) và chịu tác động bởi phong trào đấu tranh đòi giảm giờ làm (xã hội)."
+  },
+  {
+    "id": 216,
+    "question": "Sự xuất hiện của 'Giá trị thặng dư siêu ngạch' có tính chất gì trong một ngành sản xuất?",
+    "options": [
+      "Có tính chất tạm thời đối với từng doanh nghiệp đi đầu, nhưng tồn tại thường xuyên trong xã hội.",
+      "Có tính chất vĩnh viễn đối với một xí nghiệp.",
+      "Không bao giờ bị đe dọa biến mất.",
+      "Do nhà nước cấp phép độc quyền."
+    ],
+    "answer": "Có tính chất tạm thời đối với từng doanh nghiệp đi đầu, nhưng tồn tại thường xuyên trong xã hội.",
+    "explanation": "Khi công nghệ mới bị đối thủ bắt chước, m siêu ngạch ở xí nghiệp đó mất đi, nhưng lại xuất hiện ở xí nghiệp mới vừa cải tiến."
+  },
+  {
+    "id": 217,
+    "question": "Vì sao Mác khẳng định 'Giá trị thặng dư siêu ngạch là động lực mạnh mẽ thúc đẩy lực lượng sản xuất phát triển'?",
+    "options": [
+      "Vì các nhà tư bản tranh nhau cải tiến kỹ thuật, đổi mới công nghệ để thu giá trị thặng dư siêu ngạch.",
+      "Vì nó giúp tăng lương cho công nhân.",
+      "Vì nó làm giảm cạnh tranh.",
+      "Vì nó triệt tiêu nguy cơ phá sản."
+    ],
+    "answer": "Vì các nhà tư bản tranh nhau cải tiến kỹ thuật, đổi mới công nghệ để thu giá trị thặng dư siêu ngạch.",
+    "explanation": "Cuộc đua giành m siêu ngạch buộc các doanh nghiệp liên tục đổi mới thiết bị, thúc đẩy lực lượng sản xuất tiến lên."
+  },
+  {
+    "id": 218,
+    "question": "Khi tất cả các xí nghiệp trong một ngành đều áp dụng công nghệ mới tiên tiến, Giá trị thặng dư siêu ngạch trong ngành đó sẽ biến chuyển thành gì?",
+    "options": [
+      "Chuyển hóa thành Giá trị thặng dư tương đối của toàn xã hội.",
+      "Chuyển thành Giá trị thặng dư tuyệt đối.",
+      "Biến thành Địa tô chênh lệch I.",
+      "Trở thành Lợi tức ngân hàng."
+    ],
+    "answer": "Chuyển hóa thành Giá trị thặng dư tương đối của toàn xã hội.",
+    "explanation": "Khi công nghệ mới phổ biến, giá trị xã hội của sản phẩm giảm xuống, làm giảm giá trị sức lao động và tăng m tương đối toàn xã hội."
+  },
+  {
+    "id": 219,
+    "question": "Tái sản xuất là gì?",
+    "options": [
+      "Quá trình sản xuất được lặp đi lặp lại và tiếp diễn một cách liên tục theo thời gian.",
+      "Sự chế tạo lại một sản phẩm bị hỏng.",
+      "Việc thu hồi vốn đầu tư.",
+      "Việc đóng cửa xí nghiệp cũ mở xí nghiệp mới."
+    ],
+    "answer": "Quá trình sản xuất được lặp đi lặp lại và tiếp diễn một cách liên tục theo thời gian.",
+    "explanation": "Sản xuất không thể dừng lại mà phải liên tục lặp lại theo chu kỳ, quá trình đó gọi là tái sản xuất."
+  },
+  {
+    "id": 220,
+    "question": "Thành phần nào dưới đây phản ánh đúng quy mô Tích lũy tư bản của một doanh nghiệp?",
+    "options": [
+      "Phần giá trị thặng dư m được nhà tư bản giữ lại nhập vào vốn ứng trước c + v.",
+      "Tổng số vốn vay ngân hàng.",
+      "Tiền bán tài sản thanh lý.",
+      "Tổng quỹ tiền lương trả cho nhân viên."
+    ],
+    "answer": "Phần giá trị thặng dư m được nhà tư bản giữ lại nhập vào vốn ứng trước c + v.",
+    "explanation": "Quy mô tích lũy chính là khoản m không bị tiêu dùng cá nhân mà đem tái đầu tư mua c và v phụ thêm."
+  },
+  {
+    "id": 221,
+    "question": "Quy luật Tích lũy tư bản dẫn đến hai kết quả trái ngược nhau ở hai cực xã hội là gì?",
+    "options": [
+      "Một cực tích lũy sự giàu có và tư bản; cực bên kia tích lũy sự bần cùng và sự phụ thuộc làm thuê.",
+      "Hai cực đều trở nên giàu có ngang nhau.",
+      "Hai cực đều bị suy thoái kinh tế.",
+      "Một cực sở hữu đất đai, cực kia sở hữu ngân hàng."
+    ],
+    "answer": "Một cực tích lũy sự giàu có và tư bản; cực bên kia tích lũy sự bần cùng và sự phụ thuộc làm thuê.",
+    "explanation": "Tích lũy tư bản làm tài sản tập trung vào tay giới chủ, còn người lao động ngày càng phụ thuộc vào việc bán sức lao động."
+  },
+  {
+    "id": 222,
+    "question": "Yếu tố nào làm cho Khối lượng giá trị thặng dư M tăng lên ngay cả khi Tỷ suất m' không đổi?",
+    "options": [
+      "Gia tăng quy mô của Tư bản khả biến (V) được sử dụng.",
+      "Giảm bớt số lượng công nhân.",
+      "Rút ngắn ngày làm việc.",
+      "Tăng giá trị tư bản bất biến."
+    ],
+    "answer": "Gia tăng quy mô của Tư bản khả biến (V) được sử dụng.",
+    "explanation": "Công thức M = m' x V, do đó khi m' cố định, chỉ cần tuyển thêm nhân công (tăng V) thì M sẽ tăng."
+  },
+  {
+    "id": 223,
+    "question": "Sự khác biệt giữa Tích tụ tư bản và Tập trung tư bản về Nguồn gốc vốn là gì?",
+    "options": [
+      "Tích tụ có nguồn gốc từ Giá trị thặng dư m; Tập trung có nguồn gốc từ các Tư bản cá biệt sẵn có trong xã hội.",
+      "Tích tụ lấy từ tiền vay ngân hàng; Tập trung lấy từ ngân sách nhà nước.",
+      "Tích tụ lấy từ tiền bán đất; Tập trung lấy từ tiền lãi tiết kiệm.",
+      "Cả hai đều xuất phát từ tiền trợ cấp."
+    ],
+    "answer": "Tích tụ có nguồn gốc từ Giá trị thặng dư m; Tập trung có nguồn gốc từ các Tư bản cá biệt sẵn có trong xã hội.",
+    "explanation": "Tích tụ dựa vào việc biến m thành tư bản phụ thêm; Tập trung dựa vào sáp nhập/thôn tính vốn có sẵn."
+  },
+  {
+    "id": 224,
+    "question": "Quá trình sáp nhập hai công ty nhỏ thành một tập đoàn lớn thuộc về hình thức nào?",
+    "options": [
+      "Tập trung tư bản.",
+      "Tích tụ tư bản.",
+      "Tái sản xuất giản đơn.",
+      "Tích lũy nguyên thủy."
+    ],
+    "answer": "Tập trung tư bản.",
+    "explanation": "Sáp nhập các tư bản cá biệt nhỏ sẵn có thành tư bản cá biệt lớn hơn là bản chất của Tập trung tư bản."
+  },
+  {
+    "id": 225,
+    "question": "Sự cạnh tranh trong nội bộ một ngành sản xuất dẫn đến kết quả gì?",
+    "options": [
+      "Hình thành Giá trị thị trường (Giá trị xã hội) của hàng hóa.",
+      "Hình thành Tỷ suất lợi nhuận bình quân.",
+      "Xóa bỏ hoàn toàn giá trị thặng dư.",
+      "Thống nhất tiền lương toàn quốc."
+    ],
+    "answer": "Hình thành Giá trị thị trường (Giá trị xã hội) của hàng hóa.",
+    "explanation": "Cạnh tranh nội bộ ngành buộc các xí nghiệp phải bán theo mức giá trị xã hội trung bình của ngành đó."
+  },
+  {
+    "id": 226,
+    "question": "Sự cạnh tranh giữa các ngành sản xuất khác nhau dẫn đến kết quả gì?",
+    "options": [
+      "Hình thành Tỷ suất lợi nhuận bình quân và Giá cả sản xuất.",
+      "Hình thành Tỷ suất giá trị thặng dư m'.",
+      "Làm giảm chi phí nguyên vật liệu.",
+      "Hình thành Tỷ suất lợi tức ngân hàng."
+    ],
+    "answer": "Hình thành Tỷ suất lợi nhuận bình quân và Giá cả sản xuất.",
+    "explanation": "Cạnh tranh liên ngành điều tiết dòng vốn, tạo ra tỷ suất lợi nhuận bình quân và biến giá trị thành giá cả sản xuất."
+  },
+  {
+    "id": 227,
+    "question": "Chi phí sản xuất TBCN (K) gồm những khoản nào?",
+    "options": [
+      "Chi phí mua Tư liệu sản xuất (c) và Chi phí mua Sức lao động (v).",
+      "Chi phí c + v + m.",
+      "Chi phí v + m.",
+      "Chi phí trả lãi ngân hàng."
+    ],
+    "answer": "Chi phí mua Tư liệu sản xuất (c) và Chi phí mua Sức lao động (v).",
+    "explanation": "Chi phí sản xuất TBCN K = c + v phản ánh số vốn nhà tư bản bỏ ra để tiến hành sản xuất."
+  },
+  {
+    "id": 228,
+    "question": "Mối quan hệ về mặt Lượng giữa Lợi nhuận (p) và Giá trị thặng dư (m) đối với một đơn vị hàng hóa cụ thể là gì?",
+    "options": [
+      "p có thể lớn hơn, nhỏ hơn hoặc bằng m tùy thuộc vào giá cả thị trường so với giá trị.",
+      "p luôn luôn bằng m trong mọi thời điểm.",
+      "p luôn luôn nhỏ hơn m.",
+      "p luôn luôn bằng 0."
+    ],
+    "answer": "p có thể lớn hơn, nhỏ hơn hoặc bằng m tùy thuộc vào giá cả thị trường so với giá trị.",
+    "explanation": "Đối với một hàng hóa cá biệt: bán cao hơn giá trị thì p > m; bán bằng giá trị thì p = m; bán thấp hơn giá trị nhưng cao hơn K thì p < m."
+  },
+  {
+    "id": 229,
+    "question": "Mối quan hệ về mặt Lượng giữa TỔNG Lợi nhuận (∑p) và TỔNG Giá trị thặng dư (∑m) trên phạm vi toàn xã hội là gì?",
+    "options": [
+      "∑p luôn luôn bằng ∑m.",
+      "∑p luôn lớn hơn ∑m.",
+      "∑p luôn nhỏ hơn ∑m.",
+      "Không có mối liên hệ."
+    ],
+    "answer": "∑p luôn luôn bằng ∑m.",
+    "explanation": "Do sự chênh lệch giá cả chỉ là sự phân phối lại giữa các nhà tư bản, nên trên phạm vi toàn xã hội tổng lợi nhuận luôn bằng tổng giá trị thặng dư."
+  },
+  {
+    "id": 230,
+    "question": "Khi Tỷ suất lợi nhuận bình quân hình thành, Giá trị hàng hóa (W = c + v + m) sẽ chuyển hóa thành hình thái nào?",
+    "options": [
+      "Giá cả sản xuất (Giá cả sản xuất = K + p_trung_binh).",
+      "Giá cả độc quyền.",
+      "Chi phí sản xuất K.",
+      "Giá trị thặng dư siêu ngạch."
+    ],
+    "answer": "Giá cả sản xuất (Giá cả sản xuất = K + p_trung_binh).",
+    "explanation": "Sự san bằng tỷ suất lợi nhuận biến giá trị hàng hóa thành Giá cả sản xuất = K + p_trung_binh."
+  },
+  {
+    "id": 231,
+    "question": "Trên phạm vi toàn xã hội, TỔNG Giá cả sản xuất luôn luôn bằng yếu tố nào?",
+    "options": [
+      "TỔNG Giá trị hàng hóa.",
+      "Tổng tư bản khả biến V.",
+      "Tổng lợi tức ngân hàng.",
+      "Tổng chi phí K."
+    ],
+    "answer": "TỔNG Giá trị hàng hóa.",
+    "explanation": "Vì ∑p_trung_binh = ∑m, nên tổng Giá cả sản xuất (∑K + ∑p_trung_binh) luôn bằng tổng Giá trị hàng hóa (∑K + ∑m)."
+  },
+  {
+    "id": 232,
+    "question": "Ai là người trực tiếp trả Lợi tức (z) cho nhà tư bản cho vay?",
+    "options": [
+      "Nhà tư bản đi vay (tư bản hoạt động trong sản xuất hoặc thương mại).",
+      "Người công nhân làm thuê.",
+      "Địa chủ.",
+      "Chính phủ."
+    ],
+    "answer": "Nhà tư bản đi vay (tư bản hoạt động trong sản xuất hoặc thương mại).",
+    "explanation": "Nhà tư bản đi vay dùng tiền vào kinh doanh đẻ ra lợi nhuận bình quân, sau đó trích một phần trả lợi tức z cho người cho vay."
+  },
+  {
+    "id": 233,
+    "question": "Khoản thu nhập mà nhà tư bản đi vay giữ lại sau khi đã trả Lợi tức (z) cho người cho vay gọi là gì?",
+    "options": [
+      "Lợi nhuận doanh nghiệp.",
+      "Địa tô chênh lệch.",
+      "Cổ tức.",
+      "Tư bản bất biến."
+    ],
+    "answer": "Lợi nhuận doanh nghiệp.",
+    "explanation": "Lợi nhuận bình quân của tư bản đi vay được chia làm 2 phần: Lợi tức z trả cho người cho vay và Lợi nhuận doanh nghiệp giữ lại."
+  },
+  {
+    "id": 234,
+    "question": "Tư bản tín dụng là gì?",
+    "options": [
+      "Tư bản tiền tệ được nhà tư bản cho vay ứng ra để thu lợi tức.",
+      "Số lượng máy móc trong kho.",
+      "Hàng hóa không bán được.",
+      "Tiền lương trả cho công nhân."
+    ],
+    "answer": "Tư bản tiền tệ được nhà tư bản cho vay ứng ra để thu lợi tức.",
+    "explanation": "Tư bản tín dụng (tư bản cho vay) là lượng vốn tiền tệ nhàn rỗi được đưa vào lưu thông cho vay sinh lời."
+  },
+  {
+    "id": 235,
+    "question": "Đặc điểm nổi bật của Tư bản cho vay (Tư bản tín dụng) là gì?",
+    "options": [
+      "Quyền sở hữu tư bản tách rời khỏi Quyền sử dụng tư bản.",
+      "Nhà tư bản cho vay trực tiếp quản lý nhà máy.",
+      "Không thu được lợi nhuận.",
+      "Chỉ hoạt động trong nông nghiệp."
+    ],
+    "answer": "Quyền sở hữu tư bản tách rời khỏi Quyền sử dụng tư bản.",
+    "explanation": "Người cho vay giữ Quyền sở hữu vốn nhưng nhượng Quyền sử dụng vốn cho người đi vay trong một thời gian."
+  },
+  {
+    "id": 236,
+    "question": "Địa tô chênh lệch I thu được trên những thửa đất có đặc điểm gì?",
+    "options": [
+      "Đất đai có độ màu mỡ tự nhiên tốt hoặc có vị trí địa lý thuận lợi.",
+      "Đất đai bị cằn cỗi hoàn toàn.",
+      "Đất do đầu tư thâm canh lâu năm.",
+      "Đất đai ở vùng sa mạc."
+    ],
+    "answer": "Đất đai có độ màu mỡ tự nhiên tốt hoặc có vị trí địa lý thuận lợi.",
+    "explanation": "Địa tô chênh lệch I gắn liền với điều kiện tự nhiên đất đai màu mỡ hoặc gần thị trường tiêu thụ."
+  },
+  {
+    "id": 237,
+    "question": "Địa tô chênh lệch II xuất hiện là do phương thức kinh doanh nông nghiệp nào?",
+    "options": [
+      "Kinh doanh nông nghiệp theo phương thức thâm canh (đầu tư thêm tư bản vào cùng một thửa đất).",
+      "Kinh doanh quảng canh (mở rộng thêm đất mới).",
+      "Bỏ hoang đất đai.",
+      "Sử dụng công cụ thô sơ."
+    ],
+    "answer": "Kinh doanh nông nghiệp theo phương thức thâm canh (đầu tư thêm tư bản vào cùng một thửa đất).",
+    "explanation": "Thâm canh cải tiến kỹ thuật làm tăng năng suất trên cùng thửa đất, sinh ra lợi nhuận siêu ngạch biến thành địa tô chênh lệch II."
+  },
+  {
+    "id": 238,
+    "question": "Nguyên nhân sinh ra Địa tô chênh lệch là gì?",
+    "options": [
+      "Độc quyền kinh doanh tư bản chủ nghĩa trên đất đai.",
+      "Độc quyền tư hữu về đất đai.",
+      "Sự can thiệp của ngân hàng.",
+      "Giá phân bón giảm."
+    ],
+    "answer": "Độc quyền kinh doanh tư bản chủ nghĩa trên đất đai.",
+    "explanation": "Độc quyền kinh doanh đất đai ngăn cản sự bình quân hóa giá thành nông sản, giữ lại phần lợi nhuận siêu ngạch thành địa tô chênh lệch."
+  },
+  {
+    "id": 239,
+    "question": "Nguyên nhân sinh ra Địa tô tuyệt đối là gì?",
+    "options": [
+      "Độc quyền tư hữu về đất đai.",
+      "Độc quyền kinh doanh đất đai.",
+      "Độ màu mỡ của đất.",
+      "Vị trí gần đường giao thông."
+    ],
+    "answer": "Độc quyền tư hữu về đất đai.",
+    "explanation": "Chế độ tư hữu đất đai ngăn cản nông nghiệp tham gia bình quân hóa lợi nhuận, buộc xã hội mua nông sản theo giá trị cao hơn giá cả sản xuất."
+  },
+  {
+    "id": 240,
+    "question": "Nguồn gốc chung của tất cả các loại Địa tô TBCN (chênh lệch, tuyệt đối, độc quyền) là từ đâu?",
+    "options": [
+      "Phần Giá trị thặng dư do công nhân nông nghiệp tạo ra.",
+      "Do đất đai tự sinh ra.",
+      "Do thời tiết thuận lợi.",
+      "Do tài năng của địa chủ."
+    ],
+    "answer": "Phần Giá trị thặng dư do công nhân nông nghiệp tạo ra.",
+    "explanation": "Địa tô thực chất là phần m dôi ra ngoài lợi nhuận bình quân do sức lao động của công nhân nông nghiệp tạo ra."
+  },
+  {
+    "id": 241,
+    "question": "Hình thái vĩnh viễn của địa tô trong lịch sử xã hội loài người có đúng không?",
+    "options": [
+      "Không, địa tô mang bản chất lịch sử, thay đổi theo từng phương thức sản xuất.",
+      "Đúng, địa tô có từ thời nguyên thủy và tồn tại mãi mãi.",
+      "Đúng, địa tô do thiên nhiên quy định.",
+      "Đúng, địa tô không phụ thuộc quan hệ sản xuất."
+    ],
+    "answer": "Không, địa tô mang bản chất lịch sử, thay đổi theo từng phương thức sản xuất.",
+    "explanation": "Địa tô gắn liền với quan hệ sở hữu đất đai trong từng giai đoạn lịch sử (phong kiến, TBCN...)."
+  },
+  {
+    "id": 242,
+    "question": "Trong nền kinh tế TBCN, giá cả của nông phẩm được xác định dựa trên điều kiện sản xuất của loại đất nào?",
+    "options": [
+      "Điều kiện sản xuất trên vùng đất XẤU NHẤT.",
+      "Điều kiện sản xuất trên vùng đất TỐT NHẤT.",
+      "Điều kiện sản xuất trên vùng đất TRUNG BÌNH.",
+      "Giá do nhà nước ấn định."
+    ],
+    "answer": "Điều kiện sản xuất trên vùng đất XẤU NHẤT.",
+    "explanation": "Vì đất tốt có hạn, xã hội buộc phải canh tác cả đất xấu; để đất xấu có lời thì giá thị trường nông phẩm phải do chi phí đất xấu quyết định."
+  },
+  {
+    "id": 243,
+    "question": "Vì sao trên đất nông nghiệp TỐT và TRUNG BÌNH lại thu được Lợi nhuận siêu ngạch?",
+    "options": [
+      "Vì có chi phí sản xuất cá biệt thấp hơn chi phí sản xuất trên đất XẤU NHẤT nhưng lại bán theo giá của đất XẤU NHẤT.",
+      "Vì không tốn tiền trả lương công nhân.",
+      "Vì được miễn thuế hoàn toàn.",
+      "Vì sử dụng ít phân bón hơn."
+    ],
+    "answer": "Vì có chi phí sản xuất cá biệt thấp hơn chi phí sản xuất trên đất XẤU NHẤT nhưng lại bán theo giá của đất XẤU NHẤT.",
+    "explanation": "Nông phẩm bán theo giá quy định bởi đất xấu, nên đất tốt có chi phí cá biệt thấp hơn sẽ thu phần chênh lệch lớn (lợi nhuận siêu ngạch)."
+  },
+  {
+    "id": 244,
+    "question": "Khi thời hạn hợp đồng thuê đất kết thúc, phần Địa tô chênh lệch II (do thâm canh mang lại) sẽ thuộc về ai?",
+    "options": [
+      "Thuộc về Địa chủ sở hữu đất (địa chủ sẽ tăng giá thuê đất trong hợp đồng mới).",
+      "Thuộc về Nhà tư bản nông nghiệp vĩnh viễn.",
+      "Thuộc về Công nhân.",
+      "Thuộc về Ngân hàng."
+    ],
+    "answer": "Thuộc về Địa chủ sở hữu đất (địa chủ sẽ tăng giá thuê đất trong hợp đồng mới).",
+    "explanation": "Trong thời hạn hợp đồng, nhà tư bản hưởng m siêu ngạch thâm canh; khi hết hợp đồng, địa chủ nâng tiền thuê để chiếm lấy phần này."
+  },
+  {
+    "id": 245,
+    "question": "Chính vì lý do địa chủ sẽ chiếm lấy Địa tô chênh lệch II khi hết hợp đồng thuê đất, Nhà tư bản nông nghiệp thường có xu hướng hành động như thế nào?",
+    "options": [
+      "Tìm cách ký hợp đồng thuê đất dài hạn và bóc lột kiệt quệ độ màu mỡ đất đai trước khi hết hạn.",
+      "Chỉ ký hợp đồng thuê đất theo từng tháng.",
+      "Tự nguyện giao lại vốn cho địa chủ.",
+      "Không đầu tư máy móc."
+    ],
+    "answer": "Tìm cách ký hợp đồng thuê đất dài hạn và bóc lột kiệt quệ độ màu mỡ đất đai trước khi hết hạn.",
+    "explanation": "Thuê dài hạn giúp nhà tư bản thu trọn m siêu ngạch thâm canh; khi sắp hết hạn họ tận thu làm suy thoái đất."
+  },
+  {
+    "id": 246,
+    "question": "Giá cả đất đai tỷ lệ THUẬN với yếu tố nào và tỷ lệ NGHỊCH với yếu tố nào?",
+    "options": [
+      "Tỷ lệ THUẬN với Mức địa tô; Tỷ lệ NGHỊCH với Tỷ suất lợi tức ngân hàng.",
+      "Tỷ lệ THUẬN với Tỷ suất lợi tức; Tỷ lệ NGHỊCH với Địa tô.",
+      "Tỷ lệ THUẬN với Tiền lương; Tỷ lệ NGHỊCH với Lợi nhuận.",
+      "Tỷ lệ THUẬN với Thuế; Tỷ lệ NGHỊCH với Cung cầu."
+    ],
+    "answer": "Tỷ lệ THUẬN với Mức địa tô; Tỷ lệ NGHỊCH với Tỷ suất lợi tức ngân hàng.",
+    "explanation": "Công thức Giá cả đất = (Địa tô / z') x 100%. Địa tô càng cao thì đất càng đắt; z' ngân hàng càng cao thì giá đất càng giảm."
+  },
+  {
+    "id": 247,
+    "question": "Cấu tạo hữu cơ của tư bản trong ngành Nông nghiệp thường như thế nào so với ngành Công nghiệp?",
+    "options": [
+      "Cấu tạo hữu cơ nông nghiệp thường THẤP HƠN ngành công nghiệp.",
+      "Cấu tạo hữu cơ nông nghiệp thường CAO HƠN ngành công nghiệp.",
+      "Bằng nhau hoàn toàn.",
+      "Không thể so sánh."
+    ],
+    "answer": "Cấu tạo hữu cơ nông nghiệp thường THẤP HƠN ngành công nghiệp.",
+    "explanation": "Do nông nghiệp lạc hậu hơn về kỹ thuật nên tỷ lệ máy móc so với lao động thủ công (c/v) thấp hơn công nghiệp."
+  },
+  {
+    "id": 248,
+    "question": "Vì Cấu tạo hữu cơ c/v trong Nông nghiệp THẤP HƠN Công nghiệp, nên với một lượng vốn bằng nhau, ngành Nông nghiệp sẽ tạo ra điều gì?",
+    "options": [
+      "Tạo ra một lượng Giá trị thặng dư (m) LỚN HƠN ngành công nghiệp.",
+      "Tạo ra lượng m nhỏ hơn.",
+      "Không tạo ra giá trị thặng dư.",
+      "Tạo ra lợi tức ngân hàng cao hơn."
+    ],
+    "answer": "Tạo ra một lượng Giá trị thặng dư (m) LỚN HƠN ngành công nghiệp.",
+    "explanation": "c/v thấp nghĩa là tỷ trọng vốn v (mua sức lao động đẻ ra m) chiếm phần lớn hơn, do đó tạo ra khối lượng m cao hơn."
+  },
+  {
+    "id": 249,
+    "question": "Toàn bộ phần Giá trị thặng dư dôi ra ở ngành Nông nghiệp (do c/v thấp) không bị san bằng vào lợi nhuận bình quân mà biến thành gì?",
+    "options": [
+      "Địa tô tuyệt đối nộp cho địa chủ.",
+      "Lợi nhuận thương nghiệp.",
+      "Địa tô chênh lệch I.",
+      "Cổ tức."
+    ],
+    "answer": "Địa tô tuyệt đối nộp cho địa chủ.",
+    "explanation": "Chế độ tư hữu đất đai chặn sự di chuyển tự do của vốn, giữ lại phần m dôi ra này làm Địa tô tuyệt đối."
+  },
+  {
+    "id": 250,
+    "question": "Tích lũy nguyên thủy của tư bản diễn ra chủ yếu bằng phương pháp nào trong lịch sử?",
+    "options": [
+      "Bước tước đoạt tàn khốc đối với những người sản xuất nhỏ (nông dân, thợ thủ công) và cướp bóc thuộc địa.",
+      "Nâng cao tinh thần tiết kiệm.",
+      "Trao đổi tự do bình đẳng.",
+      "Thực hiện chính sách phúc lợi xã hội."
+    ],
+    "answer": "Bước tước đoạt tàn khốc đối với những người sản xuất nhỏ (nông dân, thợ thủ công) và cướp bóc thuộc địa.",
+    "explanation": "Mác viết: Tích lũy nguyên thủy được ghi chép vào lịch sử bằng những trang sách viết bằng máu và lửa (tước đoạt, cưỡng chế)."
+  },
+  {
+    "id": 251,
+    "question": "Hiện tượng 'Cừu ăn thịt người' trong lịch sử nước Anh thời kỳ Tích lũy nguyên thủy là phản ánh sự kiện gì?",
+    "options": [
+      "Thảm cảnh Rào đất cướp ruộng của giới chủ phong kiến/tư bản đuổi nông dân đi để trồng cỏ nuôi cừu lấy lông.",
+      "Dịch bệnh ở đàn cừu.",
+      "Chiến tranh giữa các bộ tộc.",
+      "Sự phát triển của ngành chăn nuôi gia súc."
+    ],
+    "answer": "Thảm cảnh Rào đất cướp ruộng của giới chủ phong kiến/tư bản đuổi nông dân đi để trồng cỏ nuôi cừu lấy lông.",
+    "explanation": "Phong trào 'Rào đất biến ruộng thành đồng cỏ nuôi cừu' tước đoạt tư liệu sản xuất của hàng triệu nông dân Anh."
+  },
+  {
+    "id": 252,
+    "question": "Quy luật Giá trị thặng dư có vai trò như thế nào trong phương thức sản xuất TBCN?",
+    "options": [
+      "Là quy luật kinh tế tuyệt đối, quyết định toàn bộ sự phát triển và suy vong của chủ nghĩa tư bản.",
+      "Là quy luật phụ có thể có hoặc không.",
+      "Chỉ hoạt động trong thời kỳ khủng hoảng.",
+      "Do chính phủ ban hành."
+    ],
+    "answer": "Là quy luật kinh tế tuyệt đối, quyết định toàn bộ sự phát triển và suy vong của chủ nghĩa tư bản.",
+    "explanation": "Sản xuất giá trị thặng dư là động lực cơ bản, là quy luật kinh tế tuyệt đối chi phối phương thức sản xuất TBCN."
+  },
+  {
+    "id": 253,
+    "question": "Mâu thuẫn cơ bản của chủ nghĩa tư bản thể hiện qua Quy luật Giá trị thặng dư là gì?",
+    "options": [
+      "Mâu thuẫn giữa tính chất xã hội hóa ngày càng cao của lực lượng sản xuất với chế độ chiếm hữu tư nhân TBCN về tư liệu sản xuất.",
+      "Mâu thuẫn giữa người mua và người bán.",
+      "Mâu thuẫn giữa nông nghiệp và công nghiệp.",
+      "Mâu thuẫn giữa tiền mặt và tiền chuyển khoản."
+    ],
+    "answer": "Mâu thuẫn giữa tính chất xã hội hóa ngày càng cao của lực lượng sản xuất với chế độ chiếm hữu tư nhân TBCN về tư liệu sản xuất.",
+    "explanation": "Sản xuất mang tính xã hội hóa nhưng thành quả m lại bị cá nhân nhà tư bản chiếm đoạt, tạo nên mâu thuẫn đối kháng giai cấp."
+  },
+  {
+    "id": 254,
+    "question": "Khủng hoảng kinh tế TBCN có bản chất là loại khủng hoảng nào?",
+    "options": [
+      "Khủng hoảng 'Thừa tương đối' (thừa so với sức mua có hạn của quần chúng lao động).",
+      "Khủng hoảng thiếu hụt hàng hóa.",
+      "Khủng hoảng do thiên tai mất mùa.",
+      "Khủng hoảng do không in kịp tiền."
+    ],
+    "answer": "Khủng hoảng 'Thừa tương đối' (thừa so với sức mua có hạn của quần chúng lao động).",
+    "explanation": "Hàng hóa sản xuất ra tràn ngập nhưng công nhân bị bóc lột không có tiền mua, dẫn tới hiện tượng thừa tương đối."
+  },
+  {
+    "id": 255,
+    "question": "Chu kỳ khủng hoảng kinh tế trong chủ nghĩa tư bản thường trải qua mấy giai đoạn?",
+    "options": [
+      "4 giai đoạn: Khủng hoảng -> Tiêu điều -> Phục hồi -> Hưng thịnh.",
+      "2 giai đoạn: Mua -> Bán.",
+      "3 giai đoạn: Tố tụng -> Phá sản -> Mở lại.",
+      "5 giai đoạn: Đào tạo -> Tuyển dụng -> Làm việc -> Tăng lương -> Nghỉ hưu."
+    ],
+    "answer": "4 giai đoạn: Khủng hoảng -> Tiêu điều -> Phục hồi -> Hưng thịnh.",
+    "explanation": "Sự vận động chu kỳ của kinh tế TBCN lặp đi lặp lại qua 4 giai đoạn tuần hoàn."
+  },
+  {
+    "id": 256,
+    "question": "Khái niệm 'Tư bản bất biến' (c) được Mác phân chia dựa trên tiêu chí nào?",
+    "options": [
+      "Dựa vào vai trò của các bộ phận tư bản trong việc tạo ra Giá trị thặng dư.",
+      "Dựa vào phương thức dịch chuyển giá trị vào sản phẩm.",
+      "Dựa vào độ bền của vật chất.",
+      "Dựa vào nguồn gốc vốn vay."
+    ],
+    "answer": "Dựa vào vai trò của các bộ phận tư bản trong việc tạo ra Giá trị thặng dư.",
+    "explanation": "Phân chia thành c và v dựa trên vai trò sinh ra m (c không tạo m, v tạo ra m)."
+  },
+  {
+    "id": 257,
+    "question": "Khái niệm 'Tư bản cố định' được Mác phân chia dựa trên tiêu chí nào?",
+    "options": [
+      "Dựa vào phương thức dịch chuyển giá trị của tư bản sản xuất vào sản phẩm mới (chuyển dần từng phần hay chuyển hết 1 lần).",
+      "Dựa vào vai trò tạo ra giá trị thặng dư.",
+      "Dựa vào kích thước máy móc.",
+      "Dựa vào tính pháp lý của doanh nghiệp."
+    ],
+    "answer": "Dựa vào phương thức dịch chuyển giá trị của tư bản sản xuất vào sản phẩm mới (chuyển dần từng phần hay chuyển hết 1 lần).",
+    "explanation": "Phân chia thành tư bản cố định và tư bản lưu động căn cứ vào phương thức chuyển dịch giá trị vào sản phẩm."
+  },
+  {
+    "id": 258,
+    "question": "Sự giống nhau giữa Tư bản cố định và Tư bản bất biến là gì?",
+    "options": [
+      "Đều bao gồm máy móc, thiết bị, nhà xưởng.",
+      "Đều bao gồm tiền lương công nhân.",
+      "Đều tạo ra giá trị thặng dư.",
+      "Đều luân chuyển nhanh trong 1 chu kỳ."
+    ],
+    "answer": "Đều bao gồm máy móc, thiết bị, nhà xưởng.",
+    "explanation": "Máy móc nhà xưởng vừa thuộc Tư bản bất biến c (về vai trò tạo m), vừa thuộc Tư bản cố định (về chuyển giá trị)."
+  },
+  {
+    "id": 259,
+    "question": "Sự khác biệt giữa Tư bản lưu động và Tư bản khả biến là gì?",
+    "options": [
+      "Tư bản lưu động bao gồm cả Nguyên nhiên vật liệu (c) và Tiền lương (v); còn Tư bản khả biến CHỈ bao gồm Tiền lương (v).",
+      "Tư bản lưu động chỉ gồm máy móc.",
+      "Tư bản khả biến gồm nguyên vật liệu.",
+      "Cả hai giống hệt nhau."
+    ],
+    "answer": "Tư bản lưu động bao gồm cả Nguyên nhiên vật liệu (c) và Tiền lương (v); còn Tư bản khả biến CHỈ bao gồm Tiền lương (v).",
+    "explanation": "Tư bản lưu động = Nguyên vật liệu + Tiền lương. Tư bản khả biến = Tiền lương."
+  },
+  {
+    "id": 260,
+    "question": "Mối quan hệ giữa Hao mòn hữu cơ (vật chất) và Hao mòn vô hình (giá trị) của máy móc là gì?",
+    "options": [
+      "Hao mòn hữu cơ do quá trình sử dụng và tác động tự nhiên; Hao mòn vô hình do tiến bộ công nghệ sinh ra máy mới rẻ hơn.",
+      "Hao mòn hữu cơ làm tăng giá trị máy.",
+      "Hao mòn vô hình do máy bị gỉ sét.",
+      "Cả hai đều làm máy bền hơn."
+    ],
+    "answer": "Hao mòn hữu cơ do quá trình sử dụng và tác động tự nhiên; Hao mòn vô hình do tiến bộ công nghệ sinh ra máy mới rẻ hơn.",
+    "explanation": "Hao mòn hữu cơ là hỏng hóc vật lý; Hao mòn vô hình là mất giá trị do máy móc đời mới xuất hiện."
+  },
+  {
+    "id": 261,
+    "question": "Để phòng tránh thiệt hại do 'Hao mòn vô hình', nhà tư bản thường sử dụng biện pháp nào?",
+    "options": [
+      "Tăng cường độ sử dụng máy móc (cho máy chạy liên tục nhiều ca) để nhanh chóng thu hồi vốn trước khi máy bị lỗi thời.",
+      "Giảm bớt thời gian vận hành máy.",
+      "Bảo quản máy trong kho kín.",
+      "Không mua máy hiện đại."
+    ],
+    "answer": "Tăng cường độ sử dụng máy móc (cho máy chạy liên tục nhiều ca) để nhanh chóng thu hồi vốn trước khi máy bị lỗi thời.",
+    "explanation": "Chạy tối đa công suất giúp khấu hao nhanh, thu hồi vốn đầu tư trước khi công nghệ mới xuất hiện làm máy cũ mất giá."
+  },
+  {
+    "id": 262,
+    "question": "Tốc độ chu chuyển của Tư bản lưu động thường như thế nào so với Tư bản cố định?",
+    "options": [
+      "Tư bản lưu động chu chuyển NHANH HƠN tư bản cố định.",
+      "Tư bản lưu động chu chuyển CHẬM HƠN tư bản cố định.",
+      "Bằng nhau hoàn toàn.",
+      "Không thể đo đạc."
+    ],
+    "answer": "Tư bản lưu động chu chuyển NHANH HƠN tư bản cố định.",
+    "explanation": "Tư bản lưu động quay vòng hoàn thành 1 lần trong từng chu kỳ sản xuất, còn tư bản cố định cần nhiều năm mới thu hồi xong."
+  },
+  {
+    "id": 263,
+    "question": "Muốn tăng Tốc độ chu chuyển chung của toàn bộ Tư bản sản xuất, nhà tư bản cần phải làm gì?",
+    "options": [
+      "Tăng tỷ trọng của Tư bản lưu động và đổi mới công nghệ để khấu hao nhanh Tư bản cố định.",
+      "Ngừng mua nguyên vật liệu.",
+      "Kéo dài thời gian bán hàng.",
+      "Giảm số vòng quay của vốn."
+    ],
+    "answer": "Tăng tỷ trọng của Tư bản lưu động và đổi mới công nghệ để khấu hao nhanh Tư bản cố định.",
+    "explanation": "Đẩy nhanh chu chuyển tư bản cố định và tăng hiệu suất lưu động sẽ làm tăng tốc độ quay vòng vốn chung."
+  },
+  {
+    "id": 264,
+    "question": "Phương thức bóc lột Giá trị thặng dư tuyệt đối thường áp dụng chủ yếu trong giai đoạn phát triển nào của chủ nghĩa tư bản?",
+    "options": [
+      "Giai đoạn đầu (hiệp đồng lao động đơn giản và công trường thủ công).",
+      "Giai đoạn tự động hóa bằng AI.",
+      "Giai đoạn kinh tế tri thức.",
+      "Giai đoạn hậu công nghiệp."
+    ],
+    "answer": "Giai đoạn đầu (hiệp đồng lao động đơn giản và công trường thủ công).",
+    "explanation": "Khi kỹ thuật còn thô sơ chưa thể tăng năng suất mạnh, ép giờ làm (m tuyệt đối) là cách bóc lột chính."
+  },
+  {
+    "id": 265,
+    "question": "Phương thức bóc lột Giá trị thặng dư tương đối trở thành phương thức bóc lột chủ đạo khi chủ nghĩa tư bản bước vào giai đoạn nào?",
+    "options": [
+      "Giai đoạn đại công nghiệp cơ khí.",
+      "Giai đoạn kinh tế tự cung tự cấp.",
+      "Giai đoạn phong kiến sơ kỳ.",
+      "Giai đoạn công trường thủ công sơ khai."
+    ],
+    "answer": "Giai đoạn đại công nghiệp cơ khí.",
+    "explanation": "Máy móc phát triển giúp tăng mạnh năng suất lao động xã hội, tạo tiền đề cho sản xuất m tương đối."
+  },
+  {
+    "id": 266,
+    "question": "Sự phát triển của Tự động hóa và Robot trong sản xuất hiện đại có làm thay đổi bản chất của Giá trị thặng dư không?",
+    "options": [
+      "Không, robot chỉ là máy móc (tư bản bất biến c), giá trị thặng dư vẫn do con người điều khiển và vận hành tạo ra.",
+      "Có, robot tự đẻ ra giá trị thặng dư mà không cần con người.",
+      "Có, giá trị thặng dư biến mất.",
+      "Có, robot trở thành giai cấp làm thuê."
+    ],
+    "answer": "Không, robot chỉ là máy móc (tư bản bất biến c), giá trị thặng dư vẫn do con người điều khiển và vận hành tạo ra.",
+    "explanation": "Robot chỉ chuyển giá trị của nó vào sản phẩm; lao động phức tạp của kỹ sư/công nhân vận hành hệ thống mới sinh ra m."
+  },
+  {
+    "id": 267,
+    "question": "Khái niệm 'Lao động phức tạp' khác với 'Lao động giản đơn' ở điểm nào?",
+    "options": [
+      "Lao động phức tạp là lao động đòi hỏi phải qua đào tạo, huấn luyện chuyên môn và tạo ra lượng giá trị bội số so với lao động giản đơn trong cùng thời gian.",
+      "Lao động phức tạp làm tốn ít sức lực hơn.",
+      "Lao động giản đơn tạo ra nhiều giá trị thặng dư hơn.",
+      "Cả hai giống nhau."
+    ],
+    "answer": "Lao động phức tạp là lao động đòi hỏi phải qua đào tạo, huấn luyện chuyên môn và tạo ra lượng giá trị bội số so với lao động giản đơn trong cùng thời gian.",
+    "explanation": "Lao động phức tạp là lao động giản đơn nhân nhân lên, tạo ra lượng giá trị lớn hơn trong một đơn vị thời gian."
+  },
+  {
+    "id": 268,
+    "question": "Vì sao nhà tư bản hiện đại sẵn sàng trả tiền lương rất cao cho dàn nhân sự trình độ cao (kỹ sư, nhà khoa học)?",
+    "options": [
+      "Vì lao động phức tạp của họ tạo ra khối lượng Giá trị mới (v + m) cực lớn, vượt xa khoản tiền lương cao đó.",
+      "Vì nhà tư bản làm từ thiện.",
+      "Vì pháp luật bắt buộc.",
+      "Vì nhà tư bản không muốn thu lợi nhuận."
+    ],
+    "answer": "Vì lao động phức tạp của họ tạo ra khối lượng Giá trị mới (v + m) cực lớn, vượt xa khoản tiền lương cao đó.",
+    "explanation": "Lao động trình độ cao là lao động phức tạp, tạo giá trị mới cực lớn nên dù lương v cao thì phần m thu về vẫn khổng lồ."
+  },
+  {
+    "id": 269,
+    "question": "Hiện tượng 'Ủy thác quản lý' (tách rời sở hữu tư bản và quản lý xí nghiệp) sinh ra lớp người nào trong xã hội TBCN?",
+    "options": [
+      "Lớp Giám đốc điều hành làm thuê (CEO) có trình độ cao.",
+      "Lớp nông dân tự do.",
+      "Lớp thợ thủ công cá thể.",
+      "Lớp địa chủ nhỏ."
+    ],
+    "answer": "Lớp Giám đốc điều hành làm thuê (CEO) có trình độ cao.",
+    "explanation": "Nhà tư bản chỉ nắm cổ phần sở hữu, thuê các CEO chuyên nghiệp đứng ra điều khiển quản trị sản xuất."
+  },
+  {
+    "id": 270,
+    "question": "Thu nhập của các Giám đốc điều hành làm thuê (CEO) cao cấp có bản chất từ đâu?",
+    "options": [
+      "Vừa là tiền lương của lao động quản lý phức tạp, vừa là một phần Giá trị thặng dư được chia.",
+      "Hoàn toàn do nhà nước cấp.",
+      "Do người tiêu dùng quyên góp.",
+      "Do máy móc đẻ ra."
+    ],
+    "answer": "Vừa là tiền lương của lao động quản lý phức tạp, vừa là một phần Giá trị thặng dư được chia.",
+    "explanation": "CEO nhận lương cao cho lao động quản lý và thường được thưởng cổ phiếu (ăn chia phần m) để gắn liền trách nhiệm."
+  },
+  {
+    "id": 271,
+    "question": "Quy luật Tỷ suất lợi nhuận có xu hướng giảm KHÔNG đồng nghĩa với điều gì?",
+    "options": [
+      "Khối lượng lợi nhuận (M_p) giảm xuống.",
+      "Cấu tạo hữu cơ c/v tăng lên.",
+      "Kỹ thuật sản xuất tiến bộ.",
+      "Trang thiết bị máy móc hiện đại hơn."
+    ],
+    "answer": "Khối lượng lợi nhuận (M_p) giảm xuống.",
+    "explanation": "Tỷ suất p' giảm nhưng do tổng quy mô vốn K tăng rất nhanh nên TỔNG Khối lượng lợi nhuận thu về vẫn tăng liên tục."
+  },
+  {
+    "id": 272,
+    "question": "Những nhân tố nào dưới đây chống lại xu hướng giảm Tỷ suất lợi nhuận trong thực tế?",
+    "options": [
+      "Tăng trình độ bóc lột m', hạ giá thành tư bản bất biến c, mở rộng thương mại quốc tế cướp bóc nguyên liệu rẻ.",
+      "Tăng tiền lương cho công nhân.",
+      "Giảm giờ làm trong ngày.",
+      "Tăng chi phí bảo hiểm."
+    ],
+    "answer": "Tăng trình độ bóc lột m', hạ giá thành tư bản bất biến c, mở rộng thương mại quốc tế cướp bóc nguyên liệu rẻ.",
+    "explanation": "Nhà tư bản chống lại sự giảm p' bằng cách tăng m', ép chi phí c, và đầu tư ra nước ngoài thu lợi nhuận cao."
+  },
+  {
+    "id": 273,
+    "question": "Xuất khẩu tư bản là đặc điểm nổi bật của giai đoạn nào?",
+    "options": [
+      "Chủ nghĩa tư bản độc quyền.",
+      "Thời kỳ tích lũy nguyên thủy.",
+      "Chủ nghĩa tư bản tự do cạnh tranh.",
+      "Chế độ phong kiến."
+    ],
+    "answer": "Chủ nghĩa tư bản độc quyền.",
+    "explanation": "Ở giai đoạn độc quyền, hiện tượng 'Tư bản thừa' xuất hiện thúc đẩy xuất khẩu tư bản ra nước ngoài thu lợi nhuận cao."
+  },
+  {
+    "id": 274,
+    "question": "Mục đích chính của Xuất khẩu tư bản từ các nước TBCN phát triển sang các nước đang phát triển là gì?",
+    "options": [
+      "Chiếm đoạt nguồn nguyên liệu rẻ, nhân công giá rẻ để thu Giá trị thặng dư cao hơn.",
+      "Giúp đỡ các nước nghèo phát triển.",
+      "Xóa bỏ hoàn toàn khoảng cách giàu nghèo.",
+      "Tặng máy móc miễn phí."
+    ],
+    "answer": "Chiếm đoạt nguồn nguyên liệu rẻ, nhân công giá rẻ để thu Giá trị thặng dư cao hơn.",
+    "explanation": "Đầu tư sang nước nghèo giúp tận dụng nhân công rẻ và tài nguyên rẻ để tối ưu hóa m và p'."
+  },
+  {
+    "id": 275,
+    "question": "Xuất khẩu tư bản dưới hình thức FDI (Đầu tư trực tiếp nước ngoài) là gì?",
+    "options": [
+      "Nhà tư bản trực tiếp xây dựng xí nghiệp, nhà máy tại nước nhận đầu tư để tiến hành sản xuất bóc lột m.",
+      "Cho chính phủ nước ngoài vay tiền thu lãi.",
+      "Mua cổ phiếu trên sàn giao dịch quốc tế.",
+      "Gửi viện trợ lương thực."
+    ],
+    "answer": "Nhà tư bản trực tiếp xây dựng xí nghiệp, nhà máy tại nước nhận đầu tư để tiến hành sản xuất bóc lột m.",
+    "explanation": "FDI là hình thức tư bản nước ngoài trực tiếp mang vốn xây cơ sở sản xuất kinh doanh tại địa phương."
+  },
+  {
+    "id": 276,
+    "question": "Xuất khẩu tư bản dưới hình thức ODA hoặc Cho vay tín dụng (Đầu tư gián tiếp) mang lại nguồn thu nào?",
+    "options": [
+      "Lợi tức cho vay (z) và các điều kiện ràng buộc có lợi về kinh tế/chính trị.",
+      "Địa tô chênh lệch I.",
+      "Lợi nhuận thương nghiệp trực tiếp.",
+      "Tiền lương công nhân."
+    ],
+    "answer": "Lợi tức cho vay (z) và các điều kiện ràng buộc có lợi về kinh tế/chính trị.",
+    "explanation": "Đầu tư gián tiếp qua cho vay thu lãi suất lợi tức z và cài cắm các điều khoản bán thiết bị kèm theo."
+  },
+  {
+    "id": 277,
+    "question": "Thương mại quốc tế công bằng có tồn tại tuyệt đối giữa nước TBCN phát triển và nước đang phát triển không?",
+    "options": [
+      "Không, luôn tồn tại hiện tượng 'Trao đổi không ngang giá' ép giá nông sản/nguyên liệu và nâng giá hàng công nghệ.",
+      "Có, luôn trao đổi đúng giá trị 100%.",
+      "Có, vì có tổ chức thương mại giám sát.",
+      "Có, vì hai bên cùng có lợi ngang nhau."
+    ],
+    "answer": "Không, luôn tồn tại hiện tượng 'Trao đổi không ngang giá' ép giá nông sản/nguyên liệu và nâng giá hàng công nghệ.",
+    "explanation": "Các tập đoàn độc quyền duy trì trao đổi không ngang giá để rút bớt giá trị thặng dư từ các nước đang phát triển."
+  },
+  {
+    "id": 278,
+    "question": "Hiện tượng 'Trao đổi không ngang giá' trong thương mại quốc tế thực chất là gì?",
+    "options": [
+      "Một hình thức chiếm đoạt một phần Giá trị thặng dư của các nước chậm phát triển chuyển sang các nước TBCN phát triển.",
+      "Sự nhầm lẫn trong kế toán quốc tế.",
+      "Chính sách từ thiện quốc tế.",
+      "Việc quy đổi tỷ giá tiền tệ."
+    ],
+    "answer": "Một hình thức chiếm đoạt một phần Giá trị thặng dư của các nước chậm phát triển chuyển sang các nước TBCN phát triển.",
+    "explanation": "Độc quyền giúp các nước phát triển bán hàng giá cao hơn giá trị và mua nguyên liệu giá thấp hơn giá trị."
+  },
+  {
+    "id": 279,
+    "question": "Giá trị thị trường của một loại hàng hóa do yếu tố nào quyết định?",
+    "options": [
+      "Thời gian lao động xã hội cần thiết để sản xuất ra hàng hóa đó trong điều kiện sản xuất trung bình của xã hội.",
+      "Thời gian cá biệt của nhà sản xuất giỏi nhất.",
+      "Thời gian cá biệt của nhà sản xuất kém nhất.",
+      "Ý muốn của người mua."
+    ],
+    "answer": "Thời gian lao động xã hội cần thiết để sản xuất ra hàng hóa đó trong điều kiện sản xuất trung bình của xã hội.",
+    "explanation": "Giá trị thị trường đo bằng hao phí lao động xã hội cần thiết trong điều kiện canh tác/sản xuất trung bình."
+  },
+  {
+    "id": 280,
+    "question": "Nếu đại bộ phận hàng hóa trên thị trường được sản xuất trong điều kiện KỸ THUẬT XẤU, Giá trị thị trường sẽ do nhóm nào quyết định?",
+    "options": [
+      "Do hao phí lao động cá biệt của nhóm sản xuất trong điều kiện XẤU quyết định.",
+      "Do nhóm điều kiện Tốt quyết định.",
+      "Do nhóm Trung bình quyết định.",
+      "Do ngân hàng quy định."
+    ],
+    "answer": "Do hao phí lao động cá biệt của nhóm sản xuất trong điều kiện XẤU quyết định.",
+    "explanation": "Khi khối lượng sản phẩm nhóm xấu chiếm đa số tuyệt đối, giá trị thị trường sẽ bị kéo về mức hao phí của nhóm xấu."
+  },
+  {
+    "id": 281,
+    "question": "Nếu đại bộ phận hàng hóa được sản xuất trong điều kiện KỸ THUẬT TỐT, Giá trị thị trường sẽ biến động ra sao?",
+    "options": [
+      "Giá trị thị trường sẽ GIẢM XUỐNG theo mức hao phí cá biệt của nhóm sản xuất điều kiện TỐT.",
+      "Giá trị thị trường sẽ TĂNG LÊN.",
+      "Giá trị thị trường KHÔNG ĐỔI.",
+      "Giá trị thị trường bằng 0."
+    ],
+    "answer": "Giá trị thị trường sẽ GIẢM XUỐNG theo mức hao phí cá biệt của nhóm sản xuất điều kiện TỐT.",
+    "explanation": "Khối lượng hàng thuộc nhóm tốt chiếm đại đa số sẽ đại diện cho điều kiện trung bình mới, làm giảm giá trị thị trường."
+  },
+  {
+    "id": 282,
+    "question": "Trong nền kinh tế thị trường TBCN, điều gì xảy ra khi Giá cả thị trường BẰNG Giá cả sản xuất?",
+    "options": [
+      "Cung và Cầu về hàng hóa đó ở trạng thái CÂN BẰNG.",
+      "Cung vượt quá Cầu.",
+      "Cầu vượt quá Cung.",
+      "Thị trường bị đóng cửa."
+    ],
+    "answer": "Cung và Cầu về hàng hóa đó ở trạng thái CÂN BẰNG.",
+    "explanation": "Khi Cung = Cầu, giá cả thị trường xoay quanh và trùng hợp với Giá cả sản xuất."
+  },
+  {
+    "id": 283,
+    "question": "Điều gì xảy ra khi Cầu vượt quá Cung đối với một mặt hàng?",
+    "options": [
+      "Giá cả thị trường TĂNG CAO hơn Giá cả sản xuất, doanh nghiệp thu Lợi nhuận cao hơn Lợi nhuận bình quân.",
+      "Giá cả thị trường giảm.",
+      "Lợi nhuận doanh nghiệp giảm.",
+      "Cấu tạo hữu cơ giảm."
+    ],
+    "answer": "Giá cả thị trường TĂNG CAO hơn Giá cả sản xuất, doanh nghiệp thu Lợi nhuận cao hơn Lợi nhuận bình quân.",
+    "explanation": "Cầu > Cung đẩy giá cả lên trên giá cả sản xuất, giúp nhà tư bản thu thêm lợi nhuận tạm thời."
+  },
+  {
+    "id": 284,
+    "question": "Điều gì xảy ra khi Cung vượt quá Cầu đối với một mặt hàng?",
+    "options": [
+      "Giá cả thị trường GIẢM THẤP hơn Giá cả sản xuất, doanh nghiệp thu Lợi nhuận thấp hơn Lợi nhuận bình quân.",
+      "Giá cả thị trường tăng.",
+      "Doanh nghiệp thu lợi nhuận độc quyền.",
+      "Tăng tốc độ chu chuyển."
+    ],
+    "answer": "Giá cả thị trường GIẢM THẤP hơn Giá cả sản xuất, doanh nghiệp thu Lợi nhuận thấp hơn Lợi nhuận bình quân.",
+    "explanation": "Cung > Cung ép giá bán xuống dưới giá cả sản xuất, nhà tư bản nhận lợi nhuận thấp hơn p_trung_binh."
+  },
+  {
+    "id": 285,
+    "question": "Chính cơ chế dao động của Giá cả thị trường xung quanh Giá cả sản xuất theo Cung - Cầu có tác dụng gì?",
+    "options": [
+      "Tự động điều tiết phân bổ vốn và lực lượng sản xuất giữa các ngành trong nền kinh tế.",
+      "Triệt tiêu hoàn toàn sản xuất.",
+      "Làm mọi doanh nghiệp hòa vốn.",
+      "Xóa bỏ tiền tệ."
+    ],
+    "answer": "Tự động điều tiết phân bổ vốn và lực lượng sản xuất giữa các ngành trong nền kinh tế.",
+    "explanation": "Thừa thì giá giảm (vốn rút đi), thiếu thì giá tăng (vốn đổ vào), tạo nên bàn tay hữu hình tự điều tiết."
+  },
+  {
+    "id": 286,
+    "question": "Địa tô độc quyền xuất hiện ở những ngành nào?",
+    "options": [
+      "Ngành khai thác khoáng sản hiếm, trồng nông sản đặc sản quý hiếm hoặc vị trí đất đai đắc địa.",
+      "Mọi ngành sản xuất công nghiệp.",
+      "Ngành dệt may đại đại chúng.",
+      "Ngành sản xuất lúa gạo thông thường."
+    ],
+    "answer": "Ngành khai thác khoáng sản hiếm, trồng nông sản đặc sản quý hiếm hoặc vị trí đất đai đắc địa.",
+    "explanation": "Địa tô độc quyền gắn liền với vị trí hoặc loại đất có sản phẩm độc đáo không thể thay thế."
+  },
+  {
+    "id": 287,
+    "question": "Ai là người cuối cùng phải gánh chịu chi phí cho Địa tô độc quyền?",
+    "options": [
+      "Người tiêu dùng mua sản phẩm độc quyền đó.",
+      "Địa chủ.",
+      "Nhà tư bản.",
+      "Ngân hàng."
+    ],
+    "answer": "Người tiêu dùng mua sản phẩm độc quyền đó.",
+    "explanation": "Sản phẩm bán theo giá độc quyền rất cao, do đó người tiêu dùng trực tiếp bị móc túi chi trả khoản địa tô này."
+  },
+  {
+    "id": 288,
+    "question": "Trong nông nghiệp TBCN, yếu tố nào dưới đây thuộc về Tư bản cố định?",
+    "options": [
+      "Hệ thống máy cày, hệ thống tưới tiêu tự động, chuồng trại.",
+      "Hạt giống và phân bón.",
+      "Tiền lương trả cho thợ gặt.",
+      "Xăng dầu chạy máy."
+    ],
+    "answer": "Hệ thống máy cày, hệ thống tưới tiêu tự động, chuồng trại.",
+    "explanation": "Máy móc, công trình hạ tầng chuồng trại canh tác thuộc tư bản cố định vì giá trị trích khấu hao dần."
+  },
+  {
+    "id": 289,
+    "question": "Trong nông nghiệp TBCN, yếu tố nào thuộc về Tư bản lưu động?",
+    "options": [
+      "Hạt giống, phân bón, thuốc bảo vệ thực vật và tiền lương công nhân.",
+      "Máy gặt đập liên hợp.",
+      "Quyền sử dụng đất đai.",
+      "Nhà kho chứa nông sản."
+    ],
+    "answer": "Hạt giống, phân bón, thuốc bảo vệ thực vật và tiền lương công nhân.",
+    "explanation": "Giống, phân bón, nhân công tiêu dùng hết trong một vụ mùa nên thuộc về tư bản lưu động."
+  },
+  {
+    "id": 290,
+    "question": "Một doanh nghiệp có vốn ứng trước K = 1.000.000 USD với c/v = 4/1. Tỷ suất bóc lột m' = 200%. Hãy tính Khối lượng Giá trị thặng dư (M) thu được.",
+    "options": [
+      "400.000 USD.",
+      "200.000 USD.",
+      "800.000 USD.",
+      "100.000 USD."
+    ],
+    "answer": "400.000 USD.",
+    "explanation": "c + v = 1.000.000 với c/v = 4/1 -> v = 200.000 USD. Với m' = 200% -> m = 200% x 200.000 = 400.000 USD."
+  },
+  {
+    "id": 291,
+    "question": "Với dữ liệu K = 1.000.000 USD, v = 200.000 USD, m = 400.000 USD ở câu trên, Tỷ suất lợi nhuận (p') của doanh nghiệp bằng bao nhiêu?",
+    "options": [
+      "40%.",
+      "20%.",
+      "50%.",
+      "100%."
+    ],
+    "answer": "40%.",
+    "explanation": "p' = (m / K) x 100% = (400.000 / 1.000.000) x 100% = 40%."
+  },
+  {
+    "id": 292,
+    "question": "Nếu nhà tư bản trích 50% Giá trị thặng dư m thu được (400.000 USD) ở trên để Tích lũy tư bản với c/v = 4/1 không đổi, số vốn v phụ thêm là bao nhiêu?",
+    "options": [
+      "40.000 USD.",
+      "160.000 USD.",
+      "200.000 USD.",
+      "80.000 USD."
+    ],
+    "answer": "40.000 USD.",
+    "explanation": "Số tiền tích lũy = 50% x 400.000 = 200.000 USD. Chia theo c/v = 4/1 -> c_phu = 160.000 USD và v_phu = 40.000 USD."
+  },
+  {
+    "id": 293,
+    "question": "Chức năng lịch sử của Quy luật Giá trị thặng dư đối với sự phát triển xã hội là gì?",
+    "options": [
+      "Thúc đẩy lực lượng sản xuất, công nghệ phát triển vượt bậc, xã hội hóa sản xuất nhưng đồng thời tạo ra tiền đề tự phủ định chủ nghĩa tư bản.",
+      "Duy trì sản xuất nhỏ vĩnh viễn.",
+      "Triệt tiêu hoàn toàn công nghệ.",
+      "Làm cho loài người quay lại thời kỳ đồ đá."
+    ],
+    "answer": "Thúc đẩy lực lượng sản xuất, công nghệ phát triển vượt bậc, xã hội hóa sản xuất nhưng đồng thời tạo ra tiền đề tự phủ định chủ nghĩa tư bản.",
+    "explanation": "Sản xuất m phát triển LLSX lên trình độ rất cao, tạo tiền đề vật chất cho một xã hội mới tiến bộ hơn."
+  },
+  {
+    "id": 294,
+    "question": "Sự khác biệt giữa Tiền tệ (T) đơn thuần và Tư bản (T) là gì?",
+    "options": [
+      "Tiền tệ là thước đo giá trị thông thường; Tư bản là tiền quay vòng nhằm mục đích làm tăng giá trị (sinh ra m).",
+      "Tiền tệ làm bằng giấy, tư bản làm bằng vàng.",
+      "Tiền tệ chỉ có ở ngân hàng.",
+      "Không có sự khác biệt."
+    ],
+    "answer": "Tiền tệ là thước đo giá trị thông thường; Tư bản là tiền quay vòng nhằm mục đích làm tăng giá trị (sinh ra m).",
+    "explanation": "Tiền chỉ biến thành tư bản khi vận động trong lưu thông để sinh ra giá trị thặng dư."
+  },
+  {
+    "id": 295,
+    "question": "Hiện tượng 'Chi phí ảo' hay 'Chi phí tài chính' trong công ty cổ phần có bản chất là gì?",
+    "options": [
+      "Sự thổi giá cổ phiếu trên thị trường chứng khoán vượt xa giá trị tài sản thực của công ty.",
+      "Sự mất tích của tiền mặt.",
+      "Chi phí mua nguyên liệu thực tế.",
+      "Tiền trả lương trực tiếp."
+    ],
+    "answer": "Sự thổi giá cổ phiếu trên thị trường chứng khoán vượt xa giá trị tài sản thực của công ty.",
+    "explanation": "Thị trường chứng khoán tạo ra sự biến động giá cổ phiếu (tư bản giả) vượt rời xa giá trị thật."
+  },
+  {
+    "id": 296,
+    "question": "Chế độ 'Cổ đông ưu đãi' và 'Cổ đông phổ thông' trong công ty cổ phần phản ánh điều gì?",
+    "options": [
+      "Sự phân chia mức độ ưu tiên chia cổ tức và quyền biểu quyết trong tập trung tư bản.",
+      "Sự phân chia giai cấp trong xã hội.",
+      "Quy định của bộ giáo dục.",
+      "Hình thức bóc lột tuyệt đối."
+    ],
+    "answer": "Sự phân chia mức độ ưu tiên chia cổ tức và quyền biểu quyết trong tập trung tư bản.",
+    "explanation": "Các loại cổ phiếu phân định mức độ hưởng cổ tức và quyền tham gia quản trị doanh nghiệp."
+  },
+  {
+    "id": 297,
+    "question": "Tư bản bất biến c có tạo ra Giá trị mới không?",
+    "options": [
+      "KHÔNG, c chỉ bảo tồn giá trị cũ và dịch chuyển nguyên vẹn vào sản phẩm mới.",
+      "Có, c tạo ra toàn bộ giá trị thặng dư.",
+      "Có, c đẻ ra lợi tức.",
+      "Có, c tạo ra tiền lương."
+    ],
+    "answer": "KHÔNG, c chỉ bảo tồn giá trị cũ và dịch chuyển nguyên vẹn vào sản phẩm mới.",
+    "explanation": "Tư bản bất biến không tự gia tăng giá trị mà chỉ chuyển dịch giá trị vốn có của nó vào hàng hóa."
+  },
+  {
+    "id": 298,
+    "question": "Tư bản khả biến v có vai trò gì đối với Giá trị mới?",
+    "options": [
+      "v biến thành sức lao động, thông qua quá trình lao động sống tạo ra Giá trị mới bao gồm (v + m).",
+      "v chỉ chuyển giá trị cũ.",
+      "v làm giảm giá trị hàng hóa.",
+      "v không tham gia sản xuất."
+    ],
+    "answer": "v biến thành sức lao động, thông qua quá trình lao động sống tạo ra Giá trị mới bao gồm (v + m).",
+    "explanation": "Tư bản khả biến mua sức lao động, quá trình lao động tạo giá trị mới v + m."
+  },
+  {
+    "id": 299,
+    "question": "Thời gian lao động xã hội cần thiết bị thay đổi khi nào?",
+    "options": [
+      "Khi Năng suất lao động xã hội trong ngành đó thay đổi.",
+      "Khi thời tiết thay đổi.",
+      "Khi nhà tư bản muốn.",
+      "Khi giá vàng biến động."
+    ],
+    "answer": "Khi Năng suất lao động xã hội trong ngành đó thay đổi.",
+    "explanation": "Năng suất xã hội thay đổi làm thời gian cần thiết trung bình để làm ra sản phẩm thay đổi theo."
+  },
+  {
+    "id": 300,
+    "question": "Ý nghĩa phương pháp luận lớn nhất của Học thuyết Giá trị thặng dư của C. Mác là gì?",
+    "options": [
+      "Luận chứng khoa học về bản chất bóc lột của CNTB, tìm ra quy luật vận động của CNTB và sứ mệnh lịch sử của giai cấp công nhân.",
+      "Dạy cách làm giàu cho nhà tư bản.",
+      "Khuyên công nhân không cần đi làm.",
+      "Ủng hộ duy trì chế độ phong kiến."
+    ],
+    "answer": "Luận chứng khoa học về bản chất bóc lột của CNTB, tìm ra quy luật vận động của CNTB và sứ mệnh lịch sử của giai cấp công nhân.",
+    "explanation": "Học thuyết giá trị thặng dư vạch trần bản chất bóc lột TBCN, đặt nền móng lý luận cho chủ nghĩa xã hội khoa học."
   }
 ]

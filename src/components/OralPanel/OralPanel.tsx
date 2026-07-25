@@ -85,10 +85,7 @@ export default function OralPanel({
             <div className="flex flex-col items-center gap-3 py-6">
               <button
                 type="button"
-                onMouseDown={onRecordStart}
-                onMouseUp={onRecordEnd}
-                onTouchStart={onRecordStart}
-                onTouchEnd={onRecordEnd}
+                onClick={isRecording ? onRecordEnd : onRecordStart}
                 disabled={examState === 'reading_question' || isProcessing}
                 className={`flex h-16 w-16 items-center justify-center rounded-full border-4 shadow-lg transition disabled:opacity-40 ${
                   isRecording
@@ -100,8 +97,8 @@ export default function OralPanel({
               </button>
               <p className="text-xs text-muted">
                 {isRecording
-                  ? 'Đang thu âm… thả để gửi'
-                  : 'Nhấn giữ micro để trả lời câu hỏi'}
+                  ? 'Đang thu âm… nhấn lần nữa để gửi'
+                  : 'Nhấn micro để trả lời câu hỏi'}
               </p>
             </div>
           )}
