@@ -29,7 +29,7 @@ const DEFAULTS: AppSettings = {
   customBaseUrl: '',
   language: 'vi',
   speechRate: 0.95,
-  ttsProvider: 'web-speech',
+  ttsProvider: 'eleven-labs',
 };
 
 export function useSettings() {
@@ -82,7 +82,7 @@ export function useSettings() {
       speechRate: Number(localStorage.getItem('NEXT_PUBLIC_SPEECH_RATE') || '0.95'),
       ttsProvider:
         (localStorage.getItem('NEXT_PUBLIC_TTS_PROVIDER') as AppSettings['ttsProvider']) ||
-        'web-speech',
+        'eleven-labs',
     };
     setSettings(loaded);
     setDraft(loaded);
