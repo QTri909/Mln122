@@ -146,53 +146,59 @@ export function useAudioEngine(
       }
 
       setIsProcessingVoice(true);
-      const audioBlob = await synthesizeSpeech(text, elevenLabsKey, voiceId, speechRate);
-      const audioUrl = URL.createObjectURL(audioBlob);
-      const audio = currentAudioRef.current;
-      if (!audio) throw new Error('AudioEngine not initialized');
-
-      audio.src = audioUrl;
-      audio.muted = isMuted;
-
-      if (audioContextRef.current && audioContextRef.current.state === 'suspended') {
-        await audioContextRef.current.resume();
-      }
-
-      setIsPlaying(true);
       try {
-        await audio.play();
-        console.log("[Bước 3] AudioContext State:", audioContextRef.current?.state);
-      } catch (playErr) {
-        console.error('[Audio] audio.play() failed:', playErr);
-        setIsPlaying(false);
-        setIsProcessingVoice(false);
-        URL.revokeObjectURL(audioUrl);
-        throw playErr;
-      }
+        const audioBlob = await synthesizeSpeech(text, elevenLabsKey, voiceId, speechRate);
+        const audioUrl = URL.createObjectURL(audioBlob);
+        const audio = currentAudioRef.current;
+        if (!audio) throw new Error('AudioEngine not initialized');
 
-      return new Promise((resolve, reject) => {
-        audio.onended = () => {
+        audio.src = audioUrl;
+        audio.muted = isMuted;
+
+        if (audioContextRef.current && audioContextRef.current.state === 'suspended') {
+          await audioContextRef.current.resume();
+        }
+
+        setIsPlaying(true);
+        try {
+          await audio.play();
+          setIsProcessingVoice(false);
+          console.log("[Bước 3] AudioContext State:", audioContextRef.current?.state);
+        } catch (playErr) {
+          console.error('[Audio] audio.play() failed:', playErr);
           setIsPlaying(false);
           setIsProcessingVoice(false);
           URL.revokeObjectURL(audioUrl);
-          onEnded?.();
-          resolve();
-        };
-        audio.onerror = () => {
-          // Bỏ qua nếu lỗi do stopAudio() clear src (src sẽ rỗng)
-          if (!audio.src || audio.src === window.location.href) {
+          throw playErr;
+        }
+
+        return new Promise((resolve, reject) => {
+          audio.onended = () => {
+            setIsPlaying(false);
+            setIsProcessingVoice(false);
+            URL.revokeObjectURL(audioUrl);
+            onEnded?.();
             resolve();
-            return;
-          }
-          const code = audio.error?.code;
-          const msg = audio.error?.message ?? 'unknown';
-          console.error(`[Audio] onerror – MediaError code ${code}: ${msg}`, audio.error);
-          setIsPlaying(false);
-          setIsProcessingVoice(false);
-          URL.revokeObjectURL(audioUrl);
-          reject(new Error(`Không phát được âm thanh (code ${code}: ${msg}).`));
-        };
-      });
+          };
+          audio.onerror = () => {
+            // Bỏ qua nếu lỗi do stopAudio() clear src (src sẽ rỗng)
+            if (!audio.src || audio.src === window.location.href) {
+              resolve();
+              return;
+            }
+            const code = audio.error?.code;
+            const msg = audio.error?.message ?? 'unknown';
+            console.error(`[Audio] onerror – MediaError code ${code}: ${msg}`, audio.error);
+            setIsPlaying(false);
+            setIsProcessingVoice(false);
+            URL.revokeObjectURL(audioUrl);
+            reject(new Error(`Không phát được âm thanh (code ${code}: ${msg}).`));
+          };
+        });
+      } catch (err) {
+        setIsProcessingVoice(false);
+        throw err;
+      }
     },
     [elevenLabsKey, voiceId, speechRate, isMuted, initAudioEngine, stopAudio, ttsProvider]
   );
